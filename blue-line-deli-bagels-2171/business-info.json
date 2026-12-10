@@ -1,0 +1,18 @@
+{
+  "name": "Blue Line Deli & Bagels",
+  "category": "Deli",
+  "schema_type": "Restaurant",
+  "address": "217 Carleton Ave, East Islip, NY 11730",
+  "city": "East Islip",
+  "state": "New York",
+  "zip": "11730",
+  "phone": "(631) 650-5680",
+  "hours": "Daily 6:00 AM - 2:00 PM",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Blue+Line+Deli+%26+Bagels+217+Carleton+Ave+East+Islip+NY+11730",
+  "checklist": [
+    "Replace the maintenance page at bluelinedeliei.com, which tells Google not to list it",
+    "Use one name everywhere: listings show both 'Blue Line Deli & Bagels' and 'BlueLineDeli & Bagels'",
+    "Keep one price list: DoorDash, Uber Eats and the online menu show different prices for the same items",
+    "Add 10+ real photos of the shop, the heroes and the hockey wall"
+  ]
+}

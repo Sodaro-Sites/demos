@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blue Line Deli & Bagels | East Islip, NY</title>
+<meta name="claude:search" content="A website preview for a hockey-themed deli and bagel shop. Visitors browse a full menu with tabs and search, build an order-ahead cart with pickup times, plan catering and party trays, read reviews and get hours and directions. Ice-rink look in royal blue and orange with condensed jersey lettering.">
+<meta name="description" content="Blue Line Deli & Bagels on Carleton Ave in East Islip. Hand-rolled bagels, breakfast off the grill and hockey-named heroes. Open daily 6 AM to 2 PM. Order ahead for pickup.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#00539b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300539b'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23f47d30' stroke-width='9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Blue Line Deli & Bagels","servesCuisine":["Deli","Bagels","Breakfast"],"telephone":"+1-631-650-5680","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"217 Carleton Ave","addressLocality":"East Islip","addressRegion":"NY","postalCode":"11730","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"06:00","closes":"14:00"}]}</script>
+<style>
+/* VOICE: friendly rink-side neighborhood deli; plain words with a little hockey talk.
+   IDEA: the page is a hockey rink. Blue lines divide the bands, the open sign is a goal light, the heroes are the lineup.
+   PICTURE: overhead rink with boards, red center line, blue lines and a stacked egg sandwich sitting on center ice.
+   COLOUR and TYPE: ice white, Islanders royal blue fields, orange accent, goal-light red only for "open"; Big Shoulders Display + Atkinson Hyperlegible.
+   LAYOUT: one-column on phones with a sticky Call / Order / Directions bar; wide screens put headline beside the rink. */
+:root{color-scheme:light dark;
+ --ice:light-dark(#f3f7fb,#08172a);--ice2:light-dark(#e3edf6,#0f2440);--ink:light-dark(#0b2341,#e9f1fa);--mut:light-dark(#4a5f78,#9fb3ca);
+ --blue:#00539b;--blue2:light-dark(#00539b,#2f7fd0);--deep:light-dark(#003a6e,#041021);--orange:#f47d30;--org-ink:light-dark(#b4500f,#ffa565);--red:#d2202f;--card:light-dark(#ffffff,#10294a);--line:light-dark(#cbd9e8,#22406a);
+ --disp:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ice);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:.005em}
+h2{font-size:clamp(36px,6vw,54px)}h3{font-size:26px}
+p{margin:0 0 12px}.mut{color:var(--mut)}
+.wrap{width:min(1180px,100%);margin-inline:auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px);position:relative}
+.band--blue{background:var(--blue);color:#fff}.band--deep{background:var(--deep);color:#fff}
+.bl{height:14px;background:var(--blue2)}.rl{height:6px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:12px;border:2px solid transparent;font:700 17px/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .12s,background .15s}
+.btn:active{transform:scale(.97)}.btn svg{width:19px;height:19px;flex:none}
+.btn--org{background:var(--orange);color:#1a0d02}.btn--org:hover{background:#ff8f47}
+.btn--wht{background:#fff;color:var(--blue)}.btn--ghost{border-color:currentColor;background:transparent;color:inherit}
+.btn--blue{background:var(--blue);color:#fff}.btn--blue:hover{background:#0063b8}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:var(--blue);color:#fff;padding:10px max(5vw,18px);padding-top:max(10px,env(safe-area-inset-top))}
+.nav .wrap{display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 25px/1 var(--disp);letter-spacing:.02em;white-space:nowrap}
+.logo i{width:34px;height:34px;border-radius:50%;border:7px solid var(--orange);background:#fff;flex:none}
+.nav nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}.nav nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}.nav nav a:hover{background:rgba(255,255,255,.14)}
+.cartbtn{position:relative;background:var(--orange);color:#1a0d02;border:0;border-radius:10px;min-height:44px;padding:0 14px;font:700 16px var(--body);display:flex;gap:8px;align-items:center;cursor:pointer}
+.cartbtn b{background:#1a0d02;color:#fff;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+@media(max-width:860px){.nav nav{display:none}.cartbtn{margin-left:auto}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border-radius:99px;padding:8px 16px 8px 10px;font-weight:700;font-size:15px;margin-bottom:18px}
+.lamp{width:18px;height:18px;border-radius:50%;background:#7b8796;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
+.lamp.on{background:var(--red);box-shadow:0 0 0 4px rgba(210,32,47,.25),0 0 18px 4px rgba(255,60,60,.7);animation:lamp 1.6s ease-in-out 3}
+@keyframes lamp{50%{box-shadow:0 0 0 7px rgba(210,32,47,.15),0 0 28px 10px rgba(255,60,60,.9)}}
+.hero h1{font-size:clamp(54px,9.5vw,104px);font-weight:900;line-height:.92;letter-spacing:.005em}
+.hero h1 span{display:block;color:var(--orange)}
+.hero .lede{font-size:clamp(18px,2.2vw,21px);max-width:34ch;margin:18px 0 26px;color:#dbe8f6}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:15px;color:#cfe0f2}.proof b{color:#fff;font-size:17px}
+.rink{width:100%;height:auto;filter:drop-shadow(0 24px 30px rgba(0,20,50,.35))}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.rink{max-width:560px;margin-inline:auto}}
+/* lineup */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
+.head p{max-width:52ch;margin:10px 0 0}
+.line{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.jer{background:var(--card);border:2px solid var(--line);border-radius:18px 18px 10px 10px;padding:20px 20px 16px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.jer::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--blue) 0 34px,var(--orange) 34px 44px)}
+.jer h3{margin-top:6px;font-size:30px}
+.jer .ing{margin:8px 0 10px;flex:1}
+.jer .talk{font-size:14px;color:var(--mut);font-style:italic;border-top:1px dashed var(--line);padding-top:10px;margin-bottom:12px}
+.jer .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font:800 24px/1 var(--disp);white-space:nowrap}
+.add{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--blue);color:#fff;font:700 15px var(--body);cursor:pointer}
+.add:hover{background:#0063b8}.add.ok{background:#1f8a4c}
+/* menu */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:16px}
+.search{flex:1 1 260px;position:relative}.search input{width:100%;min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:16px var(--body);padding:0 14px 0 44px}
+.search svg{position:absolute;left:14px;top:15px;width:20px;height:20px;color:var(--mut)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:thin}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px var(--body);cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:0 36px}
+.mi{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.mi h4{margin:0;font-size:18px}.mi p{grid-column:1;margin:0;font-size:15px;color:var(--mut)}
+.mi .price{font-size:21px;grid-row:1/span 2;grid-column:2}.mi .plus{grid-row:1/span 2;grid-column:3;width:44px;height:44px;border-radius:50%;border:2px solid var(--blue2);background:transparent;color:var(--blue2);font:700 24px/1 var(--body);cursor:pointer}
+.mi .plus:hover{background:var(--blue);color:#fff}.mi .plus.ok{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--orange);color:#1a0d02;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.empty{padding:30px 0;color:var(--mut)}
+.note{font-size:14px;color:var(--mut);margin-top:18px}
+/* catering */
+.cat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start}
+@media(max-width:900px){.cat{grid-template-columns:1fr}}
+.trays{display:grid;gap:12px}
+.tray{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px}
+.tray h4{margin:0;font-size:19px}.tray p{margin:0;font-size:15px;color:#c7d8eb}
+.tray .side{grid-row:1/span 2;grid-column:2;display:flex;flex-direction:column;align-items:end;gap:8px}
+.tray .price{color:#fff}.tray .q{font:700 16px var(--body);color:var(--orange)}
+.planner{background:#fff;color:#0b2341;border-radius:18px;padding:24px;position:sticky;top:90px}
+.planner h3{font-size:30px}.planner label{display:block;font-weight:700;margin:16px 0 6px}
+.planner input[type=range]{width:100%;accent-color:var(--blue);height:32px}
+.big{font:900 clamp(48px,8vw,64px)/1 var(--disp);color:var(--blue)}
+.sug{list-style:none;padding:0;margin:14px 0 18px;display:grid;gap:8px}.sug li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #dfe8f2;padding-bottom:8px}
+/* reviews */
+.scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.score{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px}
+.score b{display:block;font:900 46px/1 var(--disp);color:var(--blue2)}.score span{font-size:15px;color:var(--mut)}
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+blockquote{margin:0;background:var(--card);border-left:6px solid var(--orange);border-radius:6px 14px 14px 6px;padding:18px 20px}
+blockquote p{font-size:19px;line-height:1.45;margin-bottom:10px}blockquote footer{font-size:14px;color:var(--mut)}
+@media(max-width:600px){.scores{grid-template-columns:1fr}.score{display:flex;align-items:baseline;gap:12px}}
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.story p{font-size:18px;color:#d6e4f3;max-width:56ch}
+.facts{display:grid;gap:12px;list-style:none;padding:0;margin:0}
+.facts li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:12px;padding:14px}
+.facts b{font:900 30px/1 var(--disp);color:var(--orange)}
+@media(max-width:860px){.story{grid-template-columns:1fr}}
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:17px}td{padding:10px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap}
+tr.today td{font-weight:700;color:var(--blue2)}
+.map{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden}
+.map svg{width:100%;height:auto}
+.map .meta{padding:16px 18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+/* footer */
+.foot{background:var(--deep);color:#c9d8ea;padding:34px max(5vw,18px) 110px;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
+.demo{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap}.demo em{font-style:normal;font-size:12px;font-weight:700;border:1.5px solid #7f97b3;border-radius:6px;padding:2px 8px}
+.demo a{color:#fff}
+/* mobile action bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:var(--blue);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(0,30,70,.25)}
+.bar a,.bar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border-radius:12px;color:#fff;text-decoration:none;font:700 14px var(--body);background:rgba(255,255,255,.12);border:0;cursor:pointer}
+.bar .o{background:var(--orange);color:#1a0d02}.bar svg{width:20px;height:20px}
+@media(max-width:860px){.bar{display:grid}}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(4,16,33,.55);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--ice);color:var(--ink);z-index:61;transform:translateX(102%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
+.open .scrim{opacity:1;pointer-events:auto}.open .drawer{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;background:var(--blue);color:#fff;padding-top:max(16px,env(safe-area-inset-top))}
+.dh h3{font-size:30px}.x{width:44px;height:44px;border-radius:10px;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:26px;cursor:pointer}
+.db{flex:1;overflow-y:auto;padding:16px 18px}
+.ci{padding:12px 0;border-bottom:1px solid var(--line)}
+.ci .t{display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.qty{display:flex;align-items:center;gap:6px;margin-top:8px}.qty button{width:40px;height:40px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 20px var(--body);cursor:pointer}
+.qty span{min-width:28px;text-align:center;font-weight:700}
+.ci input,.f input,.f select,.f textarea{width:100%;min-height:46px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:16px var(--body);padding:8px 12px;margin-top:8px}
+.f label{display:block;font-weight:700;margin-top:14px}
+.df{padding:14px 18px;border-top:2px solid var(--line);background:var(--card)}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin-bottom:10px}
+.ticket{background:#fff;color:#0b2341;border-radius:14px;padding:20px;border-top:10px solid var(--orange);font-size:16px}
+.ticket h4{font:900 34px/1 var(--disp);margin:0 0 8px}
+.err{color:var(--red);font-weight:700;font-size:15px;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:#0b2341;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;opacity:0;transition:.2s;z-index:70;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media(min-width:861px){.toast{bottom:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="btn btn--org" href="#menu" style="position:absolute;left:-999px" onfocus="this.style.left='12px'" onblur="this.style.left='-999px'">Skip to menu</a>
+
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top"><i aria-hidden="true"></i>Blue Line Deli</a>
+ <nav aria-label="Main"><a href="#lineup">Heroes</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a></nav>
+ <button class="cartbtn" type="button" data-open aria-label="Open your order">Your order <b id="cc">0</b></button>
+</div></header>
+
+<section class="band band--blue" id="top">
+ <div class="wrap hero">
+  <div>
+   <div class="status" id="status"><span class="lamp" id="lamp"></span><span id="stxt">Open daily 6 AM to 2 PM</span></div>
+   <h1>Blue Line Deli <span>&amp; Bagels</span></h1>
+   <p class="lede">Hand-rolled bagels, breakfast hot off the grill and hockey-named heroes, right on Carleton Ave in East Islip.</p>
+   <div class="ctas">
+    <button class="btn btn--org" type="button" data-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>Order ahead for pickup</button>
+    <a class="btn btn--ghost" href="tel:+16316505680"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>(631) 650-5680</a>
+   </div>
+   <div class="proof"><span><b>4.8 ★</b> from 200+ DoorDash ratings</span><span><b>Every team</b> welcome, wear your jersey</span></div>
+  </div>
+  <svg class="rink" viewBox="0 0 640 440" role="img" aria-label="Drawing of a hockey rink with an egg, bacon and cheese bagel sandwich on center ice">
+   <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfeaf5"/></linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6a45a"/><stop offset=".55" stop-color="#c47b31"/><stop offset="1" stop-color="#8f531c"/></linearGradient>
+    <linearGradient id="bagb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d48d42"/><stop offset="1" stop-color="#8a4f1a"/></linearGradient>
+    <radialGradient id="sh"><stop offset="0" stop-color="#0b2341" stop-opacity=".35"/><stop offset="1" stop-color="#0b2341" stop-opacity="0"/></radialGradient>
+    <g id="dot"><ellipse rx="4" ry="2.2" fill="#fff4dc"/></g>
+   </defs>
+   <rect x="14" y="14" width="612" height="412" rx="150" fill="#f47d30"/>
+   <rect x="26" y="26" width="588" height="388" rx="140" fill="url(#ice)"/>
+   <path d="M60 60 L120 40 M520 400 L580 380 M70 360 L140 395" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+   <rect x="182" y="26" width="16" height="388" fill="#00539b"/>
+   <rect x="442" y="26" width="16" height="388" fill="#00539b"/>
+   <rect x="315" y="26" width="10" height="388" fill="#d2202f"/>
+   <rect x="88" y="26" width="4" height="388" fill="#d2202f" opacity=".7"/><rect x="548" y="26" width="4" height="388" fill="#d2202f" opacity=".7"/>
+   <path d="M92 196 a22 24 0 0 1 0 48z" fill="#7fb3e6" stroke="#d2202f" stroke-width="3"/><path d="M548 196 a22 24 0 0 0 0 48z" fill="#7fb3e6" stroke="#d2202f" stroke-width="3"/>
+   <circle cx="320" cy="220" r="108" fill="none" stroke="#00539b" stroke-width="5"/>
+   <circle cx="130" cy="120" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/><circle cx="130" cy="320" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/>
+   <circle cx="510" cy="120" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/><circle cx="510" cy="320" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/>
+   <ellipse cx="320" cy="300" rx="130" ry="20" fill="url(#sh)"/>
+   <!-- bottom bagel -->
+   <path d="M210 262 q110 44 220 0 l-4 18 q-106 40 -212 0z" fill="url(#bagb)"/>
+   <ellipse cx="320" cy="262" rx="110" ry="22" fill="#b06a28"/>
+   <!-- bacon -->
+   <path d="M206 252 q14 -14 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 l2 10 q-14 12 -28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-28 0 t-28 0z" fill="#9c3220"/>
+   <path d="M214 254 q12 -8 22 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" fill="none" stroke="#f2b8a4" stroke-width="3"/>
+   <!-- egg -->
+   <path d="M214 240 q106 34 212 0 q6 12 -6 18 q-100 30 -200 0 q-12 -6 -6 -18z" fill="#fffaf0"/>
+   <ellipse cx="300" cy="244" rx="34" ry="10" fill="#ffc93c"/>
+   <!-- cheese -->
+   <path d="M208 226 l224 0 l-8 14 l-10 26 l-12 -22 l-40 6 l-8 30 l-14 -32 l-70 4 l-10 22 l-10 -24 l-34 -6z" fill="#ffb81f"/>
+   <!-- top bagel -->
+   <path d="M206 228 q0 -62 114 -66 q114 4 114 66 q-114 26 -228 0z" fill="url(#bag)"/>
+   <path d="M236 196 q84 -40 168 0" fill="none" stroke="#f6cf96" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+   <use href="#dot" x="262" y="190"/><use href="#dot" x="290" y="178"/><use href="#dot" x="322" y="174"/><use href="#dot" x="352" y="180"/><use href="#dot" x="382" y="192"/>
+   <use href="#dot" x="276" y="206"/><use href="#dot" x="310" y="196"/><use href="#dot" x="342" y="198"/><use href="#dot" x="372" y="208"/><use href="#dot" x="246" y="210"/><use href="#dot" x="402" y="212"/>
+   <!-- puck -->
+   <ellipse cx="470" cy="352" rx="26" ry="9" fill="#0b2341" opacity=".25"/><ellipse cx="468" cy="344" rx="26" ry="9" fill="#151a22"/><rect x="442" y="336" width="52" height="8" fill="#151a22"/><ellipse cx="468" cy="336" rx="26" ry="9" fill="#2c3440"/>
+  </svg>
+ </div>
+</section>
+<div class="rl"></div>
+
+<section class="band" id="lineup">
+ <div class="wrap">
+  <div class="head"><div><h2>The starting lineup</h2><p class="mut">Fourteen house heroes, each named for a piece of hockey. Every one is $18.50 and built to order.</p></div>
+   <a class="btn btn--blue" href="#menu">See the full menu</a></div>
+  <div class="line" id="line"></div>
+ </div>
+</section>
+<div class="bl"></div>
+
+<section class="band" id="menu">
+ <div class="wrap">
+  <div class="head"><div><h2>Full menu</h2><p class="mut">Breakfast all morning, heroes and salads all day. Tap + to add to your pickup order.</p></div></div>
+  <div class="tools"><label class="search"><span style="position:absolute;left:-999px">Search the menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search bacon, tuna, everything bagel…" autocomplete="off"></label></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="mgrid" id="mlist"></div>
+  <p class="note">Prices are from the shop's own online ordering menu and may change in store.</p>
+ </div>
+</section>
+
+<section class="band band--deep" id="catering">
+ <div class="wrap">
+  <div class="head"><div><h2>Catering and party trays</h2><p style="color:#c7d8eb">Office breakfast, team practice, a christening or game night. Order the night before and it's packed and ready when you walk in.</p></div></div>
+  <div class="cat">
+   <div class="trays" id="trays"></div>
+   <aside class="planner" aria-labelledby="ph">
+    <h3 id="ph">How many people?</h3>
+    <label for="ppl">Guests</label>
+    <input id="ppl" type="range" min="6" max="80" value="20">
+    <div class="big" id="pn">20 people</div>
+    <ul class="sug" id="sug"></ul>
+    <button class="btn btn--org" type="button" id="addplan" style="width:100%">Add this spread to my order</button>
+    <p class="note" style="color:#4a5f78">Party heroes are priced by the foot and confirmed when we call you back.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+<div class="rl"></div>
+
+<section class="band" id="reviews">
+ <div class="wrap">
+  <div class="head"><div><h2>What East Islip is saying</h2></div></div>
+  <div class="scores">
+   <div class="score"><b>4.8</b><span>DoorDash, 200+ ratings</span></div>
+   <div class="score"><b>5.0</b><span>Uber Eats, 29 ratings</span></div>
+   <div class="score"><b>#4</b><span>Sandwiches in East Islip on Atly</span></div>
+  </div>
+  <div class="quotes">
+   <blockquote><p>“Best breakfast sandwich I've ever had!!!”</p><footer>Adela, DoorDash</footer></blockquote>
+   <blockquote><p>“These bagels are crispy with a chewy center. The store is immaculately clean.”</p><footer>The Five Road Trippers, Tripadvisor, Dec 2022</footer></blockquote>
+   <blockquote><p>“I ordered a few dozen of the plain bagels for a family brunch. They were just perfect.”</p><footer>The Five Road Trippers, Tripadvisor, Jul 2023</footer></blockquote>
+   <blockquote><p>“The staff here are the nicest people, making my breakfast easier.”</p><footer>Customer review on Atly</footer></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="band band--blue" id="story">
+ <div class="wrap story">
+  <div>
+   <h2>Every team welcome</h2>
+   <p style="margin-top:16px">Blue Line started in Huntington in March 2020, built by a lifelong Islanders fan whose family has been rolling bagels for decades. In December 2021 it came to Carleton Ave, so East Islip could have a deli that knows your order and loves hockey as much as you do.</p>
+   <p>Wear your jersey, talk last night's game and grab a turn on the air hockey table while your sandwich comes off the grill. Rangers fans too. We'll still feed you.</p>
+  </div>
+  <ul class="facts">
+   <li><b>2020</b><span>The first Blue Line opens in Huntington</span></li>
+   <li><b>2021</b><span>Blue Line bagels go to UBS Arena for Islanders home games</span></li>
+   <li><b>217</b><span>Carleton Ave, East Islip, open since December 2021</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="visit">
+ <div class="wrap">
+  <div class="head"><div><h2>Come by the rink</h2><p class="mut">217 Carleton Ave, East Islip, NY 11730</p></div></div>
+  <div class="visit">
+   <div>
+    <table aria-label="Opening hours"><tbody id="hours"></tbody></table>
+    <p class="note">Online orders are taken until 1:20 PM. Weekend mornings get busy, so order ahead to skip the line.</p>
+    <div class="ctas" style="margin-top:18px">
+     <a class="btn btn--blue" href="tel:+16316505680">Call (631) 650-5680</a>
+     <a class="btn btn--ghost" style="color:var(--blue2)" href="https://www.google.com/maps/dir/?api=1&amp;destination=217+Carleton+Ave+East+Islip+NY+11730">Get directions</a>
+    </div>
+   </div>
+   <div class="map">
+    <svg viewBox="0 0 520 300" role="img" aria-label="Map sketch of Carleton Ave in East Islip with the deli marked">
+     <rect width="520" height="300" fill="var(--ice2)"/>
+     <path d="M0 230 L520 206" stroke="var(--line)" stroke-width="14"/>
+     <path d="M262 0 L248 300" stroke="#fff" stroke-width="34"/><path d="M262 0 L248 300" stroke="var(--orange)" stroke-width="4" stroke-dasharray="14 12"/>
+     <text x="276" y="40" font-size="15" font-weight="700" fill="var(--ink)" font-family="Atkinson Hyperlegible,sans-serif">Carleton Ave</text>
+     <path d="M0 90 L250 96 M268 96 L520 88" stroke="var(--line)" stroke-width="12"/>
+     <g transform="translate(220 118)"><ellipse cx="20" cy="58" rx="16" ry="5" fill="#0b2341" opacity=".25"/><path d="M20 0a20 20 0 0 1 20 20c0 15-20 36-20 36S0 35 0 20A20 20 0 0 1 20 0z" fill="#00539b"/><circle cx="20" cy="20" r="8" fill="#f47d30"/></g>
+     <rect x="96" y="132" width="114" height="34" rx="8" fill="#00539b"/><text x="153" y="154" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Atkinson Hyperlegible,sans-serif">Blue Line Deli</text>
+    </svg>
+    <div class="meta"><span><b>217 Carleton Ave</b>, East Islip</span><a class="btn btn--blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=217+Carleton+Ave+East+Islip+NY+11730">Open in Maps</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="foot"><div class="wrap">
+ <div><b style="font:900 24px var(--disp);color:#fff">Blue Line Deli &amp; Bagels</b><br>217 Carleton Ave, East Islip, NY 11730 · (631) 650-5680</div>
+ <div class="demo"><em>Demo</em><span>Website preview by <a href="https://sodaro-sites.github.io/">Sodaro Sites</a></span></div>
+</div></footer>
+
+<div class="bar" aria-label="Quick actions">
+ <a href="tel:+16316505680"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call</a>
+ <button class="o" type="button" data-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6h15l-2 9H8L6 3H3"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg><span>Order <span id="cc2"></span></span></button>
+ <a href="https://www.google.com/maps/dir/?api=1&amp;destination=217+Carleton+Ave+East+Islip+NY+11730"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Directions</a>
+</div>
+
+<div id="shell">
+ <div class="scrim" data-close></div>
+ <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dt" id="drawer">
+  <div class="dh"><h3 id="dt">Your pickup order</h3><button class="x" type="button" data-close aria-label="Close">×</button></div>
+  <div class="db" id="db"></div>
+  <div class="df" id="df"></div>
+ </aside>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const money=n=>'$'+n.toFixed(2);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HEROES=[
+ ["The Blue Liner","Chicken cutlet, bacon, American and Russian dressing on garlic toast","The defenseman who holds the blue line. Our house sandwich."],
+ ["The Hat Trick","Turkey, ham, roast beef, American, lettuce, tomato, mayo","Three goals in one game. Three meats on one hero."],
+ ["The Five Hole","Chicken cutlet, jack cheese, hot sauce, lettuce, tomato","The gap between a goalie's pads, and the spicy one on the board."],
+ ["The Zamboni","Chicken cutlet, American, bacon, lettuce, tomato, mayo","The machine that cleans the ice. This one cleans the plate."],
+ ["The Jimmy B","Hot roast beef, bacon, mozzarella and gravy on garlic toast","A house original, served hot."],
+ ["The 5 Minute Major","Grilled roast beef, American, fried onions, brown gravy","The big penalty. Worth the time in the box."],
+ ["The Playmaker","Pastrami, melted Swiss, coleslaw, Russian dressing","The one who sets everybody up."],
+ ["The Wrist Shot","Roast beef, jack cheese, bacon, BBQ sauce, lettuce","Quick release, big finish."],
+ ["The Poke Check","Roast beef, turkey, ham, Swiss, American, lettuce, tomato, mayo","Stick the puck away before the shot. Five fillings deep."],
+ ["The Godfather","Ham, salami, pepperoni, provolone, lettuce, tomato, oil and vinegar","The Italian combo, done right."],
+ ["The Butterfly","Turkey, bacon, lettuce, tomato, mayo","The goalie's drop to the knees. The classic club move."],
+ ["The Deflection","Tuna salad, American, lettuce, tomato","A tip off the stick. Tuna melt energy."],
+ ["The Toy Department","Grilled chicken, ham, Swiss, lettuce, tomato","Hockey talk for the press box."],
+ ["Philly Cheesesteak","Roast beef, peppers, onions, cheese","No hockey name needed."]];
+const MENU={
+ "Egg sandwiches":[["1 Egg or Egg White",5.99,"On a bagel, roll or plate. Comes with a 12 oz coffee or tea, or a 6 oz OJ","Popular"],["2 Eggs or Egg Whites",6.75,"On a bagel, roll or plate"],["Any Bagel with Cream Cheese",6.00,"Boiled and baked, then spread thick"],["Bagel with Butter",4.19,""],["Flagel with Butter",4.89,"The flat, crunchy bagel"],["Flagel with Cream Cheese",6.99,""]],
+ "Breakfast wraps":[["American Wrap",14.25,"Eggs, bacon, cheese, home fries","Popular"],["Farmers Wrap",15.25,"Sausage, bacon, onions, cheese","Popular"],["Italian Wrap",14.25,"Eggs, sausage, provolone, home fries"],["Mediterranean Wrap",14.25,"Eggs, tomato, spinach, feta, home fries"],["Spanish Wrap",14.25,"Eggs, ham, cheddar, home fries, salsa"],["Egg White Wrap",14.25,"Egg whites, spinach, mushrooms"],["Classic Egg Wrap",14.25,"Sautéed onions, mushrooms, cheese"]],
+ "Off the grill":[["Hungry Man",18.49,"3 eggs, sausage, bacon, ham and cheese on a hero","Popular"],["Pancakes",14.75,"Three per order. Blueberries or chocolate chips extra"],["French Toast",14.75,"Three slices"]],
+ "Omelettes":[["Cheese Omelette",14.75,""],["Western Omelette",16.25,"3 eggs, onions, peppers, ham"],["Farmers Omelette",18.49,"3 eggs, onions, sausage, bacon, cheese"],["Spanish Omelette",16.25,"3 eggs, ham, cheddar, home fries, salsa"],["Greek Omelette",16.25,"3 eggs, feta, tomato, spinach, onions"],["L.E.O. Omelette",17.79,"3 eggs, onions, nova lox"],["Monster Omelette",19.75,"3 eggs, sausage, bacon, ham, cheese"],["Build Your Own Omelette",17.79,"Any 4 toppings"]],
+ "Specialty heroes":HEROES.map(h=>[h[0],18.50,h[1]]),
+ "Salads & sandwiches":[["Chicken Salad Sandwich",13.99,"On a roll, bagel or wrap. Hero extra"],["Tuna Salad Sandwich",13.99,"On a roll, bagel or wrap. Hero extra"],["Vegetable Tuna Sandwich",13.99,""],["Egg Salad Sandwich",10.99,""],["Shrimp Salad Sandwich",13.75,""],["Seafood Salad Sandwich",13.75,"Crab and shrimp in a creamy dressing"],["Quesadilla",15.75,"One meat and cheese. Toppings extra"],["Chicken Salad, ½ lb",7.99,""],["Tuna Salad, ½ lb",7.99,""],["Egg Salad, ½ lb",5.29,""],["Shrimp Salad, ½ lb",11.29,""]],
+ "Bagels & bakery":[["Bagels, dozen",30.00,"Two free with every dozen. Plain, sesame, poppy, everything, cinnamon raisin, egg, whole wheat, pumpernickel, salt, garlic, onion and more","Popular"],["Mini Bagels, dozen",13.35,"Plain, everything or sesame"],["Flagel",3.75,"Plain, poppy, sesame or everything"],["Muffin",5.20,"Blueberry, corn, chocolate chip, double chocolate, banana chip, cappuccino"],["Bakery",5.20,"Brownies, crumb cake, cookies and more"]],
+ "Spreads & nova":[["Plain Cream Cheese",5.85,"On a bagel or by the ½ lb"],["Scallion Cream Cheese",7.00,""],["Veggie Cream Cheese",7.00,""],["Walnut Raisin Cream Cheese",7.00,""],["Lox Spread",8.50,""],["Bacon Cream Cheese",6.50,""],["Jalapeño Cheddar Cream Cheese",6.50,""],["Nut & Honey Cream Cheese",6.50,""],["Strawberry Cream Cheese",6.50,""],["Cream Cheese & Nova",16.29,"On your bagel"],["Sliced Nova, ½ lb",22.00,""]],
+ "Coffee & tea":[["Hot Coffee, 12 oz",2.95,"Regular or decaf. 16 oz $3.59, 20 oz $4.25"],["Hot Coffee, 16 oz",3.59,""],["Hot Coffee, 20 oz",4.25,""],["Hot Chocolate, 12 oz",2.95,""],["Tea, 12 oz",2.95,"Hot or iced"],["Iced Coffee, small",3.59,""],["Iced Coffee, medium",4.59,""],["Iced Coffee, large",5.29,""],["Iced Tea, large",5.29,""]]};
+const TRAYS=[
+ ["Bagels by the dozen",30.00,"Fourteen bagels for the price of twelve, mixed however you like"],
+ ["Mini bagels by the dozen",13.35,"Plain, everything and sesame. Easy for kids and meetings"],
+ ["Cream cheese, ½ lb",5.85,"Plain. Scallion, veggie and walnut raisin are $7.00"],
+ ["Tuna or chicken salad, ½ lb",7.99,"Build your own bagel bar"],
+ ["Sliced nova, ½ lb",22.00,"For the brunch that needs to impress"],
+ ["Party hero, 3 ft",null,"Any of our heroes, cut and wrapped. Feeds about 10 to 12"],
+ ["Party hero, 6 ft",null,"For the big game, the graduation or the whole team. Feeds about 20 to 25"]];
+
+/* cart */
+let cart=[];try{cart=JSON.parse(localStorage.getItem('bld-cart')||'[]')}catch(e){cart=[]}
+const save=()=>{try{localStorage.setItem('bld-cart',JSON.stringify(cart))}catch(e){}};
+let step='cart',placed=null;
+function add(name,price){const f=cart.find(c=>c.n===name);if(f)f.q++;else cart.push({n:name,p:price,q:1,note:''});save();count();toast(name+' added');if(document.body.classList.contains('open'))render()}
+function count(){const n=cart.reduce((a,c)=>a+c.q,0);$('#cc').textContent=n;$('#cc2').textContent=n?'('+n+')':''}
+let tt;function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1600)}
+function flash(b){b.classList.add('ok');const o=b.textContent;b.textContent=b.classList.contains('plus')?'✓':'Added';setTimeout(()=>{b.classList.remove('ok');b.textContent=o},900)}
+
+/* lineup */
+$('#line').innerHTML=HEROES.map((h,i)=>`<article class="jer"><h3>${esc(h[0])}</h3><p class="ing">${esc(h[1])}</p><p class="talk">${esc(h[2])}</p><div class="row"><span class="price">$18.50</span><button class="add" type="button" data-h="${i}">Add to order</button></div></article>`).join('');
+$('#line').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(!b)return;add(HEROES[b.dataset.h][0],18.5);flash(b)});
+
+/* menu */
+const cats=Object.keys(MENU);let cur=cats[0];
+$('#tabs').innerHTML=cats.map(c=>`<button class="tab" role="tab" type="button" aria-selected="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+function drawMenu(){const q=$('#q').value.trim().toLowerCase();let rows=[];
+ if(q){cats.forEach(c=>MENU[c].forEach(it=>{if((it[0]+' '+it[2]+' '+c).toLowerCase().includes(q))rows.push(it)}))}else rows=MENU[cur];
+ document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',!q&&t.dataset.c===cur));
+ $('#mlist').innerHTML=rows.length?rows.map(it=>`<div class="mi"><h4>${esc(it[0])}${it[3]?'<span class="tag">'+esc(it[3])+'</span>':''}</h4><span class="price">${money(it[1])}</span><button class="plus" type="button" aria-label="Add ${esc(it[0])}" data-n="${esc(it[0])}" data-p="${it[1]}">+</button>${it[2]?`<p>${esc(it[2])}</p>`:''}</div>`).join(''):`<p class="empty">Nothing matches “${esc(q)}”. Try bacon, egg or everything.</p>`}
+$('#tabs').addEventListener('click',e=>{const t=e.target.closest('[data-c]');if(!t)return;cur=t.dataset.c;$('#q').value='';drawMenu()});
+$('#q').addEventListener('input',drawMenu);
+$('#mlist').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;add(b.dataset.n,+b.dataset.p);flash(b)});
+drawMenu();
+
+/* catering */
+$('#trays').innerHTML=TRAYS.map((t,i)=>`<div class="tray"><h4>${esc(t[0])}</h4><p>${esc(t[2])}</p><div class="side">${t[1]?`<span class="price">${money(t[1])}</span>`:`<span class="q">Price by phone</span>`}<button class="add" type="button" data-t="${i}">Add</button></div></div>`).join('');
+$('#trays').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;const t=TRAYS[b.dataset.t];add(t[0],t[1]);flash(b)});
+function plan(){const p=+$('#ppl').value;const doz=Math.ceil(p*1.5/14);const cc=Math.max(1,Math.ceil(p/8));const hero=p>=14?(p>22?'Party hero, 6 ft':'Party hero, 3 ft'):null;
+ $('#pn').textContent=p+' people';
+ const items=[["Bagels by the dozen",30,doz],["Cream cheese, ½ lb",5.85,cc]];if(hero)items.push([hero,null,1]);
+ $('#sug').innerHTML=items.map(i=>`<li><span>${i[2]} × ${esc(i[0])}</span><b>${i[1]?money(i[1]*i[2]):'By phone'}</b></li>`).join('');return items}
+$('#ppl').addEventListener('input',plan);
+$('#addplan').addEventListener('click',()=>{plan().forEach(i=>{for(let k=0;k<i[2];k++)add(i[0],i[1])});toast('Spread added to your order')});
+plan();
+
+/* hours + open status in New York time */
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function nyNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'long',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:days.indexOf(g('weekday')),m:(+g('hour'))*60+(+g('minute'))}}
+const now=nyNow();
+$('#hours').innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr class="${d===now.d?'today':''}"><td>${days[d]}${d===now.d?' (today)':''}</td><td>6:00 AM – 2:00 PM</td></tr>`).join('');
+const open=now.m>=360&&now.m<840;
+if(open){$('#lamp').classList.add('on');const left=840-now.m;$('#stxt').textContent=left<=60?'Open now, closing at 2 PM':'Open now until 2 PM'}else{$('#stxt').textContent=now.m<360?'Opens today at 6 AM':'Closed now. Opens tomorrow at 6 AM'}
+
+/* drawer */
+function slots(){const out=[];const n=nyNow();const ok=n.m>=360&&n.m<800;
+ const mk=(label,start)=>{for(let m=start;m<=800;m+=15){const h=Math.floor(m/60),mi=m%60;out.push(label+' '+((h%12)||12)+':'+String(mi).padStart(2,'0')+(h<12?' AM':' PM'))}};
+ if(ok)mk('Today',Math.max(375,Math.ceil((n.m+20)/15)*15));mk(n.m<360?'Today':'Tomorrow',375);return out}
+function render(){const db=$('#db'),df=$('#df');
+ if(step==='done'){db.innerHTML=`<div class="ticket"><h4>Order #${placed.no}</h4><p><b>${esc(placed.name)}</b>, pickup ${esc(placed.time)}</p>${placed.items.map(c=>`<p style="margin:4px 0">${c.q} × ${esc(c.n)}${c.note?`<br><i style="color:#b4500f">Note: ${esc(c.note)}</i>`:''}</p>`).join('')}<p style="margin-top:12px"><b>Total ${esc(placed.total)}</b></p></div><p class="note">This is a website preview, so no order was sent. On the live site, the counter gets this ticket instantly with every note printed in orange.</p>`;
+  df.innerHTML=`<button class="btn btn--blue" type="button" id="again" style="width:100%">Start a new order</button>`;return}
+ if(!cart.length){db.innerHTML=`<p style="font-size:19px;margin-top:10px"><b>Your order is empty.</b></p><p class="mut">Add a Blue Liner, a dozen bagels or a coffee from the menu, then pick a pickup time.</p>`;df.innerHTML=`<a class="btn btn--org" href="#menu" data-close style="width:100%">Browse the menu</a>`;return}
+ const sub=cart.reduce((a,c)=>a+(c.p||0)*c.q,0),quote=cart.some(c=>c.p==null);
+ if(step==='cart'){db.innerHTML=cart.map((c,i)=>`<div class="ci"><div class="t"><span>${esc(c.n)}</span><span>${c.p==null?'By phone':money(c.p*c.q)}</span></div><div class="qty"><button type="button" data-d="${i}" aria-label="One less">−</button><span>${c.q}</span><button type="button" data-u="${i}" aria-label="One more">+</button></div><input data-note="${i}" value="${esc(c.note)}" placeholder="Notes: toasted, no tomato, extra crispy bacon…" aria-label="Notes for ${esc(c.n)}"></div>`).join('');
+  df.innerHTML=`<div class="tot"><span>Subtotal${quote?' + hero quote':''}</span><span>${money(sub)}</span></div><button class="btn btn--org" type="button" id="next" style="width:100%">Choose pickup time</button>`;return}
+ db.innerHTML=`<form class="f" id="cf" novalidate><label for="nm">Name for the order</label><input id="nm" autocomplete="name" required><label for="ph2">Phone, in case we have a question</label><input id="ph2" type="tel" inputmode="tel" autocomplete="tel" required><label for="tm">Pickup time</label><select id="tm">${slots().map(s=>`<option>${s}</option>`).join('')}</select><label for="pay">Payment</label><select id="pay"><option>Pay at pickup</option><option>Card online (on the live site)</option></select><p id="er" class="err" hidden></p></form>`;
+ df.innerHTML=`<div class="tot"><span>Total${quote?' + hero quote':''}</span><span>${money(sub)}</span></div><div style="display:flex;gap:10px"><button class="btn btn--ghost" style="color:var(--blue2)" type="button" id="back">Back</button><button class="btn btn--org" type="button" id="place" style="flex:1">Place pickup order</button></div>`}
+function openD(){document.body.classList.add('open');if(step==='done')step='cart';render();setTimeout(()=>$('#drawer .x').focus(),50)}
+function closeD(){document.body.classList.remove('open')}
+document.addEventListener('click',e=>{if(e.target.closest('[data-open]')){openD();return}if(e.target.closest('[data-close]')){closeD();return}
+ const d=e.target.closest('[data-d]'),u=e.target.closest('[data-u]');
+ if(d){const c=cart[d.dataset.d];c.q--;if(c.q<1)cart.splice(d.dataset.d,1);save();count();render()}
+ if(u){cart[u.dataset.u].q++;save();count();render()}
+ if(e.target.id==='next'){step='form';render()}
+ if(e.target.id==='back'){step='cart';render()}
+ if(e.target.id==='again'){step='cart';render()}
+ if(e.target.id==='place'){const nm=$('#nm').value.trim(),ph=$('#ph2').value.replace(/\D/g,'');const er=$('#er');
+  if(!nm||ph.length<10){er.hidden=false;er.textContent=!nm?'Add a name so we know whose order it is.':'Add a 10-digit phone number so we can reach you.';return}
+  const sub=cart.reduce((a,c)=>a+(c.p||0)*c.q,0);placed={no:100+Math.floor(Math.random()*900),name:nm,time:$('#tm').value,items:cart.slice(),total:money(sub)+(cart.some(c=>c.p==null)?' + hero quote':'')};
+  cart=[];save();count();step='done';render()}});
+document.addEventListener('input',e=>{const n=e.target.dataset&&e.target.dataset.note;if(n!=null&&cart[n]){cart[n].note=e.target.value;save()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+count();
+}
+</script>
+</body>
+</html>
