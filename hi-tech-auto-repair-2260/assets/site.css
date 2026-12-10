@@ -305,3 +305,9 @@ button,input,select,textarea{font:inherit; color:inherit}
 }
 
 @media (hover:hover){.wl-btn:hover svg{color:var(--c); filter:drop-shadow(0 0 8px var(--c))}}
+
+/* Language switch */
+.lang{display:flex; padding:3px; border-radius:9px; border:1px solid var(--line2); background:rgba(18,20,23,.6)}
+.lang button{min-width:40px; min-height:36px; padding:0 10px; border:0; border-radius:6px; background:transparent; color:var(--steel); font-weight:700; font-size:13px; font-stretch:110%; cursor:pointer; transition:background .2s, color .2s}
+.lang button[aria-pressed="true"]{background:var(--sig); color:#16130a}
+@media (max-width:640px){ .lang{margin-left:auto} .brand{margin-right:0} .nav{gap:10px} }

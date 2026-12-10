@@ -44,6 +44,10 @@
     <a href="#lights">Warning lights</a>
     <a href="#visit">Visit</a>
   </nav>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+    <button type="button" data-lang="es" aria-pressed="false" lang="es">ES</button>
+  </div>
   <a class="btn btn-sig btn-sm nav-book" href="#book">Request service</a>
   <button class="menu-btn" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span></button>
 </header>
@@ -240,7 +244,7 @@
       <div class="sent" id="sent" hidden>
         <div class="phone-mock" aria-label="Preview of the text the shop would receive">
           <p class="pm-head">New service request</p>
-          <p class="pm-bubble" id="pm-text"></p>
+          <p class="pm-bubble" id="pm-text" data-no-i18n></p>
           <p class="pm-time">Just now</p>
         </div>
         <div class="sent-copy">
@@ -351,6 +355,7 @@
   </div>
 </div>
 
+<script src="assets/es.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>

@@ -6,6 +6,9 @@
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  let lang = 'en';
+  const ES = window.I18N_ES || {};
+  const tr = t => (lang === 'es' && ES[t]) ? ES[t] : t;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const svg = (inner, vb = '0 0 24 24') => `<svg viewBox="${vb}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
 
@@ -125,8 +128,17 @@
   $('#f-svcs').innerHTML = SERVICES.map(s => `<label><input type="checkbox" value="${s.id}"><span>${s.name}</span></label>`).join('') + '<label><input type="checkbox" value="unsure"><span>Not sure, need a look</span></label>';
   const dayOpts = [];
   for (let d = 1; dayOpts.length < 6; d++) { const x = new Date(now); x.setDate(now.getDate() + d); if (x.getDay() !== 0) dayOpts.push(x); }
-  const fmtDay = x => x.toLocaleDateString('en-US', { weekday: 'short' });
-  $('#f-days').innerHTML = dayOpts.map((x, i) => `<label><input type="radio" name="day" value="${x.toDateString()}" ${i === 0 ? 'checked' : ''}><span>${i === 0 ? 'Tomorrow' : fmtDay(x)}<strong>${x.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</strong></span></label>`).join('');
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1).replace(/\.$/, '');
+  const renderDays = () => {
+    const sel = ($('input[name="day"]:checked') || {}).value;
+    const loc = lang === 'es' ? 'es-US' : 'en-US';
+    $('#f-days').innerHTML = dayOpts.map((x, i) => {
+      const on = sel ? sel === x.toDateString() : i === 0;
+      const md = lang === 'es' ? `${x.getDate()} ${x.toLocaleDateString(loc, { month: 'short' }).replace(/\.$/, '')}` : x.toLocaleDateString(loc, { month: 'short', day: 'numeric' });
+      return `<label><input type="radio" name="day" value="${x.toDateString()}" ${on ? 'checked' : ''}><span>${i === 0 ? 'Tomorrow' : cap(x.toLocaleDateString(loc, { weekday: 'short' }))}<strong>${md}</strong></span></label>`;
+    }).join('');
+  };
+  renderDays();
 
   const steps = $$('.bstep'), stepper = $$('.stepper li'), back = $('#b-back'), next = $('#b-next'), err = $('#form-err');
   let cur = 0;
@@ -167,7 +179,8 @@
       `${svcs.join(', ') || 'See notes'}\n` +
       (notes ? `"${notes}"\n` : '') +
       `${day.toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' })}, ${$('input[name="tod"]:checked').value.toLowerCase()} · ${$('input[name="drop"]:checked').value.toLowerCase()}\n` +
-      `${$('#f-name').value.trim()} · ${$('#f-phone').value.trim()}`;
+      `${$('#f-name').value.trim()} · ${$('#f-phone').value.trim()}` +
+      (lang === 'es' ? '\nPrefers Spanish / Prefiere español' : '');
     steps.forEach(s => s.classList.remove('on'));
     $('.stepper').hidden = true; $('.bnav').hidden = true; err.textContent = '';
     $('#sent').hidden = false;
@@ -186,7 +199,7 @@
     e.preventDefault();
     if (!$('#sent').hidden) $('#b-again').click();
     const box = $(`#f-svcs input[value="${a.dataset.bookSvc}"]`); if (box) box.checked = true;
-    if (a.dataset.bookNote) $('#f-notes').value = a.dataset.bookNote;
+    if (a.dataset.bookNote) $('#f-notes').value = tr(a.dataset.bookNote);
     $('#book').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
   });
 
@@ -207,7 +220,7 @@
   onScroll();
 
   const menuBtn = $('.menu-btn'), drawer = $('#drawer');
-  const setDrawer = open => { menuBtn.setAttribute('aria-expanded', open); menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); drawer.hidden = !open; document.body.style.overflow = open ? 'hidden' : ''; };
+  const setDrawer = open => { menuBtn.setAttribute('aria-expanded', open); menuBtn.setAttribute('aria-label', tr(open ? 'Close menu' : 'Open menu')); drawer.hidden = !open; document.body.style.overflow = open ? 'hidden' : ''; };
   menuBtn.addEventListener('click', () => setDrawer(drawer.hidden));
   $$('#drawer a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
 
@@ -244,5 +257,52 @@
   $('#tour-next').addEventListener('click', () => { if (ti < STEPS.length - 1) { ti++; paint(); } else closeTour(); });
   $('#tour-close').addEventListener('click', closeTour);
   $('#drawer-tour').addEventListener('click', () => { setDrawer(false); $('#tour-open').click(); });
+
+  /* ---------- English / Spanish ---------- */
+  const norm = t => t.replace(/\s+/g, ' ').trim();
+  const lookup = key => ES[key] || (/^\d+ of \d+$/.test(key) ? key.replace(' of ', ' de ') : null);
+  const ORIG = new WeakMap(), ORIG_ATTR = new WeakMap();
+  const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
+  const skip = el => !el || el.closest('script,style,svg,[data-no-i18n]');
+  const doText = n => {
+    if (skip(n.parentElement)) return;
+    if (!ORIG.has(n)) ORIG.set(n, n.nodeValue);
+    const en = ORIG.get(n), key = norm(en);
+    if (!key) return;
+    let out = en;
+    if (lang === 'es') { const t = lookup(key); if (t) out = en.match(/^\s*/)[0] + t + en.match(/\s*$/)[0]; }
+    if (n.nodeValue !== out) n.nodeValue = out;
+  };
+  const doAttrs = el => {
+    if (skip(el)) return;
+    let o = ORIG_ATTR.get(el);
+    if (!o) { o = {}; ATTRS.forEach(a => el.hasAttribute(a) && (o[a] = el.getAttribute(a))); ORIG_ATTR.set(el, o); }
+    for (const a in o) { const t = lang === 'es' ? lookup(norm(o[a])) : null; el.setAttribute(a, t || o[a]); }
+  };
+  const doTree = root => {
+    if (root.nodeType === 3) return doText(root);
+    if (root.nodeType !== 1) return;
+    doAttrs(root);
+    root.querySelectorAll('*').forEach(doAttrs);
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let n; while ((n = w.nextNode())) doText(n);
+  };
+  const META = { title: document.title, desc: $('meta[name="description"]').content };
+  const setLang = l => {
+    lang = l;
+    document.documentElement.lang = l;
+    document.title = l === 'es' ? (ES[META.title] || META.title) : META.title;
+    $('meta[name="description"]').content = l === 'es' ? (ES[META.desc] || META.desc) : META.desc;
+    $$('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+    renderDays();
+    doTree(document.body);
+    try { localStorage.setItem('ht-lang', l); } catch (e) {}
+  };
+  new MutationObserver(ms => { if (lang !== 'es') return; ms.forEach(m => m.addedNodes.forEach(doTree)); })
+    .observe(document.body, { childList: true, subtree: true });
+  $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  let start = new URLSearchParams(location.search).get('lang');
+  if (!start) { try { start = localStorage.getItem('ht-lang'); } catch (e) {} }
+  if (start === 'es') setLang('es');
   if (new URLSearchParams(location.search).has('tour')) $('#tour-open').click();
 })();
