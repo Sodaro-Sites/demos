@@ -190,10 +190,12 @@ tr.today td{font-weight:700;color:var(--blue2)}
     <linearGradient id="bagb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d48d42"/><stop offset="1" stop-color="#8a4f1a"/></linearGradient>
     <radialGradient id="sh"><stop offset="0" stop-color="#0b2341" stop-opacity=".35"/><stop offset="1" stop-color="#0b2341" stop-opacity="0"/></radialGradient>
     <g id="dot"><ellipse rx="4" ry="2.2" fill="#fff4dc"/></g>
+    <clipPath id="rc"><rect x="26" y="26" width="588" height="388" rx="140"/></clipPath>
    </defs>
    <rect x="14" y="14" width="612" height="412" rx="150" fill="#f47d30"/>
    <rect x="26" y="26" width="588" height="388" rx="140" fill="url(#ice)"/>
    <path d="M60 60 L120 40 M520 400 L580 380 M70 360 L140 395" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+   <g clip-path="url(#rc)">
    <rect x="182" y="26" width="16" height="388" fill="#00539b"/>
    <rect x="442" y="26" width="16" height="388" fill="#00539b"/>
    <rect x="315" y="26" width="10" height="388" fill="#d2202f"/>
@@ -202,6 +204,7 @@ tr.today td{font-weight:700;color:var(--blue2)}
    <circle cx="320" cy="220" r="108" fill="none" stroke="#00539b" stroke-width="5"/>
    <circle cx="130" cy="120" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/><circle cx="130" cy="320" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/>
    <circle cx="510" cy="120" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/><circle cx="510" cy="320" r="44" fill="none" stroke="#d2202f" stroke-width="3" opacity=".6"/>
+   </g>
    <ellipse cx="320" cy="300" rx="130" ry="20" fill="url(#sh)"/>
    <!-- bottom bagel -->
    <path d="M210 262 q110 44 220 0 l-4 18 q-106 40 -212 0z" fill="url(#bagb)"/>
@@ -429,17 +432,17 @@ const open=now.m>=360&&now.m<840;
 if(open){$('#lamp').classList.add('on');const left=840-now.m;$('#stxt').textContent=left<=60?'Open now, closing at 2 PM':'Open now until 2 PM'}else{$('#stxt').textContent=now.m<360?'Opens today at 6 AM':'Closed now. Opens tomorrow at 6 AM'}
 
 /* drawer */
-function slots(){const out=[];const n=nyNow();const ok=n.m>=360&&n.m<800;
- const mk=(label,start)=>{for(let m=start;m<=800;m+=15){const h=Math.floor(m/60),mi=m%60;out.push(label+' '+((h%12)||12)+':'+String(mi).padStart(2,'0')+(h<12?' AM':' PM'))}};
- if(ok)mk('Today',Math.max(375,Math.ceil((n.m+20)/15)*15));mk(n.m<360?'Today':'Tomorrow',375);return out}
+function fmt(m){const h=Math.floor(m/60),mi=m%60;return((h%12)||12)+':'+String(mi).padStart(2,'0')+(h<12?' AM':' PM')}
+function dayOpts(){const n=nyNow();const out=[];const today=n.m<800;const base=new Date();for(let i=today?0:1;out.length<7;i++){const d=new Date(base.getTime()+i*864e5);out.push({v:i,l:i===0?'Today':i===1?'Tomorrow':d.toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'long',month:'short',day:'numeric'})})}return out}
+function timeOpts(day){const n=nyNow();const start=day===0?Math.max(375,Math.ceil((n.m+20)/15)*15):375;const out=[];for(let m=start;m<=800;m+=15)out.push(fmt(m));return out}
 function render(){const db=$('#db'),df=$('#df');
  if(step==='done'){db.innerHTML=`<div class="ticket"><h4>Order #${placed.no}</h4><p><b>${esc(placed.name)}</b>, pickup ${esc(placed.time)}</p>${placed.items.map(c=>`<p style="margin:4px 0">${c.q} × ${esc(c.n)}${c.note?`<br><i style="color:#b4500f">Note: ${esc(c.note)}</i>`:''}</p>`).join('')}<p style="margin-top:12px"><b>Total ${esc(placed.total)}</b></p></div><p class="note">This is a website preview, so no order was sent. On the live site, the counter gets this ticket instantly with every note printed in orange.</p>`;
   df.innerHTML=`<button class="btn btn--blue" type="button" id="again" style="width:100%">Start a new order</button>`;return}
  if(!cart.length){db.innerHTML=`<p style="font-size:19px;margin-top:10px"><b>Your order is empty.</b></p><p class="mut">Add a Blue Liner, a dozen bagels or a coffee from the menu, then pick a pickup time.</p>`;df.innerHTML=`<a class="btn btn--org" href="#menu" data-close style="width:100%">Browse the menu</a>`;return}
  const sub=cart.reduce((a,c)=>a+(c.p||0)*c.q,0),quote=cart.some(c=>c.p==null);
- if(step==='cart'){db.innerHTML=cart.map((c,i)=>`<div class="ci"><div class="t"><span>${esc(c.n)}</span><span>${c.p==null?'By phone':money(c.p*c.q)}</span></div><div class="qty"><button type="button" data-d="${i}" aria-label="One less">−</button><span>${c.q}</span><button type="button" data-u="${i}" aria-label="One more">+</button></div><input data-note="${i}" value="${esc(c.note)}" placeholder="Notes: toasted, no tomato, extra crispy bacon…" aria-label="Notes for ${esc(c.n)}"></div>`).join('');
+ if(step==='cart'){db.innerHTML=cart.map((c,i)=>`<div class="ci"><div class="t"><span>${esc(c.n)}</span><span>${c.p==null?'By phone':money(c.p*c.q)}</span></div><div class="qty"><button type="button" data-d="${i}" aria-label="One less">−</button><span>${c.q}</span><button type="button" data-u="${i}" aria-label="One more">+</button></div><input data-note="${i}" value="${esc(c.note)}" placeholder="Add a note: toasted, no tomato, which hero…" aria-label="Notes for ${esc(c.n)}"></div>`).join('');
   df.innerHTML=`<div class="tot"><span>Subtotal${quote?' + hero quote':''}</span><span>${money(sub)}</span></div><button class="btn btn--org" type="button" id="next" style="width:100%">Choose pickup time</button>`;return}
- db.innerHTML=`<form class="f" id="cf" novalidate><label for="nm">Name for the order</label><input id="nm" autocomplete="name" required><label for="ph2">Phone, in case we have a question</label><input id="ph2" type="tel" inputmode="tel" autocomplete="tel" required><label for="tm">Pickup time</label><select id="tm">${slots().map(s=>`<option>${s}</option>`).join('')}</select><label for="pay">Payment</label><select id="pay"><option>Pay at pickup</option><option>Card online (on the live site)</option></select><p id="er" class="err" hidden></p></form>`;
+ db.innerHTML=`<form class="f" id="cf" novalidate><label for="nm">Name for the order</label><input id="nm" autocomplete="name" required><label for="ph2">Phone, in case we have a question</label><input id="ph2" type="tel" inputmode="tel" autocomplete="tel" required><label for="dy">Pickup day</label><select id="dy">${dayOpts().map(o=>`<option value="${o.v}">${o.l}</option>`).join('')}</select><label for="tm">Pickup time</label><select id="tm">${timeOpts(dayOpts()[0].v).map(t=>`<option>${t}</option>`).join('')}</select><p class="note" style="margin-top:8px">Catering and party heroes: please give us a day's notice.</p><label for="pay">Payment</label><select id="pay"><option>Pay at pickup</option><option>Card online (on the live site)</option></select><p id="er" class="err" hidden></p></form>`;
  df.innerHTML=`<div class="tot"><span>Total${quote?' + hero quote':''}</span><span>${money(sub)}</span></div><div style="display:flex;gap:10px"><button class="btn btn--ghost" style="color:var(--blue2)" type="button" id="back">Back</button><button class="btn btn--org" type="button" id="place" style="flex:1">Place pickup order</button></div>`}
 function openD(){document.body.classList.add('open');if(step==='done')step='cart';render();setTimeout(()=>$('#drawer .x').focus(),50)}
 function closeD(){document.body.classList.remove('open')}
@@ -452,8 +455,9 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-open]')){openD(
  if(e.target.id==='again'){step='cart';render()}
  if(e.target.id==='place'){const nm=$('#nm').value.trim(),ph=$('#ph2').value.replace(/\D/g,'');const er=$('#er');
   if(!nm||ph.length<10){er.hidden=false;er.textContent=!nm?'Add a name so we know whose order it is.':'Add a 10-digit phone number so we can reach you.';return}
-  const sub=cart.reduce((a,c)=>a+(c.p||0)*c.q,0);placed={no:100+Math.floor(Math.random()*900),name:nm,time:$('#tm').value,items:cart.slice(),total:money(sub)+(cart.some(c=>c.p==null)?' + hero quote':'')};
+  const sub=cart.reduce((a,c)=>a+(c.p||0)*c.q,0);placed={no:100+Math.floor(Math.random()*900),name:nm,time:$('#dy').selectedOptions[0].textContent+' at '+$('#tm').value,items:cart.slice(),total:money(sub)+(cart.some(c=>c.p==null)?' + hero quote':'')};
   cart=[];save();count();step='done';render()}});
+document.addEventListener('change',e=>{if(e.target.id==='dy'){$('#tm').innerHTML=timeOpts(+e.target.value).map(t=>`<option>${t}</option>`).join('')}});
 document.addEventListener('input',e=>{const n=e.target.dataset&&e.target.dataset.note;if(n!=null&&cart[n]){cart[n].note=e.target.value;save()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
 count();
