@@ -1,8 +1,8 @@
 /* Hi-Tech Auto Repair demo — Sodaro Sites */
 (() => {
   // Shop phone: fill in once confirmed, e.g. '+16315551234'. Until then call buttons point to the Visit section.
-  const PHONE = '';
-  const PHONE_LABEL = '';
+  const PHONE = '+16315337007';
+  const PHONE_LABEL = '(631) 533-7007';
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
