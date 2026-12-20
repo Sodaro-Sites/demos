@@ -1,0 +1,25 @@
+{
+  "name": "Levittown Chiropractic - Steven Jellen DC, PC",
+  "category": "Chiropractic",
+  "schema_type": "MedicalBusiness",
+  "address": "Levittown, New York 11756-2935",
+  "city": "Levittown",
+  "state": "New York",
+  "zip": "11756-2935",
+  "phone": "+15165795602",
+  "email": "jellendc@optonline.net",
+  "service_area": [
+    "Levittown, NY"
+  ],
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Levittown+Chiropractic+-+Steven+Jellen+DC%2C+PC+Levittown%2C+New+York+11756-2935",
+  "coordinates": {
+    "lat": 40.7264498,
+    "lon": -73.5272831
+  },
+  "checklist": [
+    "Use exactly this name, address and phone on Google, Facebook, Yelp and the website",
+    "Pick the primary category above in Google Business Profile",
+    "Add the hours and service area",
+    "Link the website and add 10+ real photos"
+  ]
+}
