@@ -1,0 +1,25 @@
+{
+  "name": "Sayville Athletic Club",
+  "category": "Pub & grill (craft beer, cocktails, American pub food, catering)",
+  "schema_type": "BarOrPub",
+  "address": "209 Railroad Avenue, Sayville, NY 11782",
+  "city": "Sayville",
+  "state": "New York",
+  "zip": "11782",
+  "phone": "(631) 319-1700",
+  "hours": "Not published - owner to confirm (a 2019 news article said lunch starts daily at 11:30 a.m. and the kitchen stays open late; the page shows this with a 'call to confirm' tag)",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Sayville+Athletic+Club+209+Railroad+Avenue+Sayville+NY+11782",
+  "checklist": [
+    "Hours: confirm days and closing times; page shows 'Lunch from 11:30 a.m., kitchen open late' (from a 2019 article) with a 'call to confirm' tag",
+    "Menu: confirm the six featured items (cheeseburger & fries, brisket, pastrami sandwich, wings, Philly cheese, salads) and their one-line descriptions, which are general wording from customer praise",
+    "Full menu, beer list and prices: not published, shown as 'Owner to confirm'",
+    "Drinks: confirm craft beer, local beer selection and cocktails; add any featured local breweries",
+    "Kids menu and high chairs: from a third-party listing (Atly), confirm still offered",
+    "Catering: confirm it is offered and add catering menu, minimums and how to order (shown as 'owner to confirm')",
+    "Confirm the 'Est. 2019' crest and the line 'Opened in October 2019, where Perry's Pub used to be' (from greaterlongisland.com)",
+    "Confirm the decor description (hunter-green walls, taxidermy, vintage sporting gear, two-inch maplewood bar top) is still accurate",
+    "'Open late' and 'short walk from the Sayville station' are from news and customer praise; confirm wording",
+    "Confirm the Facebook link facebook.com/sayvilleathleticclub is the right page",
+    "Add a real logo if there is one (the crest is a placeholder design) and real photos of the bar, food and room"
+  ]
+}

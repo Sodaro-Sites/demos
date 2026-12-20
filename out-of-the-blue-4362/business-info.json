@@ -1,0 +1,24 @@
+{
+  "name": "Out of the Blue",
+  "category": "Women's accessories and gift shop",
+  "schema_type": "Store",
+  "address": "89 Main Street, Sayville, NY",
+  "city": "Sayville",
+  "state": "New York",
+  "zip": "11782 (Sayville ZIP; not shown on the chamber listing - confirm. Left off the page and JSON-LD)",
+  "phone": "631-786-7895",
+  "hours": "Not published - owner to confirm",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Out%20of%20the%20Blue%2C%2089%20Main%20Street%2C%20Sayville%2C%20NY",
+  "checklist": [
+    "Hours: not published; page shows 'Call to confirm' with an 'Owner to confirm hours' tag",
+    "ZIP code: not on the listing, so the page shows 'Sayville, NY' only; confirm 11782",
+    "'A Sayville shop since 2012' / 'over a decade': based on an Aug 2012 Patch article about its opening at 52 South Main Street; the chamber now lists 89 Main Street. Confirm it is the same business and the year (tagged on page)",
+    "'Prices that feel easy' / affordable prices: from the owners' stated aim in the 2012 Patch article; confirm still accurate (tagged on page)",
+    "'New pieces for downtown Sayville': from the same 2012 article's stated aim; confirm wording (tagged on page)",
+    "Product list (rings, bracelets, earrings, necklaces, scarves, hair clips, pocketbooks) is from the 2012 Patch article; apparel and gifts are from the chamber categories. Confirm current stock and add or remove categories",
+    "Short tile captions (e.g. 'A little sparkle', 'A pop of color') are general copy, not specific inventory; owner can replace with real details",
+    "No reviews were found, so 'Why stop in' uses published facts only; add real customer praise themes later if available",
+    "No prices, brands, photos, owner names, gift wrapping or other services shown; add if the owner wants them",
+    "Logo/brand colors: none found; page uses a cobalt-and-blush palette and a text wordmark"
+  ]
+}

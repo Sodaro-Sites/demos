@@ -1,0 +1,28 @@
+{
+  "name": "Ronkonkoma Rare Coins & Books Inc",
+  "category": "Coin dealer / rare coins, books and collectibles shop",
+  "schema_type": "Store",
+  "address": "283 Portion Rd",
+  "city": "Lake Ronkonkoma",
+  "state": "New York",
+  "zip": "11779",
+  "phone": "(631) 379-1768",
+  "hours": "Not confirmed - owner to confirm. Listed online as Mon-Fri 10:30 AM-5:00 PM, Sat 11:00 AM-3:00 PM, Sun closed, but the same listing's FAQ says 9:00 AM-5:00 PM",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=283%20Portion%20Rd%2C%20Lake%20Ronkonkoma%2C%20NY%2011779",
+  "checklist": [
+    "Phone: the site uses (631) 379-1768 (uscoinshows.com). An older directory lists (631) 588-9222. Owner to confirm which number is current, and whether both still ring the shop",
+    "Hours: the page shows Mon-Fri 10:30-5:00, Sat 11:00-3:00, Sun closed 'as listed online' with an 'Owner to confirm' tag; the same listing's FAQ says 9:00 AM-5:00 PM. Owner to confirm the real hours",
+    "Hours are left out of the schema.org data until confirmed",
+    "Payment: 'Cash accepted' comes from the uscoinshows.com FAQ; other payment options marked 'Owner to confirm'",
+    "Collectibles & curiosities card (cards, records, comics, watches, paper ephemera) is based on what reviewers mention; tagged 'Current stock: owner to confirm'",
+    "Appraisals for coins, gold and watches (from atly); tagged 'Appraisal details: owner to confirm' (cost, whether by appointment, whether some items are referred out)",
+    "U.S. coins card mentions silver dollars and old certificates (reviewers mention Morgan silver dollars and a silver certificate); owner to confirm this fits the current stock",
+    "Buying: the 'Selling a coin, some silver or a whole collection?' block says the shop buys as well as sells (published: 'buys and sells'); owner to confirm they want walk-ins asked to call first",
+    "Reopened under new ownership in 2025 (from an Aug 2025 review); owner to confirm the wording and whether to name the new owner (atly names Theo; no name used on the page)",
+    "Instagram link https://www.instagram.com/ronkonkomararecoins/ (from the chamber page) in footer and schema sameAs; owner to confirm it is the shop's current account",
+    "Town: the address is in Lake Ronkonkoma (Town of Brookhaven per one directory); page says Lake Ronkonkoma",
+    "Business email (ronkonkomararecoins@gmail.com, chamber page) deliberately not shown on the page; add if the owner wants it",
+    "No photos used: hand-drawn coin, book and map art stands in; owner can supply real shop photos",
+    "No reviews, ratings or prices shown on the page"
+  ]
+}

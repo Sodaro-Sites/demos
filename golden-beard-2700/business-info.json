@@ -1,0 +1,29 @@
+{
+  "name": "Golden Beard",
+  "category": "Barbershop",
+  "schema_type": "HairSalon",
+  "address": "51 Carleton Ave, Unit A, Islip Terrace, NY 11752",
+  "city": "Islip Terrace",
+  "state": "New York",
+  "zip": "11752",
+  "phone": "Not published - main action is Book on Booksy",
+  "booking": "https://booksy.com/en-us/1136814_golden-beard_barber-shop_30599_islip-terrace",
+  "social": [
+    "https://www.instagram.com/goldenbeard_barbershop/",
+    "https://www.facebook.com/share/XHbgpZHgpmxx6jgJ/"
+  ],
+  "hours": "Not published - owner to confirm (Booksy showed 9:00 AM-9:00 PM for one day only; full week not captured)",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Golden+Beard+51+Carleton+Ave+Unit+A+Islip+Terrace+NY+11752",
+  "checklist": [
+    "Weekly opening hours: page says 'See live openings on Booksy' with an Owner to confirm tag; add the real weekly hours",
+    "Phone number: none published, so the header and final call-to-action use Book on Booksy instead of tap-to-call; add a phone if the owner wants one",
+    "All 15 service prices are Booksy list prices (labelled 'as listed on Booksy; confirm when you book'); Booksy also showed about 10% promo prices at capture, which the page does not show",
+    "Service durations and what each service includes (blackhead mask, hot towel, infrared/red light therapy, ozone steam, eyebrow shaping) are copied from Booksy; confirm they are current",
+    "Walk-ins welcome (from Booksy): confirm still true",
+    "Facebook link uses the share link from the research with its tracking parameter removed; confirm it opens the right page (or give the page's own address)",
+    "Instagram handle goldenbeard_barbershop: confirm",
+    "Map tile in the Hours card is a decorative illustration, not a real map; the Directions buttons open Google Maps",
+    "'Why locals come back' tiles are general wording from review themes (precision, beard detail, personal service, skincare add-ons, fair prices, calm clean shop); no quotes, names, ratings or counts shown",
+    "No photos used (hand-drawn SVG only); owner can send real shop and haircut photos"
+  ]
+}

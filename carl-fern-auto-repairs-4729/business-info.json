@@ -1,0 +1,25 @@
+{
+  "name": "Carl-Fern Auto Repairs",
+  "category": "Auto repair shop",
+  "schema_type": "AutoRepair",
+  "address": "285 Main St",
+  "city": "Holbrook",
+  "state": "New York",
+  "zip": "11741",
+  "phone": "631-676-5831",
+  "hours": "Not published - owner to confirm",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Carl-Fern%20Auto%20Repairs%2C%20285%20Main%20St%2C%20Holbrook%2C%20NY%2011741",
+  "checklist": [
+    "Hours: not published; shown as 'Call to confirm' with an 'Owner to confirm' tag in the Visit section",
+    "Prices: not published; shown as 'Prices - Owner to confirm' on the service order",
+    "10% discount for first responders and veterans: from the MapQuest description; confirm it is still offered and how to claim it (page says 'Ask about the discount when you call')",
+    "'Over 50 years' in the community (hero copy, Why section and the 'Over 50 Years' badge): from the MapQuest description; confirm",
+    "Family- and minority-owned: from the MapQuest description; confirm the owner wants it shown",
+    "Awards 'Jasper Shop of the Month' and 'Pro Shop award from Ford': from the MapQuest description; confirm wording and that the owner wants them shown (also in JSON-LD 'award')",
+    "Free same-day estimates, insurance paperwork handling, complimentary shuttle, free towing for vehicles it tows and repairs: from MapQuest; confirm each is still offered",
+    "AC certification for various refrigerants and computer programming: from MapQuest; confirm wording",
+    "'Domestic or import' wording on the All makes and models item: paraphrase of 'all makes and models'; confirm",
+    "Praise themes used as general copy (explains problem and fix clearly; communication, fair pricing and quality on engine work): from reviews; confirm owner is happy with them",
+    "Business name: chamber lists 'Carl-Fern Auto Repairs', MapQuest lists 'Ribeiro's Carl-Fern Auto Service Station' (shown as 'Also known as'); confirm preferred name"
+  ]
+}

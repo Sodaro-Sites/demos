@@ -1,0 +1,26 @@
+{
+  "name": "Hidden Beauty Salon/Boutique (also listed as Hidden Beauty Selfcare Boutique)",
+  "category": "Beauty salon / self-care boutique",
+  "schema_type": "BeautySalon",
+  "address": "967 Main St, Suite 9",
+  "city": "Holbrook",
+  "state": "New York",
+  "zip": "11741",
+  "phone": "(631) 648-8800",
+  "hours": "Not published - owner to confirm",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=967%20Main%20St%2C%20Suite%209%2C%20Holbrook%2C%20NY%2011741",
+  "checklist": [
+    "Services: no service list is published anywhere (chamber category is only 'Hair & Beauty'). The three cards (Hair & beauty, Self-care, The boutique) are kept general and tagged 'Service list / Treatments / Products carried: owner to confirm'",
+    "Service menu and prices: none published; a note on the page says 'Service menu & prices: owner to confirm' and asks visitors to call",
+    "Hours: not published; page says 'Call to confirm today's hours' with an 'Hours: owner to confirm' tag; hours left out of schema.org data",
+    "Booking: no online booking link found; the main button is 'Call to book' at (631) 648-8800. Owner to confirm they take bookings by phone, or supply a booking link",
+    "Business name: chamber lists 'Hidden Beauty Salon/Boutique', atly lists 'Hidden Beauty Selfcare Boutique'; page uses 'Hidden Beauty' with 'Salon · Boutique'. Owner to confirm preferred name",
+    "'Why people settle in' copy (clean and spa-like, calm and relaxed, a personal touch) paraphrases the atly summary; owner to confirm it fits",
+    "Visit steps say Hidden Beauty is in Suite 9 at 967 Main St (chamber and atly); owner to confirm any entrance or parking directions worth adding",
+    "Current activity not confirmed: chamber listing dates from June 2022 and no dated reviews were found; confirm the business is still open at this address",
+    "Business email (hiddenbeautyofny@gmail.com) and contact name (chamber page) deliberately not shown on the page",
+    "No social media or website found (web search turned up only the chamber page and atly); add links if the owner has them",
+    "No photos used: hand-drawn arch, door and botanical art stands in; owner can supply real photos of the space",
+    "No reviews, ratings or prices shown on the page"
+  ]
+}

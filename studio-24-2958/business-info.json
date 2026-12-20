@@ -1,0 +1,25 @@
+{
+  "name": "Studio 24",
+  "category": "Hair salon and wedding hair (Studio 24 Bridal)",
+  "schema_type": "HairSalon",
+  "address": "24 Gillette Avenue, Sayville, NY 11782",
+  "city": "Sayville",
+  "state": "New York",
+  "zip": "11782",
+  "phone": "(631) 567-2224",
+  "hours": "Not published - owner to confirm",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Studio+24+24+Gillette+Avenue+Sayville+NY+11782",
+  "checklist": [
+    "Hours: not published; page says 'Call to confirm hours' with an 'Owner to confirm' tag",
+    "Everyday salon service menu (cuts, color, blowouts, etc.): not published, shown as 'Full salon service menu: owner to confirm'",
+    "Wedding pricing: not published (WeddingWire says request pricing), shown as 'owner to confirm'",
+    "On-location travel area and any travel fee: not published, shown as 'owner to confirm'",
+    "Makeup / airbrush makeup: mentioned only by reviewers, not by the business; shown as 'Ask about makeup' with an 'Owner to confirm' tag",
+    "Confirm the style tiles (Updos, Vintage Waves, Soft Curls, Old Hollywood); updos, vintage and old Hollywood come from reviews, curls from the WeddingWire gallery",
+    "Confirm 'licensed, experienced team' (stated in the business's WeddingWire description)",
+    "Confirm the four-step bridal timeline (consultation, trial run, wedding morning in salon or on location) matches how bookings work",
+    "Why-clients-come-back points are general wording from WeddingWire reviews (2014-2015); confirm they still fit",
+    "Confirm the Facebook and WeddingWire links and that the business is still taking bookings (latest reviews found are from 2014-2015)",
+    "Add a real logo and real photos of the salon and finished styles (illustrations are placeholders)"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Southside Family Vision",
+  "category": "Optometrist and eyewear shop (family-owned)",
+  "schema_type": "Optician",
+  "address": "2 West Main Street, Bay Shore, NY 11706",
+  "city": "Bay Shore",
+  "state": "New York",
+  "zip": "11706",
+  "phone": "631-813-1112",
+  "booking": "https://www.zocdoc.com/practice/southside-family-vision-58536",
+  "social": [
+    "https://www.facebook.com/southsidefamilyvision"
+  ],
+  "hours": "Not confirmed - owner to confirm. Page shows the 2020 listing (Mon 10-6, Tue 10-2, Wed 10-7, Thu 10-4, Fri 10-4; Sat and Sun 'Call to confirm') with an Owner to confirm tag",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Southside+Family+Vision+2+West+Main+Street+Bay+Shore+NY+11706",
+  "checklist": [
+    "Hours: the table shows the 2020 hours with an Owner to confirm tag and a 'call to confirm' note; replace with current hours (a 2019 article also said open Mon-Sat plus one Sunday a month)",
+    "Saturday and Sunday shown as 'Call to confirm'",
+    "Emergency eyewear repair pick-up and drop-off at the ferry (from a 2019 article): shown with an Owner to confirm tag; confirm it is still offered",
+    "Insurance: page lists Aetna, BlueCross BlueShield, Cigna, Davis Vision, EmblemHealth and '200+ more' (from Zocdoc), plus most medical and vision plans and union vouchers; 'Check your plan' card has an Owner to confirm tag",
+    "Care for families without insurance and pricing options for a range of budgets (published on Zocdoc and articles): confirm wording",
+    "Services listed (exams, contact lens fittings, emergencies, dry eye, glaucoma, retinal photography, no-air-puff pressure test, designer frames, prescription sunglasses): confirm all still offered",
+    "Kids' section: character frames, first-glasses fittings, frames from 3 months up, kids' corner: confirm still current",
+    "'Book an exam' buttons link to the Zocdoc practice page; confirm Zocdoc is still the booking route (research also mentions drchrono)",
+    "Location line 'corner of Main Street and Maple Avenue, near the ferry': confirm",
+    "Facebook page facebook.com/southsidefamilyvision (from the Chamber directory): confirm",
+    "'Why families come back' list is general wording from review themes; no quotes, names, ratings or review counts shown",
+    "Founded 2018 is in the research but not shown on the page; owner can add 'since 2018' if wanted",
+    "No photos used (hand-drawn SVG only); owner can send shop, frame wall and team photos"
+  ]
+}

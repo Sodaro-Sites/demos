@@ -1,0 +1,23 @@
+{
+  "name": "Alhambra Marine Repairs",
+  "category": "Boat / marine engine repair",
+  "schema_type": "LocalBusiness (schema.org has no boat-repair subtype)",
+  "address": "69 River Road, Sayville, NY 11782",
+  "city": "Sayville",
+  "state": "New York",
+  "zip": "11782",
+  "phone": "516-785-2080",
+  "hours": "Not published - owner to confirm",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Alhambra%20Marine%20Repairs%2C%2069%20River%20Road%2C%20Sayville%2C%20NY%2011782",
+  "checklist": [
+    "Hours: not published; page shows 'Call to confirm' with an 'Owner to confirm hours' tag",
+    "Phone: page uses 516-785-2080 everywhere; the chamber listing also shows a second, unlabeled number, 516-785-1783. Confirm which number customers should call, and whether to show both",
+    "BRP: page says 'Specialists in BRP' (as listed) without naming product lines; confirm which BRP engines/brands to name (e.g. Evinrude, Rotax, Sea-Doo), if any",
+    "Mercury MerCruiser and Yamaha 'authorized' wording is copied from the chamber listing; confirm it is current",
+    "Service cards (outboard troubleshooting, routine maintenance, major repairs) use general wording only; confirm or add specific services (winterizing, storage, haul-out, pickup, etc.) since none are published",
+    "'Why boaters come back' is paraphrased from review themes (honest / no upselling, knowledgeable, fixed the first time, can repair older outboards); confirm the owner is comfortable with this wording",
+    "Final CTA and visit card suggest calling before bringing the boat in; confirm drop-off process",
+    "Logo: chamber listing shows a logo image (AMR logo) that was not used; the page uses a drawn propeller mark. Swap in the real logo if wanted",
+    "No prices, photos, years in business or staff names shown; add real ones if the owner wants them"
+  ]
+}
