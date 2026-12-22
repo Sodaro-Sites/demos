@@ -131,7 +131,7 @@ class Chip{constructor(){this.c=new Coin($('#struck'),{look:{tone:0,view:1.12},l
 function paintEras(){const k=K[kind],a=k.from,b=2026,st=[];for(let y=a;y<b;y++){const r=look(kind,y),c=r.m==='none'?'#10233f':M[r.m].c,p=(y-a)/(b-a)*100,z=(y+1-a)/(b-a)*100;if(st.length&&st.at(-1)[0]===c)st.at(-1)[2]=z;else st.push([c,p,z])}
   $('#eras').style.background=`linear-gradient(90deg,${st.map(s=>`${s[0]} ${s[1].toFixed(2)}% ${s[2].toFixed(2)}%`).join(',')})`;range.min=a;$('#lo').textContent=a}
 function update(from){const r=look(kind,year);if(from!=='type')yin.value=year;range.value=year;range.setAttribute('aria-valuetext',`${year}, ${r.t}`);verdict.innerHTML=`<h3>${r.t}</h3><p>${r.p}</p>`;hole.classList.toggle('none',r.m==='none');$('#edge').disabled=r.m==='none';$('#edge').style.visibility=r.m==='none'?'hidden':'';
-  hole.style.transform=`scale(${.76+.24*(K[kind].mm-17.9)/20.2})`;const f=$('.flat');f.textContent=year;if(r.m!=='none')f.style.background=M[r.m].c;$('#down').disabled=year<=K[kind].from;$('#up').disabled=year>=2025;
+  hole.style.transform=`scale(${.76+.24*(K[kind].mm-17.9)/20.2})`;const f=$('.flat');f.textContent=year;if(r.m!=='none')f.style.backgroundColor=M[r.m].c==='#b97f5c'?'#b4b2ae':M[r.m].c;$('#down').disabled=year<=K[kind].from;$('#up').disabled=year>=2025;
   $('#add').textContent=r.m==='none'?'Add it anyway':'Add it to my list';if(chip)chip.set()}
 $$('[name=kind]').forEach(i=>i.onchange=()=>{kind=i.value;paintEras();update()});
 range.oninput=()=>{year=+range.value;update()};

@@ -80,7 +80,7 @@ h1 .line{display:block;font:inherit;letter-spacing:inherit;text-align:left;white
 .board{position:relative;display:grid;place-items:center;padding:26px 20px 74px;background:var(--album) linear-gradient(115deg,rgb(255 255 255/.09),transparent 45%);color:#fff}
 .hole{position:relative;width:min(66vw,310px);aspect-ratio:1;border-radius:50%;background:#0a2149;box-shadow:inset 0 10px 18px rgb(0 6 22/.85),inset 0 0 0 2px #0c2a57,0 1px 0 rgb(255 255 255/.28);transition:transform .45s var(--ease)}
 .hole canvas{position:absolute;inset:-5%;width:110%;height:110%}
-.flat{position:absolute;inset:5%;border-radius:50%;display:none;place-items:center;font:800 4.4rem/1 var(--head);background:#b9bcc0;color:#33383f}
+.flat{position:absolute;inset:5%;border-radius:50%;display:none;place-items:center;font:800 4.4rem/1 var(--head);background-color:#b9bcc0;color:#2c3138;background-image:conic-gradient(from 200deg,rgb(255 255 255/.0),rgb(255 255 255/.5) 18%,rgb(20 26 36/.22) 40%,rgb(255 255 255/.35) 62%,rgb(20 26 36/.2) 84%,rgb(255 255 255/0));box-shadow:inset 0 0 0 7px rgb(255 255 255/.35),inset 0 0 0 9px rgb(20 26 36/.28),0 6px 12px rgb(0 6 22/.6);text-shadow:0 1px 0 rgb(255 255 255/.6)}
 .flatmode .flat{display:grid}.flatmode canvas{display:none}
 .hole.none canvas,.hole.none .flat{opacity:0}
 .hole canvas,.flat{transition:opacity .25s}
