@@ -1,4 +1,4 @@
-import{Coin,load,qx,qy,qz,qm,slerp,facing}from'./coin.js';
+import{Coin,load,qx,qy,qz,qm,slerp,facing}from'./coin.js?v=3';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 const I=[0,0,0,1],BACK=qx(Math.PI),clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
