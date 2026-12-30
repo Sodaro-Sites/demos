@@ -88,9 +88,12 @@ p{margin:0 0 14px}
 .lamp i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--paper);box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .35s cubic-bezier(.5,1.6,.4,1),background .3s}
 html[data-mode=night] .lamp i{background:#ffd27a}
 html[data-mode=night] .lamp i::after{transform:translateX(12px);background:#2a1a13}
-@media(max-width:900px){.top nav{display:none}.lamp{margin-left:auto}.top .btn .num{display:none}}
+@media(max-width:1020px){.top .btn .num{display:none}}
+@media(max-width:900px){.top nav{display:none}.lamp{margin-left:auto}}
+@media(max-width:860px){.top>.btn{display:none}}
 .brand br.sm{display:none}
-@media(max-width:480px){.brand small{display:none}.brand{font-size:18px;gap:8px}.brand br.sm{display:inline}.brand svg{width:36px;height:36px}.lamp span{display:none}.lamp{padding:0 6px}.top{gap:10px;padding-inline:14px}.top .btn.small{padding:0 14px}}
+@media(max-width:560px){.brand small{display:none}.brand{font-size:19px;gap:9px}.brand br.sm{display:inline}.top{gap:10px}}
+@media(max-width:380px){.lamp span{display:none}.lamp{padding:0 6px}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(28px,5vw,64px)}
@@ -178,6 +181,7 @@ html[data-mode=night] .namebox b{color:#ffd27a}
 .saved{font-size:14px;color:var(--green-ink);font-weight:700;min-height:1.5em;margin:10px 0 0}
 .fine{font-size:14px;color:var(--mut);margin-top:18px}
 @media(max-width:860px){.ugrid{grid-template-columns:1fr}}
+@media(max-width:560px){.item{padding:14px;gap:12px}.board{gap:10px}}
 
 /* stay */
 .stay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
@@ -458,7 +462,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-bet
      <label><input type="radio" name="where" value="stay" checked><span>To stay</span></label>
      <label><input type="radio" name="where" value="go"><span>To go</span></label>
     </div></fieldset>
-    <fieldset class="pick"><legend>Milk</legend><div class="chips">
+    <fieldset class="pick"><legend>Milk and extras</legend><div class="chips">
      <label><input type="radio" name="milk" value="" checked><span>As it comes</span></label>
      <label><input type="radio" name="milk" value="oat"><span>Oat</span></label>
      <label><input type="radio" name="milk" value="almond"><span>Almond</span></label>
@@ -544,7 +548,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-bet
    <svg viewBox="0 0 400 400">
     <defs><path id="ring" d="M200 200m-158 0a158 158 0 1 1 316 0a158 158 0 1 1-316 0"/></defs>
     <circle cx="200" cy="200" r="196" fill="var(--green)"/>
-    <g class="spin"><text font-family="Caprasimo,Georgia,serif" font-size="27" fill="#fff6ea" letter-spacing="3"><textPath href="#ring">Muni's Coffee Joint &#8226; Lindenhurst Village &#8226; Since 2019 &#8226; Pull up a couch &#8226;</textPath></text></g>
+    <g class="spin"><text font-family="Caprasimo,Georgia,serif" font-size="29" fill="#fff6ea"><textPath href="#ring" textLength="968" lengthAdjust="spacing">Muni's Coffee Joint &#8226; Lindenhurst Village &#8226; Pouring since 2019 &#8226;</textPath></text></g>
     <circle cx="200" cy="200" r="124" fill="var(--bg)"/>
     <path d="M140 176h110v58a44 44 0 0 1-44 44h-22a44 44 0 0 1-44-44z" fill="#fffaf0" stroke="var(--line)" stroke-width="2"/>
     <path d="M250 190h10a22 22 0 0 1 0 44h-10" fill="none" stroke="#fffaf0" stroke-width="14"/>
