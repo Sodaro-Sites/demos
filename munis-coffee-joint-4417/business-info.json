@@ -1,0 +1,32 @@
+{
+  "name": "Muni's Coffee Joint",
+  "category": "Independent coffee shop",
+  "schema_type": "CafeOrCoffeeShop",
+  "address": "222 N Wellwood Ave",
+  "city": "Lindenhurst",
+  "state": "New York",
+  "zip": "11757",
+  "phone": "631-412-5085",
+  "hours": "Not published - owner to confirm (the page says 'Call for today's hours')",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Muni%27s%20Coffee%20Joint%2C%20222%20N%20Wellwood%20Ave%2C%20Lindenhurst%2C%20NY%2011757",
+  "sources_read": "Lindenhurst Chamber of Commerce 2026 member profile; News 12 Long Island feature, April 24 2026; MapQuest listing with the shop's own description and customer reviews (2023 to 2025). All read Dec 30 2026.",
+  "checklist": [
+    "Hours: none published anywhere current. The page shows 'Call for today's hours' with an 'owner to confirm' tag, and hours are left out of the schema.org data",
+    "Menu: the item list (drip coffee, espresso, latte, cappuccino, flat white, cold brew, teas, smoothies, fresh-pressed juices, pastries, paninis, wraps, salads, quiche, grab-and-go) comes from the shop's listing description and customer reviews. The one-line descriptions are general wording. Confirm items and add prices",
+    "Drinks named after regulars: from the News 12 feature (April 2026). The page does not name any. Ask which ones to list",
+    "'Your usual' drink builder: a bit of fun for the preview, labelled as such. Oat milk, almond milk and an extra shot are examples only; confirm what the shop offers",
+    "Saturday night music: from the shop's listing description (undated). Confirm it still happens and add a schedule. The whole 'Saturday night' look of the page hangs on this, so it is the first thing to check",
+    "Story: 'opened in 2019', 'the owner grew up in Brazil' and 'named the shop after her son' come from News 12 (April 2026) and local news from 2019. No personal names are used on the page. Confirm the wording and whether the owner wants her name on it",
+    "'Pouring since 2019' and 'Est. 2019': confirm the year",
+    "'Your local coffee shop in the heart of Lindenhurst Village' is the shop's own line on its chamber profile",
+    "Couches, tables and woodwork, and 'an extension of home': from the listing description and review themes. Confirm it still fits the room",
+    "Grab-and-go fridge with a changing selection: from the listing description and a 2024 review. Confirm",
+    "Parking: 'metered street parking out front' comes from a 2024 customer review. Confirm",
+    "Instagram (muniscoffeejoint_lindenhurst, from the chamber profile) and Facebook (muniscoffeejoint, from News 12): confirm both are current",
+    "Business email is deliberately not shown on the page",
+    "No photos or logo used: the room, cups, badge and icons are original drawings made for this demo. Swap in real photos and the shop's logo if the owner has them",
+    "No reviews, ratings or prices are shown on the page",
+    "Map: Google Maps embed loaded on tap, no API key"
+  ],
+  "art_and_code": "Original artwork and code made for this demo. Fonts: Caprasimo, Figtree and Caveat, SIL Open Font License."
+}

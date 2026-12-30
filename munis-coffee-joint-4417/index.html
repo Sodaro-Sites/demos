@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Muni's Coffee Joint | Coffee shop in Lindenhurst Village, NY</title>
+<meta name="description" content="Muni's Coffee Joint, your local coffee shop in the heart of Lindenhurst Village. Espresso, cold brew, smoothies, pastries and paninis at 222 N Wellwood Ave. Call 631-412-5085.">
+<meta property="og:title" content="Pull up a couch. Muni's Coffee Joint, Lindenhurst.">
+<meta property="og:description" content="Coffee, cold brew, smoothies and something to eat, with room to stay a while. 222 N Wellwood Ave, Lindenhurst, NY.">
+<meta property="og:type" content="website">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#f5ead7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f5a45'/%3E%3Cpath d='M16 24h26v14a10 10 0 0 1-10 10h-6a10 10 0 0 1-10-10z' fill='%23fffaf0'/%3E%3Cpath d='M42 28h3a6 6 0 0 1 0 12h-3' fill='none' stroke='%23fffaf0' stroke-width='4'/%3E%3Cpath d='M24 18c-3-4 3-5 0-9M33 18c-3-4 3-5 0-9' fill='none' stroke='%23e2a52c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Muni's Coffee Joint","description":"Independent coffee shop in Lindenhurst Village serving coffee, espresso drinks, teas, cold brew, smoothies, juices, pastries and light food.","telephone":"+1-631-412-5085","address":{"@type":"PostalAddress","streetAddress":"222 N Wellwood Ave","addressLocality":"Lindenhurst","addressRegion":"NY","postalCode":"11757","addressCountry":"US"},"sameAs":["https://www.instagram.com/muniscoffeejoint_lindenhurst","https://www.facebook.com/muniscoffeejoint"]}
+</script>
+<script>
+/* Pick the mood before paint: a saved choice wins, otherwise Saturday evening opens on the night scene. */
+(function(){try{var m=localStorage.getItem('muni-mode');if(!m){var d=new Date();m=(d.getDay()===6&&d.getHours()>=18)?'night':'day'}document.documentElement.setAttribute('data-mode',m==='night'?'night':'day')}catch(e){}})();
+</script>
+<style>
+/* VOICE: a neighbor holding the door. Short, warm, plain.
+   IDEA: the shop is a living room. By day it is coffee and couches; flip the lamp on and it is Saturday night with music.
+   PICTURE: one drawn corner of the room (couch, lamp, window, guitar, a mug that steams) that changes with the lamp switch.
+   COLOUR and TYPE: cream paper, espresso ink, coffee-cherry red, coffee-leaf green, a little mustard. Caprasimo for the sign, Figtree to read, Caveat for anything written on a cup.
+   LAYOUT: phone first, one thumb. Sticky Call / Directions / Menu bar on small screens. */
+@font-face{font-family:"Caprasimo";src:url(assets/caprasimo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Figtree";src:url(assets/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Caveat";src:url(assets/caveat.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{
+ --bg:#f5ead7;--paper:#fffaf0;--ink:#2a1a13;--mut:#6a5345;--line:#e4d3b5;
+ --red:#b3392b;--red2:#97291d;--green:#1f5a45;--green-ink:#1f5a45;--mustard:#e2a52c;
+ --wall:#f0dfc2;--wains:#e6cfa7;--wainsline:#d6bb8d;--wood:#a56a3c;--wood2:#7d4a27;--rug:#b3392b;--rug2:#f3d9a4;
+ --sky:#bfe1ea;--sun:#f6c544;--town:#8fb9c4;--sofa:#1f5a45;--sofa2:#174535;--shade:#e2a52c;--ink2:#2a1a13;--guitar:#c98a4b;
+ --glow:0;--day:1;
+ --disp:"Caprasimo",Georgia,"Times New Roman",serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--hand:"Caveat","Bradley Hand","Segoe Print",cursive;
+ --r:22px;--shadow:0 1px 0 rgba(42,26,19,.06),0 14px 34px -18px rgba(42,26,19,.35);
+}
+html[data-mode=night]{
+ --bg:#1a110e;--paper:#261914;--ink:#f6e9d3;--mut:#c9b49d;--line:#3d2a21;
+ --green-ink:#7fc7a9;
+ --wall:#35241c;--wains:#2c1d16;--wainsline:#3b281e;--wood:#5b3821;--wood2:#3f2514;--rug:#7d2a20;--rug2:#c79a5a;
+ --sky:#16213d;--sun:#f3ead0;--town:#0f1830;--sofa:#2a6b54;--sofa2:#1d4f3e;--shade:#ffd27a;--ink2:#120b08;--guitar:#b87a3f;
+ --glow:1;--day:0;--shadow:0 1px 0 rgba(0,0,0,.3),0 14px 34px -18px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:clip;transition:background .5s,color .5s;padding-bottom:env(safe-area-inset-bottom)}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,58px);letter-spacing:-.01em}
+h3{font-size:24px;line-height:1.1}
+p{margin:0 0 14px}
+.wrap{width:min(1160px,100%);margin-inline:auto}
+.band{padding:clamp(52px,8vw,104px) max(5vw,20px)}
+.kick{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--green-ink);margin-bottom:16px}
+.kick::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--mut);max-width:46ch}
+.tag{display:inline-block;font:600 12px/1.2 var(--body);letter-spacing:.02em;color:var(--mut);border:1.5px dashed color-mix(in srgb,var(--mut) 55%,transparent);border-radius:99px;padding:5px 10px;vertical-align:middle}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;border:2px solid transparent;font:700 17px/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.97)}
+.btn.red{background:var(--red);color:#fff6ea;box-shadow:0 6px 0 -1px var(--red2)}
+.btn.red:hover{transform:translateY(-2px);box-shadow:0 8px 0 -1px var(--red2)}
+.btn.red:active{transform:translateY(3px);box-shadow:0 2px 0 -1px var(--red2)}
+.btn.line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn.line:hover{background:var(--ink);color:var(--bg)}
+.btn.small{min-height:44px;padding:0 16px;font-size:15px}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;padding:10px max(5vw,20px);padding-top:max(10px,env(safe-area-inset-top));background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,background .5s}
+.top.stuck{border-color:var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 21px/1 var(--disp);white-space:nowrap}
+.brand svg{width:40px;height:40px;flex:none}
+.brand small{display:block;font:600 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.top nav{display:flex;gap:2px;margin-left:auto}
+.top nav a{padding:10px 12px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
+.top nav a:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.lamp{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 14px 0 6px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:700 14px/1 var(--body);cursor:pointer;white-space:nowrap}
+.lamp i{position:relative;width:38px;height:26px;border-radius:99px;background:color-mix(in srgb,var(--ink) 16%,transparent);transition:background .3s;flex:none}
+.lamp i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--paper);box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .35s cubic-bezier(.5,1.6,.4,1),background .3s}
+html[data-mode=night] .lamp i{background:#ffd27a}
+html[data-mode=night] .lamp i::after{transform:translateX(12px);background:#2a1a13}
+@media(max-width:900px){.top nav{display:none}.lamp{margin-left:auto}.top .btn .num{display:none}}
+.brand br.sm{display:none}
+@media(max-width:480px){.brand small{display:none}.brand{font-size:18px;gap:8px}.brand br.sm{display:inline}.brand svg{width:36px;height:36px}.lamp span{display:none}.lamp{padding:0 6px}.top{gap:10px;padding-inline:14px}.top .btn.small{padding:0 14px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(28px,5vw,64px)}
+h1{font-size:clamp(52px,10.5vw,118px);letter-spacing:-.02em;line-height:.9}
+h1 em{font-style:normal;color:var(--red);display:block}
+html[data-mode=night] h1 em{color:#ffd27a}
+.swap{display:grid}.swap>*{grid-area:1/1;transition:opacity .5s,transform .5s}
+html[data-mode=day] .swap>.n,html[data-mode=night] .swap>.d{opacity:0;transform:translateY(8px);pointer-events:none;visibility:hidden}
+.hero .lede{margin:22px 0 26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;padding:0;list-style:none;font-weight:600;font-size:15px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts svg{width:18px;height:18px;color:var(--green-ink);flex:none}
+.scene{position:relative}
+.room{width:100%;height:auto;border-radius:36px;box-shadow:var(--shadow)}
+.room *{transition:fill .6s,stroke .6s,opacity .6s}
+.room .glow,.room .stars,.room .notes{opacity:var(--glow)}
+.room .sun{transform-origin:538px 104px;transition:transform .8s cubic-bezier(.5,0,.2,1),fill .6s}
+html[data-mode=night] .room .sun{transform:translate(-64px,-6px) scale(.8)}
+.steam path{stroke-dasharray:6 10;animation:steam 3.2s linear infinite}
+.steam path:nth-child(2){animation-delay:-1.1s}.steam path:nth-child(3){animation-delay:-2.2s}
+@keyframes steam{from{stroke-dashoffset:0;opacity:.0}25%{opacity:.85}to{stroke-dashoffset:-48;opacity:0}}
+.notes text{font:700 30px var(--body);fill:#ffd27a;animation:note 4s ease-in-out infinite}
+.notes text:nth-child(2){animation-delay:-1.4s}.notes text:nth-child(3){animation-delay:-2.7s}
+@keyframes note{0%{transform:translate(0,14px);opacity:0}30%{opacity:1}100%{transform:translate(10px,-34px);opacity:0}}
+.flip{position:absolute;right:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;border:0;background:var(--paper);color:var(--ink);font:700 14px/1 var(--body);cursor:pointer;box-shadow:0 6px 18px -8px rgba(0,0,0,.5)}
+.flip svg{width:18px;height:18px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.scene{order:-1}.room{border-radius:26px}}
+
+/* ribbon */
+.ribbon{background:var(--green);color:#fff6ea;overflow:hidden;padding:14px 0;font:400 22px/1 var(--disp);white-space:nowrap;transform:rotate(-1.2deg) scale(1.02);margin:10px 0}
+.ribbon div{display:inline-flex;gap:34px;padding-right:34px;animation:slide 26s linear infinite}
+.ribbon span::after{content:"\2022";margin-left:34px;color:var(--mustard)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* menu */
+.menuhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:28px}
+.tabs{display:inline-flex;gap:4px;padding:5px;background:var(--paper);border:1.5px solid var(--line);border-radius:99px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:transparent;color:var(--ink);font:700 15px/1 var(--body);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.item{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .25s,border-color .25s,background .5s}
+.item:hover{transform:translateY(-3px) rotate(-.4deg);border-color:var(--mustard)}
+.item .ic{width:46px;height:46px;border-radius:14px;background:color-mix(in srgb,var(--mustard) 26%,transparent);display:grid;place-items:center;flex:none;color:var(--green-ink)}
+.item .ic svg{width:26px;height:26px}
+.item h3{font:800 18px/1.2 var(--body);margin-bottom:4px}
+.item p{margin:0;color:var(--mut);font-size:15px;line-height:1.45}
+.item.reg{background:var(--green);border-color:var(--green);color:#fff6ea}
+.item.reg p{color:#d7e8df}.item.reg .ic{background:rgba(255,255,255,.14);color:#ffd27a}
+.item.reg h3{font:700 27px/1 var(--hand)}
+.menunote{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--mut);font-size:15px}
+[hidden]{display:none!important}
+
+/* usual */
+.usual{background:var(--paper);border-block:1.5px solid var(--line);transition:background .5s}
+.ugrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(24px,5vw,60px);align-items:center}
+.pick{margin:0 0 18px;padding:0;border:0}
+.pick legend{font:700 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:15px;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.chips input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips input:focus-visible+span{outline:3px solid var(--mustard);outline-offset:3px}
+.chips input:disabled+span{opacity:.35;text-decoration:line-through}
+.namebox{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--bg);border-radius:16px;padding:6px 6px 6px 16px;max-width:360px}
+.namebox b{font:700 26px/1 var(--hand);color:var(--red)}
+html[data-mode=night] .namebox b{color:#ffd27a}
+.namebox input{flex:1;border:0;background:transparent;color:var(--ink);font:700 26px/1.2 var(--hand);min-height:44px;padding:0;outline:0}
+.namebox input::placeholder{color:color-mix(in srgb,var(--mut) 60%,transparent)}
+.namebox:focus-within{border-color:var(--mustard);box-shadow:0 0 0 3px color-mix(in srgb,var(--mustard) 40%,transparent)}
+.ticket{position:relative;background:var(--bg);border-radius:28px;padding:22px 22px 26px;text-align:center;border:1.5px solid var(--line);transition:background .5s}
+.ticket::before,.ticket::after{content:"";position:absolute;top:58%;width:26px;height:26px;border-radius:50%;background:var(--paper);border:1.5px solid var(--line);transition:background .5s}
+.ticket::before{left:-14px;clip-path:inset(0 0 0 50%)}.ticket::after{right:-14px;clip-path:inset(0 50% 0 0)}
+.cup{width:min(250px,70%);margin:0 auto}
+.cup *{transition:fill .4s,opacity .3s}
+.cup .v{display:none}.cup[data-v=mug] .v-mug,.cup[data-v=paper] .v-paper,.cup[data-v=glass] .v-glass{display:block}
+.cup .nm{font:700 34px var(--hand);text-anchor:middle}
+.cup.pop{animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(.94) rotate(-2deg)}100%{transform:none}}
+.order{font:700 30px/1.05 var(--hand);margin:14px 0 6px;min-height:2.1em;display:grid;place-items:center}
+.order small{display:block;font:500 15px/1.4 var(--body);color:var(--mut)}
+.ticket .btn{margin-top:10px}
+.saved{font-size:14px;color:var(--green-ink);font-weight:700;min-height:1.5em;margin:10px 0 0}
+.fine{font-size:14px;color:var(--mut);margin-top:18px}
+@media(max-width:860px){.ugrid{grid-template-columns:1fr}}
+
+/* stay */
+.stay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:background .5s,transform .3s}
+.card:hover{transform:translateY(-4px)}
+.card svg{width:64px;height:64px;margin-bottom:16px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--mut);margin:0 0 12px}
+.card.night{background:#1a110e;color:#f6e9d3;border-color:#1a110e;position:relative;overflow:hidden}
+.card.night p{color:#c9b49d}
+.card.night::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#ffd27a55,transparent 70%)}
+.card.night .tag{color:#c9b49d;border-color:#c9b49d88}
+html[data-mode=night] .card.night{background:#ffd27a;color:#2a1a13;border-color:#ffd27a}
+html[data-mode=night] .card.night p{color:#4a3526}html[data-mode=night] .card.night .tag{color:#4a3526;border-color:#4a352688}
+.card.night button{margin-top:6px;background:none;border:0;padding:0;color:inherit;font:700 15px/1 var(--body);text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px}
+@media(max-width:860px){.stay{grid-template-columns:1fr}}
+
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(24px,6vw,80px);align-items:center}
+.since{position:relative;aspect-ratio:1;max-width:400px;width:100%;margin-inline:auto;display:grid;place-items:center}
+.since svg{width:100%;height:100%}
+.since .spin{transform-origin:200px 200px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.story p{font-size:19px;max-width:52ch}
+.story p.big{font:400 clamp(24px,3.4vw,34px)/1.2 var(--disp);color:var(--ink)}
+@media(max-width:860px){.story{grid-template-columns:1fr}.since{max-width:280px}}
+
+/* visit */
+.visit{background:var(--green);color:#fff6ea}
+.visit .kick{color:#ffd27a}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(22px,4vw,48px);align-items:stretch}
+.vlist{list-style:none;margin:26px 0 28px;padding:0;display:grid;gap:18px}
+.vlist li{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start}
+.vlist .ic{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.12);display:grid;place-items:center;color:#ffd27a}
+.vlist .ic svg{width:24px;height:24px}
+.vlist b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#bcd9cc;margin-bottom:2px}
+.vlist a{font-weight:700;text-underline-offset:4px}
+.vlist span{font-size:19px;font-weight:600;line-height:1.35}
+.visit .tag{color:#d7e8df;border-color:#d7e8df88;margin-top:6px}
+.visit .btn.line{border-color:#fff6ea;color:#fff6ea}.visit .btn.line:hover{background:#fff6ea;color:var(--green)}
+.map{position:relative;border-radius:28px;overflow:hidden;min-height:360px;background:#174535;border:3px solid #fff6ea}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map button{position:absolute;inset:0;width:100%;border:0;background:#174535;color:#fff6ea;cursor:pointer;display:grid;place-items:center;font:700 17px var(--body)}
+.map button svg.pin{width:150px;height:150px;margin:0 auto 12px}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}.map{min-height:300px}}
+
+footer{padding:34px max(5vw,20px) 110px;font-size:15px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+.demo{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:13px}
+.demo span{font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:6px;padding:4px 6px}
+@media(min-width:861px){footer{padding-bottom:40px}}
+
+/* thumb bar */
+.bar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:60;display:none;grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:99px;background:var(--ink);box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:99px;color:var(--bg);text-decoration:none;font-weight:700;font-size:15px}
+.bar a svg{width:18px;height:18px}
+.bar a:first-child{background:var(--red);color:#fff6ea}
+@media(max-width:860px){.bar{display:grid}}
+
+.rise{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<noscript><style>.rise{opacity:1;transform:none}.js-only{display:none!important}.board .item{display:flex!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+ <symbol id="i-car" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 16v-4l2-5h12l2 5v4M4 16h16M4 16v2M20 16v2M7 12h.01M17 12h.01"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5 7h14M5 12h14M5 17h9"/></symbol>
+ <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.500" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></symbol>
+ <symbol id="i-cup" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 9h11v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10h1.500a2.500 2.500 0 0 1 0 5H16M8 3c-1 1.500 1 2 0 3.500M12 3c-1 1.500 1 2 0 3.500M4 21h13"/></symbol>
+ <symbol id="i-shot" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 8h10l-1.200 9a2 2 0 0 1-2 1.800h-3.600a2 2 0 0 1-2-1.800zM7.600 12h8.800M10 3.500c-.8 1 .8 1.500 0 2.500M14 3.500c-.8 1 .8 1.500 0 2.500"/></symbol>
+ <symbol id="i-glass" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 5h12l-1.500 15a1 1 0 0 1-1 .900h-7a1 1 0 0 1-1-.900zM6.500 10h11M14 5l2.500-3.500"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9.500 13h3v3h-3z"/></symbol>
+ <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 19C5 10 10 5 20 4c0 10-5 15-13 15M5 19l8-8"/></symbol>
+ <symbol id="i-blend" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 4h10l-1.500 11h-7zM6 20h12M9 15l-1 5M15 15l1 5M8 8h8"/></symbol>
+ <symbol id="i-juice" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.500" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5.500V13l5.300 5.300M12 13l-5.300 5.300M12 13H4.500M12 13h7.500M12 5.500c0-2 1.500-3 3-3"/></symbol>
+ <symbol id="i-pastry" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 15c0-5 3.500-9 8-9s8 4 8 9c-2 2-4 1-5.300-.500C13.500 17 10.500 17 9.300 14.500 8 16 6 17 4 15zM9.300 14.500 10.500 6.200M14.700 14.500 13.500 6.200"/></symbol>
+ <symbol id="i-panini" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-4 9 4-9 4zM3 13l9 4 9-4M3 16.500l9 4 9-4M8 9.500l3-1.300M12 11l3-1.300"/></symbol>
+ <symbol id="i-wrap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8c2-3 12-3 14 0l-3 12a2 2 0 0 1-2 1.500h-4A2 2 0 0 1 8 20zM5 8c2 3 12 3 14 0M9 13l6 2M8.500 16.500l5 1.700"/></symbol>
+ <symbol id="i-salad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12h18a9 9 0 0 1-18 0zM7 12c0-3 2-5 5-5 0-2 2-4 5-3 0 3-1 4-3 5 2 0 3 1.500 3 3M10 12c0-1.500.700-2.500 2-3"/></symbol>
+ <symbol id="i-quiche" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 16l9-11 9 11zM3 16v2.500h18V16M8.500 13h.01M12 10h.01M14.500 14h.01"/></symbol>
+ <symbol id="i-fridge" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.500" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 10h12M9.500 6v1.500M9.500 13v3"/></symbol>
+ <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 10c0 5.500-7 10-7 10z"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.600" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.600" cy="7.400" r="1.100" fill="currentColor"/></symbol>
+ <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 21v-8h3l.500-3.500H14V7.500c0-1 .500-2 2-2h1.500V2.500C17 2.300 16 2 14.800 2 12 2 10.500 3.800 10.500 6.500v3H7.500V13h3v8"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="top" id="hdr">
+ <a class="brand" href="#top" aria-label="Muni's Coffee Joint, home">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#1f5a45"/><path d="M16 25h26v13a10 10 0 0 1-10 10h-6a10 10 0 0 1-10-10z" fill="#fffaf0"/><path d="M42 29h3a6 6 0 0 1 0 12h-3" fill="none" stroke="#fffaf0" stroke-width="4"/><path d="M24 19c-3-4 3-5 0-9M33 19c-3-4 3-5 0-9" fill="none" stroke="#e2a52c" stroke-width="3" stroke-linecap="round"/></svg>
+  <span>Muni's <br class="sm">Coffee Joint<small>Lindenhurst Village</small></span>
+ </a>
+ <nav aria-label="Sections"><a href="#menu">Menu</a><a href="#usual">Your usual</a><a href="#stay">Stay a while</a><a href="#story">Our story</a><a href="#visit">Visit</a></nav>
+ <button class="lamp js-only" type="button" id="lamp" role="switch" aria-checked="false" aria-label="Saturday night mode"><i aria-hidden="true"></i><span>Saturday night</span></button>
+ <a class="btn red small" href="tel:+16314125085" aria-label="Call Muni's at 631-412-5085"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Call</span><span class="num">631-412-5085</span></a>
+</header>
+
+<main id="main">
+
+<section class="band" id="top" style="padding-top:0">
+ <div class="wrap hero">
+  <div>
+   <div class="swap">
+    <span class="kick d">Coffee, couches, catching up</span>
+    <span class="kick n">Saturday night at Muni's</span>
+   </div>
+   <h1>Pull up <em class="swap"><span class="d">a couch.</span><span class="n">a chair.</span></em></h1>
+   <div class="swap">
+    <p class="lede d">Muni's Coffee Joint is your local coffee shop in the heart of Lindenhurst Village. Espresso, cold brew, smoothies and something to eat, with room to stay a while.</p>
+    <p class="lede n">When the lamp goes on, the couches turn toward the music. Saturday nights at Muni's come with a soundtrack and something warm in your hands.</p>
+   </div>
+   <div class="acts">
+    <a class="btn red" href="#menu">See the menu <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=Muni%27s+Coffee+Joint%2C+222+N+Wellwood+Ave%2C+Lindenhurst%2C+NY+11757" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+   </div>
+   <ul class="facts">
+    <li><svg aria-hidden="true"><use href="#i-pin"/></svg>222 N Wellwood Ave</li>
+    <li><svg aria-hidden="true"><use href="#i-heart"/></svg>Pouring since 2019</li>
+    <li><svg aria-hidden="true"><use href="#i-clock"/></svg>Call for today's hours</li>
+   </ul>
+  </div>
+
+  <div class="scene">
+   <svg class="room" viewBox="0 0 640 520" role="img" aria-labelledby="roomT">
+    <title id="roomT">A drawing of a cosy corner at Muni's: a green couch with cushions, a floor lamp, a window onto the village, a guitar and a steaming mug on a side table.</title>
+    <defs>
+     <clipPath id="rc"><rect width="640" height="520" rx="36"/></clipPath>
+     <radialGradient id="lg"><stop offset="0" stop-color="#ffd27a" stop-opacity=".8"/><stop offset=".5" stop-color="#ffd27a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+     <clipPath id="wc"><rect x="414" y="66" width="160" height="150" rx="4"/></clipPath>
+    </defs>
+    <g clip-path="url(#rc)">
+     <rect width="640" height="520" fill="var(--wall)"/>
+     <rect y="250" width="640" height="132" fill="var(--wains)"/>
+     <path d="M0 250h640" stroke="var(--wood2)" stroke-width="7"/>
+     <path d="M40 256v124M80 256v124M120 256v124M160 256v124M200 256v124M240 256v124M280 256v124M320 256v124M360 256v124M400 256v124M440 256v124M480 256v124M520 256v124M560 256v124M600 256v124" stroke="var(--wainsline)" stroke-width="2"/>
+     <rect y="380" width="640" height="140" fill="var(--wood)"/>
+     <path d="M0 416h640M0 456h640M0 494h640M130 380v36M390 380v36M250 416v40M530 416v40M70 456v38M340 456v38M590 456v38" stroke="var(--wood2)" stroke-width="2" opacity=".55"/>
+     <ellipse cx="330" cy="456" rx="262" ry="44" fill="var(--rug)"/>
+     <ellipse cx="330" cy="456" rx="230" ry="33" fill="none" stroke="var(--rug2)" stroke-width="5" stroke-dasharray="1 13" stroke-linecap="round"/>
+
+     <!-- window -->
+     <rect x="404" y="56" width="180" height="170" rx="10" fill="var(--wood2)"/>
+     <g clip-path="url(#wc)">
+      <rect x="414" y="66" width="160" height="150" fill="var(--sky)"/>
+      <g class="stars" fill="#f3ead0"><circle cx="436" cy="88" r="2"/><circle cx="520" cy="80" r="1.600"/><circle cx="556" cy="120" r="2"/><circle cx="446" cy="130" r="1.400"/><circle cx="548" cy="86" r="1.300"/><circle cx="500" cy="124" r="1.500"/></g>
+      <circle class="sun" cx="538" cy="104" r="20" fill="var(--sun)"/>
+      <path d="M414 216v-44h26v-20h34v28h22v-38h30v22h26v-14h32v66z" fill="var(--town)"/>
+      <g fill="#ffd27a" opacity="var(--glow)"><rect x="448" y="162" width="7" height="9"/><rect x="460" y="162" width="7" height="9"/><rect x="503" y="152" width="7" height="9"/><rect x="503" y="170" width="7" height="9"/><rect x="552" y="176" width="7" height="9"/></g>
+     </g>
+     <path d="M494 62v158M410 141h168" stroke="var(--wood2)" stroke-width="8"/>
+     <rect x="394" y="220" width="200" height="14" rx="5" fill="var(--wood)"/>
+     <!-- sill plant -->
+     <path d="M430 196h30l-4 24h-22z" fill="var(--red)"/>
+     <path d="M445 196c-2-16-14-22-22-22 2 12 10 20 22 22zM445 196c2-20 14-28 24-28-2 14-10 24-24 28zM445 196c-1-14 0-26 4-34 5 10 3 24-4 34z" fill="#2f8a66"/>
+
+     <!-- frames -->
+     <rect x="150" y="70" width="84" height="104" rx="6" fill="var(--paper)" stroke="var(--wood2)" stroke-width="6"/>
+     <path d="M178 150c6-22 22-40 34-50" fill="none" stroke="#2f8a66" stroke-width="4" stroke-linecap="round"/>
+     <path d="M196 118c-10-2-16-10-16-16 8 0 16 6 16 16zM206 108c10 0 18-6 20-14-10-1-18 5-20 14z" fill="#2f8a66"/>
+     <circle cx="186" cy="134" r="7" fill="var(--red)"/><circle cx="200" cy="140" r="7" fill="var(--red)"/><circle cx="192" cy="148" r="7" fill="#d4533f"/>
+     <rect x="258" y="92" width="108" height="76" rx="6" fill="var(--paper)" stroke="var(--wood2)" stroke-width="6"/>
+     <text x="312" y="126" text-anchor="middle" font-family="Caprasimo,Georgia,serif" font-size="22" fill="var(--ink)">Muni's</text>
+     <text x="312" y="148" text-anchor="middle" font-family="Figtree,system-ui,sans-serif" font-weight="700" font-size="10" letter-spacing="2.500" fill="var(--mut)">EST. 2019</text>
+
+     <!-- lamp -->
+     <circle class="glow" cx="64" cy="176" r="230" fill="url(#lg)"/>
+     <path d="M64 186v220" stroke="var(--ink2)" stroke-width="6"/>
+     <ellipse cx="64" cy="410" rx="34" ry="9" fill="var(--ink2)"/>
+     <path d="M30 188l13-62h42l13 62z" fill="var(--shade)"/>
+     <path d="M30 188h68" stroke="var(--wood2)" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+
+     <!-- sofa -->
+     <rect x="198" y="396" width="14" height="22" rx="4" fill="var(--wood2)"/><rect x="460" y="396" width="14" height="22" rx="4" fill="var(--wood2)"/>
+     <rect x="186" y="228" width="300" height="130" rx="30" fill="var(--sofa2)"/>
+     <rect x="176" y="320" width="320" height="80" rx="20" fill="var(--sofa)"/>
+     <rect x="154" y="284" width="56" height="118" rx="24" fill="var(--sofa)"/><rect x="462" y="284" width="56" height="118" rx="24" fill="var(--sofa)"/>
+     <path d="M336 326v58" stroke="var(--sofa2)" stroke-width="4" stroke-linecap="round"/>
+     <path d="M216 372h106M350 372h106" stroke="var(--sofa2)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+     <rect x="226" y="262" width="76" height="68" rx="16" fill="var(--mustard)" transform="rotate(-9 264 296)"/>
+     <path d="M246 282l36 28M282 282l-36 28" stroke="#b97f12" stroke-width="3" stroke-linecap="round" transform="rotate(-9 264 296)"/>
+     <rect x="384" y="266" width="70" height="62" rx="16" fill="var(--red)" transform="rotate(8 419 297)"/>
+     <circle cx="419" cy="297" r="5" fill="#fff6ea" opacity=".8"/>
+
+     <!-- guitar -->
+     <g transform="rotate(13 566 384)">
+      <rect x="560" y="226" width="12" height="120" rx="3" fill="var(--wood2)"/>
+      <rect x="555" y="206" width="22" height="30" rx="5" fill="var(--ink2)"/>
+      <ellipse cx="566" cy="352" rx="27" ry="25" fill="var(--guitar)"/><ellipse cx="566" cy="394" rx="36" ry="32" fill="var(--guitar)"/>
+      <circle cx="566" cy="372" r="11" fill="var(--ink2)"/>
+      <rect x="552" y="402" width="28" height="6" rx="2" fill="var(--ink2)"/>
+      <path d="M563 236v168M569 236v168" stroke="#fff6ea" stroke-width="1" opacity=".7"/>
+     </g>
+     <g class="notes" aria-hidden="true"><text x="598" y="226">&#9834;</text><text x="610" y="176">&#9835;</text><text x="580" y="150">&#9834;</text></g>
+
+     <!-- side table and mug -->
+     <path d="M112 378v70" stroke="var(--wood2)" stroke-width="9"/>
+     <ellipse cx="112" cy="450" rx="32" ry="8" fill="var(--wood2)"/>
+     <ellipse cx="112" cy="376" rx="56" ry="13" fill="var(--wood2)"/>
+     <ellipse cx="112" cy="372" rx="56" ry="13" fill="var(--guitar)"/>
+     <ellipse cx="112" cy="371" rx="34" ry="6" fill="var(--wood2)" opacity=".35"/>
+     <path d="M90 332h44v26a12 12 0 0 1-12 12h-20a12 12 0 0 1-12-12z" fill="#fffaf0"/>
+     <path d="M134 340h6a9 9 0 0 1 0 18h-6" fill="none" stroke="#fffaf0" stroke-width="5"/>
+     <ellipse cx="112" cy="333" rx="22" ry="4.500" fill="#5a3220"/>
+     <g class="steam" fill="none" stroke="#fffaf0" stroke-width="3.500" stroke-linecap="round"><path d="M102 322c-6-8 6-12 0-22"/><path d="M112 318c-6-8 6-12 0-24"/><path d="M122 322c-6-8 6-12 0-22"/></g>
+    </g>
+   </svg>
+   <button class="flip js-only" type="button" id="flip"><svg aria-hidden="true"><use id="flipIc" href="#i-moon"/></svg><span id="flipTx">See it on a Saturday night</span></button>
+  </div>
+ </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div><span>Drip coffee</span><span>Espresso</span><span>Cold brew</span><span>Teas</span><span>Smoothies</span><span>Fresh-pressed juice</span><span>Pastries</span><span>Paninis</span><span>Wraps</span><span>Quiche</span><span>Drip coffee</span><span>Espresso</span><span>Cold brew</span><span>Teas</span><span>Smoothies</span><span>Fresh-pressed juice</span><span>Pastries</span><span>Paninis</span><span>Wraps</span><span>Quiche</span></div></div>
+
+<section class="band" id="menu">
+ <div class="wrap">
+  <div class="menuhead rise">
+   <div>
+    <span class="kick">The menu</span>
+    <h2>What we're pouring.</h2>
+   </div>
+   <div class="tabs js-only" role="tablist" aria-label="Menu sections">
+    <button role="tab" aria-selected="true" data-tab="all" id="t-all">Everything</button>
+    <button role="tab" aria-selected="false" data-tab="coffee" id="t-coffee">Coffee</button>
+    <button role="tab" aria-selected="false" data-tab="cold" id="t-cold">Tea &amp; cold</button>
+    <button role="tab" aria-selected="false" data-tab="eat" id="t-eat">To eat</button>
+   </div>
+  </div>
+  <div class="board" id="board">
+   <article class="item rise" data-cat="coffee"><div class="ic"><svg aria-hidden="true"><use href="#i-cup"/></svg></div><div><h3>Drip coffee</h3><p>Hot, fresh and ready when you are.</p></div></article>
+   <article class="item rise" data-cat="coffee"><div class="ic"><svg aria-hidden="true"><use href="#i-shot"/></svg></div><div><h3>Espresso</h3><p>A proper shot, on its own or in anything.</p></div></article>
+   <article class="item rise" data-cat="coffee"><div class="ic"><svg aria-hidden="true"><use href="#i-cup"/></svg></div><div><h3>Latte</h3><p>Steamed milk over espresso, hot or iced.</p></div></article>
+   <article class="item rise" data-cat="coffee"><div class="ic"><svg aria-hidden="true"><use href="#i-cup"/></svg></div><div><h3>Cappuccino</h3><p>Espresso under a thick cap of foam.</p></div></article>
+   <article class="item rise" data-cat="coffee"><div class="ic"><svg aria-hidden="true"><use href="#i-shot"/></svg></div><div><h3>Flat white</h3><p>Small, strong and silky.</p></div></article>
+   <article class="item rise" data-cat="coffee cold"><div class="ic"><svg aria-hidden="true"><use href="#i-glass"/></svg></div><div><h3>Cold brew</h3><p>Steeped slow and served over ice.</p></div></article>
+   <article class="item reg rise" data-cat="coffee cold eat"><div class="ic"><svg aria-hidden="true"><use href="#i-heart"/></svg></div><div><h3>Named after a regular</h3><p>Some of our drinks carry a regular's name. Ask what's on the board this season.</p></div></article>
+   <article class="item rise" data-cat="cold"><div class="ic"><svg aria-hidden="true"><use href="#i-leaf"/></svg></div><div><h3>Teas</h3><p>Hot by the cup or iced by the glass.</p></div></article>
+   <article class="item rise" data-cat="cold"><div class="ic"><svg aria-hidden="true"><use href="#i-blend"/></svg></div><div><h3>Smoothies</h3><p>Blended to order.</p></div></article>
+   <article class="item rise" data-cat="cold"><div class="ic"><svg aria-hidden="true"><use href="#i-juice"/></svg></div><div><h3>Fresh-pressed juices</h3><p>Pressed here, not poured from a carton.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-pastry"/></svg></div><div><h3>Pastries</h3><p>Something sweet to go with your cup.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-panini"/></svg></div><div><h3>Paninis</h3><p>Pressed hot until the edges crisp.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-wrap"/></svg></div><div><h3>Wraps</h3><p>Lunch you can hold in one hand.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-salad"/></svg></div><div><h3>Salads</h3><p>Fresh, filling and not an afterthought.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-quiche"/></svg></div><div><h3>Quiche</h3><p>By the slice, warm.</p></div></article>
+   <article class="item rise" data-cat="eat"><div class="ic"><svg aria-hidden="true"><use href="#i-fridge"/></svg></div><div><h3>Grab-and-go fridge</h3><p>In a rush? It changes often, so take a look.</p></div></article>
+  </div>
+  <p class="menunote"><span class="tag">Full menu and prices: owner to confirm</span> The menu changes with the season, so the board in the shop has the last word.</p>
+ </div>
+</section>
+
+<section class="band usual" id="usual">
+ <div class="wrap ugrid">
+  <div class="rise">
+   <span class="kick">Become a regular</span>
+   <h2>What's your usual?</h2>
+   <p class="lede" style="margin:16px 0 26px">Some drinks here are named after regulars. Build yours, put your name on the cup and see how it looks.</p>
+   <form id="uform" autocomplete="off" onsubmit="return false">
+    <fieldset class="pick"><legend>Start with</legend><div class="chips" id="c-base">
+     <label><input type="radio" name="base" value="drip"><span>Drip coffee</span></label>
+     <label><input type="radio" name="base" value="latte" checked><span>Latte</span></label>
+     <label><input type="radio" name="base" value="capp"><span>Cappuccino</span></label>
+     <label><input type="radio" name="base" value="flat"><span>Flat white</span></label>
+     <label><input type="radio" name="base" value="brew"><span>Cold brew</span></label>
+     <label><input type="radio" name="base" value="tea"><span>Tea</span></label>
+     <label><input type="radio" name="base" value="smooth"><span>Smoothie</span></label>
+     <label><input type="radio" name="base" value="juice"><span>Fresh juice</span></label>
+    </div></fieldset>
+    <fieldset class="pick"><legend>Make it</legend><div class="chips">
+     <label><input type="radio" name="temp" value="hot" checked><span>Hot</span></label>
+     <label><input type="radio" name="temp" value="iced"><span>Iced</span></label>
+     <label><input type="radio" name="where" value="stay" checked><span>To stay</span></label>
+     <label><input type="radio" name="where" value="go"><span>To go</span></label>
+    </div></fieldset>
+    <fieldset class="pick"><legend>Milk</legend><div class="chips">
+     <label><input type="radio" name="milk" value="" checked><span>As it comes</span></label>
+     <label><input type="radio" name="milk" value="oat"><span>Oat</span></label>
+     <label><input type="radio" name="milk" value="almond"><span>Almond</span></label>
+     <label><input type="checkbox" name="shot" value="1"><span>Extra shot</span></label>
+    </div></fieldset>
+    <fieldset class="pick" style="margin-bottom:0"><legend><label for="uname">Name on the cup</label></legend>
+     <div class="namebox"><b aria-hidden="true">The</b><input id="uname" name="uname" type="text" maxlength="12" placeholder="your name" enterkeyhint="done" autocapitalize="words" spellcheck="false"></div>
+    </fieldset>
+   </form>
+   <p class="fine"><span class="tag">Milks and extras: owner to confirm</span> A bit of fun for this preview. Orders are taken at the counter.</p>
+  </div>
+  <div class="ticket rise" aria-live="polite">
+   <svg class="cup" id="cup" data-v="mug" viewBox="0 0 260 300" role="img" aria-label="Your drink">
+    <ellipse cx="130" cy="284" rx="86" ry="10" fill="var(--ink)" opacity=".1"/>
+    <!-- mug -->
+    <g class="v v-mug">
+     <path d="M196 132h16a30 30 0 0 1 0 60h-16" fill="none" stroke="#fffaf0" stroke-width="16"/>
+     <path d="M50 104h150v104a62 62 0 0 1-62 62h-26a62 62 0 0 1-62-62z" fill="#fffaf0" stroke="var(--line)" stroke-width="2"/>
+     <ellipse cx="125" cy="106" rx="74" ry="15" fill="#fffaf0" stroke="var(--line)" stroke-width="2"/>
+     <ellipse class="liq" cx="125" cy="108" rx="64" ry="11" fill="#b98659"/>
+     <path class="foam" d="M96 108c8-6 16 4 26-1s18-5 30 1c-10 6-20 2-30 4s-18 0-26-4z" fill="#fffaf0" opacity=".85"/>
+     <text class="nm" x="125" y="200" fill="#b3392b" transform="rotate(-4 125 200)"></text>
+    </g>
+    <!-- paper cup -->
+    <g class="v v-paper">
+     <path d="M66 84h128l-14 176a14 14 0 0 1-14 13H94a14 14 0 0 1-14-13z" fill="#fffaf0" stroke="var(--line)" stroke-width="2"/>
+     <path d="M70 136h120l-6.500 82H76.500z" fill="#c98a4b"/>
+     <path d="M71 148h118M75.500 206h109" stroke="#a56a3c" stroke-width="2" opacity=".6"/>
+     <rect x="56" y="62" width="148" height="26" rx="9" fill="#2a1a13"/>
+     <rect x="74" y="46" width="112" height="20" rx="9" fill="#2a1a13"/>
+     <rect x="150" y="50" width="22" height="7" rx="3.500" fill="#6a5345"/>
+     <text class="nm" x="130" y="190" fill="#fffaf0" transform="rotate(-4 130 190)"></text>
+    </g>
+    <!-- glass -->
+    <g class="v v-glass">
+     <path class="straw" d="M150 26l-14 220" stroke="#b3392b" stroke-width="8" stroke-linecap="round"/>
+     <path d="M68 70h124l-12 190a14 14 0 0 1-14 13H94a14 14 0 0 1-14-13z" fill="#fffaf0" opacity=".28" stroke="var(--mut)" stroke-width="2"/>
+     <path class="liq" d="M72 108h116l-9.600 151a12 12 0 0 1-12 11H93.600a12 12 0 0 1-12-11z" fill="#b98659"/>
+     <g class="ice" fill="#fffaf0" opacity=".55"><rect x="92" y="118" width="30" height="30" rx="6" transform="rotate(-12 107 133)"/><rect x="134" y="126" width="30" height="30" rx="6" transform="rotate(14 149 141)"/><rect x="104" y="160" width="28" height="28" rx="6" transform="rotate(8 118 174)"/></g>
+     <path class="lid" d="M60 70h140" stroke="#2a1a13" stroke-width="12" stroke-linecap="round"/>
+     <text class="nm" x="130" y="232" fill="#fffaf0" transform="rotate(-4 130 232)"></text>
+    </g>
+    <g class="steam hot" fill="none" stroke="var(--mut)" stroke-width="4" stroke-linecap="round"><path d="M104 44c-7-9 7-14 0-26"/><path d="M128 38c-7-9 7-14 0-28"/><path d="M152 44c-7-9 7-14 0-26"/></g>
+   </svg>
+   <p class="order" id="order">The Usual<small>A latte, to stay.</small></p>
+   <button class="btn red js-only" type="button" id="save">Save as my usual</button>
+   <p class="saved" id="saved" role="status"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="stay">
+ <div class="wrap">
+  <div class="rise">
+   <span class="kick">Stay a while</span>
+   <h2>An extra living room,<br>right on Wellwood.</h2>
+  </div>
+  <div class="stay">
+   <article class="card rise">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="20" width="44" height="22" rx="8" fill="#174535"/><rect x="6" y="32" width="52" height="16" rx="6" fill="#1f5a45"/><rect x="4" y="28" width="12" height="22" rx="6" fill="#1f5a45"/><rect x="48" y="28" width="12" height="22" rx="6" fill="#1f5a45"/><rect x="12" y="50" width="4" height="6" rx="1.500" fill="#7d4a27"/><rect x="48" y="50" width="4" height="6" rx="1.500" fill="#7d4a27"/><rect x="20" y="24" width="12" height="11" rx="3" fill="#e2a52c" transform="rotate(-8 26 30)"/></svg>
+    <h3>Couches, tables and warm wood</h3>
+    <p>Clean, comfortable and unhurried. Bring a friend or a good book and settle in like you would at home.</p>
+   </article>
+   <article class="card rise">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="7" fill="#e2a52c"/><rect x="18" y="10" width="28" height="18" rx="4" fill="#fffaf0"/><rect x="18" y="32" width="28" height="22" rx="4" fill="#fffaf0"/><rect x="22" y="14" width="6" height="10" rx="2" fill="#b3392b"/><rect x="31" y="16" width="6" height="8" rx="2" fill="#1f5a45"/><rect x="22" y="38" width="20" height="5" rx="2" fill="#c98a4b"/><rect x="22" y="46" width="14" height="5" rx="2" fill="#1f5a45"/></svg>
+    <h3>In a hurry? Grab and go</h3>
+    <p>The grab-and-go fridge keeps a changing selection ready, so a good lunch never has to make you late.</p>
+   </article>
+   <article class="card night rise">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(18 32 36)"><rect x="29" y="4" width="6" height="30" rx="2" fill="#c98a4b"/><rect x="27" y="1" width="10" height="9" rx="3" fill="#7d4a27"/><ellipse cx="32" cy="36" rx="12" ry="11" fill="#e2a52c"/><ellipse cx="32" cy="50" rx="15" ry="12" fill="#e2a52c"/><circle cx="32" cy="43" r="4.500" fill="#2a1a13"/></g><path d="M52 10v12M52 10l7 2" stroke="#ffd27a" stroke-width="2.500" stroke-linecap="round" fill="none"/><circle cx="49.500" cy="22" r="3" fill="#ffd27a"/></svg>
+    <h3>Saturday nights have music</h3>
+    <p>On Saturday nights the shop stays in tune. Come for a coffee, stay for the set.</p>
+    <span class="tag">Schedule: owner to confirm</span><br>
+    <button type="button" class="js-only" id="flip2">Turn the lamp on</button>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="story" style="padding-top:0">
+ <div class="wrap story">
+  <div class="since rise" aria-hidden="true">
+   <svg viewBox="0 0 400 400">
+    <defs><path id="ring" d="M200 200m-158 0a158 158 0 1 1 316 0a158 158 0 1 1-316 0"/></defs>
+    <circle cx="200" cy="200" r="196" fill="var(--green)"/>
+    <g class="spin"><text font-family="Caprasimo,Georgia,serif" font-size="27" fill="#fff6ea" letter-spacing="3"><textPath href="#ring">Muni's Coffee Joint &#8226; Lindenhurst Village &#8226; Since 2019 &#8226; Pull up a couch &#8226;</textPath></text></g>
+    <circle cx="200" cy="200" r="124" fill="var(--bg)"/>
+    <path d="M140 176h110v58a44 44 0 0 1-44 44h-22a44 44 0 0 1-44-44z" fill="#fffaf0" stroke="var(--line)" stroke-width="2"/>
+    <path d="M250 190h10a22 22 0 0 1 0 44h-10" fill="none" stroke="#fffaf0" stroke-width="14"/>
+    <ellipse cx="195" cy="178" rx="54" ry="10" fill="#5a3220"/>
+    <path d="M186 232c-9-9-16-14-16-23a10 10 0 0 1 16-7 10 10 0 0 1 16 7c0 9-7 14-16 23z" fill="#b3392b" transform="translate(9 6)"/>
+    <g class="steam" fill="none" stroke="var(--mut)" stroke-width="5" stroke-linecap="round"><path d="M172 150c-8-10 8-16 0-30"/><path d="M196 144c-8-10 8-16 0-32"/><path d="M220 150c-8-10 8-16 0-30"/></g>
+   </svg>
+  </div>
+  <div class="rise">
+   <span class="kick">Our story</span>
+   <h2>Named for a son.<br>Run like a home.</h2>
+   <p class="big" style="margin-top:22px">Muni's opened on North Wellwood Avenue in 2019 and has been the village's front room ever since.</p>
+   <p>The owner grew up in Brazil, where coffee is part of every day, and named the shop after her son. The idea was simple: a clean, comfortable place that feels like an extension of home, with a good cup always within reach.</p>
+   <p>Seven years on, some of the drinks are named after the people who come in for them.</p>
+   <span class="tag">Story details: owner to confirm</span>
+  </div>
+ </div>
+</section>
+
+<section class="band visit" id="visit">
+ <div class="wrap vgrid">
+  <div class="rise">
+   <span class="kick">Visit</span>
+   <h2>Right in the heart of the village.</h2>
+   <ul class="vlist">
+    <li><div class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></div><div><b>Find us</b><span>222 N Wellwood Ave<br>Lindenhurst, NY 11757</span></div></li>
+    <li><div class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><div><b>Call</b><span><a href="tel:+16314125085">631-412-5085</a></span></div></li>
+    <li><div class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></div><div><b>Hours</b><span>Call for today's hours</span><br><span class="tag">Hours: owner to confirm</span></div></li>
+    <li><div class="ic"><svg aria-hidden="true"><use href="#i-car"/></svg></div><div><b>Parking</b><span>Metered street parking out front</span><br><span class="tag">Owner to confirm</span></div></li>
+   </ul>
+   <div class="acts">
+    <a class="btn red" href="tel:+16314125085"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call the shop</a>
+    <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=Muni%27s+Coffee+Joint%2C+222+N+Wellwood+Ave%2C+Lindenhurst%2C+NY+11757" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+   </div>
+   <div class="social">
+    <a class="btn line small" href="https://www.instagram.com/muniscoffeejoint_lindenhurst" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+    <a class="btn line small" href="https://www.facebook.com/muniscoffeejoint" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
+   </div>
+  </div>
+  <div class="map rise" id="map">
+   <button type="button" id="mapbtn" aria-label="Show the map for 222 N Wellwood Ave, Lindenhurst">
+    <span>
+     <svg class="pin" viewBox="0 0 150 150" aria-hidden="true"><path d="M0 96h150M0 40h150M40 0v150M104 0v150" stroke="#1f5a45" stroke-width="14"/><path d="M0 96h150M40 0v150" stroke="#2a6b54" stroke-width="2" stroke-dasharray="6 8"/><path d="M75 118s30-27 30-52a30 30 0 0 0-60 0c0 25 30 52 30 52z" fill="#b3392b"/><circle cx="75" cy="66" r="12" fill="#fffaf0"/></svg>
+     Tap to open the map
+    </span>
+   </button>
+   <noscript><iframe title="Map of 222 N Wellwood Ave, Lindenhurst" loading="lazy" src="https://www.google.com/maps?q=222+N+Wellwood+Ave,+Lindenhurst,+NY+11757&output=embed"></iframe></noscript>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong>Muni's Coffee Joint</strong> &middot; 222 N Wellwood Ave, Lindenhurst, NY 11757 &middot; <a href="tel:+16314125085">631-412-5085</a></div>
+  <p class="demo"><span>Demo</span> Website preview by <a href="https://sodaro-sites.github.io/" target="_blank" rel="noopener">Sodaro Sites</a></p>
+ </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+ <a href="tel:+16314125085"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+ <a href="https://www.google.com/maps/dir/?api=1&destination=Muni%27s+Coffee+Joint%2C+222+N+Wellwood+Ave%2C+Lindenhurst%2C+NY+11757" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+ <a href="#menu"><svg aria-hidden="true"><use href="#i-menu"/></svg>Menu</a>
+</nav>
+
+<script>
+(function(){
+'use strict';
+var root=document.documentElement,$=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+/* lamp: day and Saturday night */
+var lamp=$('#lamp'),flip=$('#flip'),flip2=$('#flip2'),flipTx=$('#flipTx'),flipIc=$('#flipIc'),theme=$('meta[name=theme-color]');
+function paint(){var n=root.getAttribute('data-mode')==='night';
+ lamp.setAttribute('aria-checked',n?'true':'false');
+ flipTx.textContent=n?'Back to daytime':'See it on a Saturday night';
+ flipIc.setAttribute('href',n?'#i-sun':'#i-moon');
+ flip2.textContent=n?'Turn the lamp off':'Turn the lamp on';
+ theme.setAttribute('content',n?'#1a110e':'#f5ead7')}
+function toggle(){var n=root.getAttribute('data-mode')!=='night';root.setAttribute('data-mode',n?'night':'day');store('muni-mode',n?'night':'day');paint()}
+[lamp,flip].forEach(function(b){b.addEventListener('click',toggle)});
+flip2.addEventListener('click',function(){toggle();$('#top').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+paint();
+
+/* header line */
+var hdr=$('#hdr');function onS(){hdr.classList.toggle('stuck',window.scrollY>8)}window.addEventListener('scroll',onS,{passive:true});onS();
+
+/* reveal */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});$$('.rise').forEach(function(el,i){el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)})}else{$$('.rise').forEach(function(el){el.classList.add('in')})}
+
+/* menu tabs */
+var tabs=$$('.tabs button'),items=$$('#board .item');
+function show(cat){tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.tab===cat?'true':'false');t.tabIndex=t.dataset.tab===cat?0:-1});
+ items.forEach(function(it){var on=cat==='all'||it.dataset.cat.split(' ').indexOf(cat)>-1;it.hidden=!on;if(on)it.classList.add('in')})}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t.dataset.tab)});
+ t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n.dataset.tab)})});
+show('all');
+
+/* your usual */
+var B={drip:{n:'drip coffee',c:'#4a2a1a',t:'both',milk:'with',shot:1,foam:0},
+ latte:{n:'latte',c:'#b98659',t:'both',milk:'pre',shot:1,foam:1},
+ capp:{n:'cappuccino',c:'#a87548',t:'hot',milk:'pre',shot:1,foam:1},
+ flat:{n:'flat white',c:'#9c6a40',t:'hot',milk:'pre',shot:1,foam:1},
+ brew:{n:'cold brew',c:'#3a2016',t:'cold',milk:'with',shot:1,foam:0},
+ tea:{n:'tea',c:'#b5651d',t:'both',milk:'with',shot:0,foam:0},
+ smooth:{n:'smoothie',c:'#d6577a',t:'cold',milk:'',shot:0,foam:0},
+ juice:{n:'fresh juice',c:'#f09a2a',t:'cold',milk:'',shot:0,foam:0}};
+var form=$('#uform'),cup=$('#cup'),order=$('#order'),saved=$('#saved'),nameIn=$('#uname');
+function val(n){var el=form.elements[n];if(!el)return '';if(el.type==='checkbox')return el.checked?'1':'';return el.value||''}
+function setDis(name,value,off){$$('input[name="'+name+'"]',form).forEach(function(i){if(value===null||i.value===value)i.disabled=off})}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function clean(s){return s.replace(/[^A-Za-z\u00C0-\u024F' .-]/g,'').replace(/\s+/g,' ').trim().slice(0,12)}
+function draw(pop){
+ var b=B[val('base')]||B.latte;
+ /* what this drink allows */
+ setDis('temp','hot',b.t==='cold');setDis('temp','iced',b.t==='hot');
+ if(b.t==='cold')form.elements.temp.value='iced';if(b.t==='hot')form.elements.temp.value='hot';
+ setDis('milk',null,!b.milk);if(!b.milk)form.elements.milk.value='';
+ form.elements.shot.disabled=!b.shot;if(!b.shot)form.elements.shot.checked=false;
+ var iced=val('temp')==='iced',go=val('where')==='go',milk=val('milk'),shot=val('shot');
+ var v=iced?'glass':(go?'paper':'mug');cup.setAttribute('data-v',v);
+ $$('.liq',cup).forEach(function(l){l.setAttribute('fill',b.c)});
+ $$('.foam',cup).forEach(function(f){f.style.opacity=b.foam?.85:0});
+ $('.hot',cup).style.display=iced?'none':'';
+ $('.lid',cup).style.opacity=go?1:0;$('.straw',cup).style.opacity=(go||b.t==='cold')?1:.9;
+ var nm=clean(nameIn.value),title='The '+(nm?cap(nm):'Usual');
+ $$('.nm',cup).forEach(function(t){t.textContent=nm?cap(nm):'';t.style.fontSize=(nm.length>9?26:34)+'px'});
+ var d=b.n;
+ if(milk&&b.milk==='pre')d=milk+' '+d;
+ if(iced&&b.t==='both')d='iced '+d;
+ if(milk&&b.milk==='with')d+=' with '+milk+' milk';
+ if(shot)d+=', extra shot';
+ d+=go?', to go':', to stay';
+ var art=/^[aeiou]/.test(d)?'An ':'A ';
+ order.textContent=title;var sm=document.createElement('small');sm.textContent=art+d+'.';order.appendChild(sm);
+ if(pop){cup.classList.remove('pop');void cup.getBoundingClientRect();cup.classList.add('pop')}
+}
+form.addEventListener('change',function(){saved.textContent='';draw(true)});
+nameIn.addEventListener('input',function(){saved.textContent='';draw(false)});
+nameIn.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();nameIn.blur()}});
+$('#save').addEventListener('click',function(){
+ var s={base:val('base'),temp:val('temp'),where:val('where'),milk:val('milk'),shot:val('shot'),name:clean(nameIn.value)};
+ store('muni-usual',JSON.stringify(s));
+ saved.textContent='Saved on this device. It will be here next time you visit.'});
+(function restore(){var raw=store('muni-usual');if(!raw)return;try{var s=JSON.parse(raw);
+ if(B[s.base])form.elements.base.value=s.base;
+ if(s.temp==='hot'||s.temp==='iced')form.elements.temp.value=s.temp;
+ if(s.where==='stay'||s.where==='go')form.elements.where.value=s.where;
+ if(s.milk===''||s.milk==='oat'||s.milk==='almond')form.elements.milk.value=s.milk;
+ form.elements.shot.checked=s.shot==='1';
+ if(typeof s.name==='string')nameIn.value=clean(s.name);
+ saved.textContent='Welcome back. Your usual is ready.'}catch(e){}})();
+draw(false);
+
+/* map on tap, so the page stays light */
+var mb=$('#mapbtn');mb.addEventListener('click',function(){var f=document.createElement('iframe');f.title='Map of 222 N Wellwood Ave, Lindenhurst';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=222+N+Wellwood+Ave,+Lindenhurst,+NY+11757&output=embed';mb.parentNode.replaceChild(f,mb)});
+})();
+</script>
+</body>
+</html>
