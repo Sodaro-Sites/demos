@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>The Mad Batter Tea Room &amp; Caf&eacute; | Afternoon tea in Blue Point, NY</title>
+<meta name="description" content="The Mad Batter Tea Room &amp; Caf&eacute;, a storybook tea room at 154 Montauk Hwy, Blue Point. Tiered afternoon tea, around 40 teas, scones, showers and parties. Call 631-363-3100.">
+<meta property="og:title" content="You're just in time for tea. The Mad Batter Tea Room, Blue Point.">
+<meta property="og:description" content="A storybook tea room with tiered afternoon tea, around 40 teas and room for your whole party. 154 Montauk Hwy, Blue Point, NY.">
+<meta property="og:type" content="website">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#2b1d3f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232b1d3f'/%3E%3Cpath d='M20 44h24v4H20zM23 18h18l2 24H21z' fill='%23fbf4e8'/%3E%3Cpath d='M22 34h20l.5 5h-21z' fill='%23cf3f5f'/%3E%3Cellipse cx='32' cy='46' rx='20' ry='4' fill='%23fbf4e8'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fell.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/karla.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"The Mad Batter Tea Room & Cafe","description":"Storybook tea room and cafe serving tiered afternoon tea, scones, sandwiches and a rotating list of teas, and hosting showers and parties.","servesCuisine":["Afternoon tea","Cafe"],"telephone":"+1-631-363-3100","address":{"@type":"PostalAddress","streetAddress":"154 Montauk Hwy","addressLocality":"Blue Point","addressRegion":"NY","postalCode":"11715","addressCountry":"US"}}
+</script>
+<style>
+/* VOICE: a host with a twinkle. Storybook words, plain facts.
+   IDEA: you are never late here. A pocket watch keeps real Blue Point time and tells you when tea is served.
+   PICTURE: a gold pocket watch, a top hat with its price card, a three-tier tea tower you can pick through, and menu items dealt as playing cards.
+   COLOUR and TYPE: cream paper, plum ink, lavender (the house flavour), gold and a rose red. IM Fell English, a typeface cut in the 1600s, for the storybook lines; Karla to read.
+   LAYOUT: phone first. Sticky Call / Directions / Hours bar on small screens. */
+@font-face{font-family:"Fell";src:url(assets/fell.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Fell";src:url(assets/fell-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Fell SC";src:url(assets/fell-sc.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Karla";src:url(assets/karla.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{
+ --paper:#fbf4e8;--paper2:#f3e8d4;--ink:#2b1d3f;--mut:#63557a;--line:#e3d5bd;
+ --lav:#8a74c4;--lav2:#6b55a8;--lavsoft:#ece4f8;--gold:#c39a3b;--gold2:#9c7826;--rose:#cf3f5f;--rose2:#a92c49;--teal:#2f8f86;
+ --disp:"Fell","Iowan Old Style","Palatino Linotype",Georgia,serif;--sc:"Fell SC","Fell",Georgia,serif;--body:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --r:20px;--shadow:0 18px 40px -22px rgba(43,29,63,.55);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,6.4vw,68px);letter-spacing:-.01em}
+h2 i,h1 i{color:var(--lav2)}
+h3{font-size:27px;line-height:1.1}
+p{margin:0 0 14px}
+.wrap{width:min(1140px,100%);margin-inline:auto}
+.band{padding:clamp(56px,8vw,108px) max(5vw,20px);position:relative}
+.kick{display:inline-block;font:400 17px/1 var(--sc);letter-spacing:.16em;color:var(--rose2);margin-bottom:14px}
+.kick::before{content:"\2666";margin-right:10px;font-size:13px;vertical-align:2px}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--mut);max-width:48ch}
+.tag{display:inline-block;font:600 12px/1.2 var(--body);color:var(--mut);border:1.5px dashed color-mix(in srgb,var(--mut) 55%,transparent);border-radius:99px;padding:5px 10px;vertical-align:middle}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;border:2px solid transparent;font:700 17px/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .15s,background .2s,color .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.rose{background:var(--rose);color:#fff7f2;box-shadow:0 6px 0 -1px var(--rose2)}
+.btn.rose:hover{transform:translateY(-2px);box-shadow:0 8px 0 -1px var(--rose2)}
+.btn.rose:active{transform:translateY(3px);box-shadow:0 2px 0 -1px var(--rose2)}
+.btn.line{border-color:currentColor;background:transparent}
+.btn.line:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.small{min-height:44px;padding:0 18px;font-size:15px}
+:focus-visible{outline:3px solid var(--lav);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+.check{height:24px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--paper) 0 50%) 0 0/24px 24px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:16px;padding:10px max(5vw,20px);padding-top:max(10px,env(safe-area-inset-top));background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.stuck{border-color:var(--line)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;white-space:nowrap}
+.brand svg{width:42px;height:42px;flex:none}
+.brand b{display:block;font:400 23px/1 var(--sc);letter-spacing:.03em}
+.brand small{display:block;font:600 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-top:5px}
+.top nav{display:flex;gap:2px;margin-left:auto}
+.top nav a{padding:10px 13px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
+.top nav a:hover{background:var(--lavsoft)}
+@media(max-width:1000px){.top .btn .num{display:none}}
+@media(max-width:900px){.top nav{display:none}.top>.btn{margin-left:auto}}
+@media(max-width:480px){.brand b{font-size:20px}.brand .bp{display:none}.top{gap:10px}.top .btn.small{padding:0 14px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,56px);align-items:center;padding-top:clamp(20px,4vw,48px)}
+h1{font-size:clamp(50px,9.4vw,112px);letter-spacing:-.02em;line-height:.92}
+h1 i{display:block}
+.hero .lede{margin:24px 0 26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.now{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:9px 16px 9px 12px;border-radius:99px;background:var(--lavsoft);font-weight:700;font-size:15px;line-height:1.25}
+.now .dot{width:12px;height:12px;border-radius:50%;background:var(--mut);flex:none}
+.now.open .dot{background:#2f9e6b;box-shadow:0 0 0 0 #2f9e6b88;animation:pulse 2s infinite}
+.now.shut .dot{background:var(--rose)}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #2f9e6b00}100%{box-shadow:0 0 0 0 #2f9e6b00}}
+.stage{position:relative;max-width:520px;width:100%;margin-inline:auto}
+.watch{width:78%;margin-left:auto;filter:drop-shadow(0 22px 26px rgba(43,29,63,.35));animation:sway 7s ease-in-out infinite;transform-origin:50% 8%}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.hand{transform-origin:180px 240px;transition:transform .5s cubic-bezier(.4,2.2,.5,1)}
+.hat{position:absolute;left:0;bottom:2%;width:46%;filter:drop-shadow(0 16px 18px rgba(43,29,63,.3));transition:transform .5s cubic-bezier(.3,1.6,.5,1);cursor:pointer;background:none;border:0;padding:0}
+.hat:hover,.hat:focus-visible{transform:rotate(-9deg) translateY(-8px)}
+.hat.tip{animation:tip .9s cubic-bezier(.3,1.5,.5,1)}
+@keyframes tip{35%{transform:rotate(-22deg) translate(-6px,-26px)}100%{transform:none}}
+.suits{position:absolute;inset:0;pointer-events:none;font:400 34px/1 var(--disp)}
+.suits span{position:absolute;opacity:.2;animation:float 9s ease-in-out infinite}
+.suits span:nth-child(1){left:4%;top:6%;color:var(--rose);font-size:44px}
+.suits span:nth-child(2){right:0;top:58%;color:var(--ink);animation-delay:-3s}
+.suits span:nth-child(3){left:38%;top:0;color:var(--lav);animation-delay:-5s;font-size:28px}
+.suits span:nth-child(4){left:2%;top:44%;color:var(--ink);animation-delay:-7s;font-size:26px}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.stage{max-width:380px;order:-1}}
+
+/* tower */
+.tower{background:var(--ink);color:var(--paper)}
+.tower h2 i{color:#c9b8f2}.tower .kick{color:#f2a3b6}.tower .lede{color:#cdbfe6}
+.tgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,64px);align-items:center;margin-top:34px}
+.stand{width:100%;max-width:440px;margin-inline:auto}
+.stand .tier{cursor:pointer;transition:opacity .35s,transform .45s cubic-bezier(.3,1.5,.5,1);transform-box:fill-box;transform-origin:50% 100%}
+.stand[data-on] .tier{opacity:.38}
+.stand[data-on="1"] .t1,.stand[data-on="2"] .t2,.stand[data-on="3"] .t3{opacity:1;transform:scale(1.05)}
+.tiers{display:grid;gap:12px}
+.tiers .it{border-radius:var(--r);border:1.5px solid #4a3a66;transition:background .25s,border-color .25s,transform .25s,color .25s}
+.tiers .it:hover{border-color:var(--lav)}
+.tiers .it.on{background:var(--paper);color:var(--ink);border-color:var(--paper);transform:translateX(6px)}
+.tiers button{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:center;text-align:left;width:100%;padding:16px 18px;border:0;border-radius:var(--r);background:transparent;color:inherit;font:inherit;cursor:pointer}
+.tiers .n{width:54px;height:54px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font:400 24px/1 var(--disp)}
+.tiers b{display:block;font:400 25px/1.1 var(--disp)}
+.tiers span.s{display:block;font-size:15px;opacity:.75;margin-top:2px}
+.tiers .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s;padding:0 18px 0 88px}
+.tiers .it.on .more{grid-template-rows:1fr}
+.tiers .more>div{overflow:hidden}
+.tiers .more ul{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:6px;font-size:16px}
+.tiers .more li{display:flex;gap:9px;align-items:baseline}
+.tiers .more li::before{content:"\2665";color:var(--rose);font-size:12px}
+@media(max-width:480px){.tiers .more{padding-left:18px}}
+.tnote{margin-top:22px;color:#cdbfe6;font-size:15px}
+.tower .tag{color:#cdbfe6;border-color:#cdbfe688}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}.stand{max-width:300px}}
+
+/* cards */
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin-top:36px}
+.card{position:relative;aspect-ratio:5/7;perspective:1100px;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit;text-align:left;-webkit-tap-highlight-color:transparent}
+.card .in{position:absolute;inset:0;transition:transform .7s cubic-bezier(.3,1.3,.4,1);transform-style:preserve-3d}
+.card[aria-pressed=true] .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.card .f{background:#fffdf8;border:1.5px solid var(--line);padding:16px;justify-content:space-between}
+.card .b{background:var(--lav2);color:#fff7f2;transform:rotateY(180deg);padding:22px 20px;justify-content:center;gap:10px;border:6px double #ffffff66}
+.card .cn{font:400 22px/1 var(--disp);display:flex;flex-direction:column;align-items:center;width:max-content;gap:2px}
+.card .cn.r{align-self:flex-end;transform:rotate(180deg)}
+.card .red{color:var(--rose)}
+.card .mid{display:grid;place-items:center;text-align:center;gap:10px;padding:0 4px}
+.card .mid svg{width:74px;height:74px}
+.card .mid b{font:400 25px/1.05 var(--disp)}
+.card .b b{font:400 24px/1.1 var(--disp)}
+.card .b p{margin:0;font-size:15.5px;line-height:1.45}
+.card .b small{font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.card:hover .in{translate:0 -6px}
+.dealnote{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--mut);font-size:15px}
+
+/* party */
+.party{background:var(--lavsoft)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.pick{margin:0 0 20px;padding:0;border:0}
+.pick legend,.lab{font:400 15px/1 var(--sc);letter-spacing:.14em;color:var(--mut);margin-bottom:10px;padding:0;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid #cfc2ea;background:var(--paper);font-weight:600;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.chips input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chips input:focus-visible+span{outline:3px solid var(--lav);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:flex-end}
+.step{display:inline-flex;align-items:center;border:1.5px solid #cfc2ea;border-radius:99px;background:var(--paper);padding:4px}
+.step button{width:44px;height:44px;border-radius:50%;border:0;background:var(--lavsoft);color:var(--ink);font:700 22px/1 var(--body);cursor:pointer}
+.step button:hover{background:var(--lav);color:#fff}
+.step output{min-width:56px;text-align:center;font:400 28px/1 var(--disp)}
+.date{min-height:54px;border:1.5px solid #cfc2ea;border-radius:99px;background:var(--paper);color:var(--ink);font:600 16px var(--body);padding:0 18px}
+.invite{position:relative;background:#fffdf8;border-radius:10px;padding:clamp(26px,5vw,44px) clamp(20px,4vw,38px);text-align:center;box-shadow:var(--shadow);border:1px solid var(--line);rotate:1.4deg;transition:rotate .4s}
+.invite::before{content:"";position:absolute;inset:10px;border:1.5px solid var(--gold);border-radius:6px;pointer-events:none}
+.invite::after{content:"";position:absolute;inset:15px;border:1px solid var(--gold);border-radius:4px;pointer-events:none;opacity:.6}
+.invite.bump{rotate:-1deg}
+.invite .sm{font:400 15px/1.3 var(--sc);letter-spacing:.16em;color:var(--mut)}
+.invite .oc{font:italic 400 clamp(36px,6vw,54px)/1 var(--disp);color:var(--lav2);margin:14px 0 10px}
+.invite .ln{font:400 21px/1.35 var(--disp);margin:0}
+.invite .orn{color:var(--gold);letter-spacing:10px;margin:14px 0;font-size:15px}
+.invite .say{margin:18px auto 0;padding:14px 16px;background:var(--lavsoft);border-radius:12px;font-size:15.5px;line-height:1.45;max-width:36ch;position:relative;z-index:1}
+.invite .say b{display:block;font:400 13px/1 var(--sc);letter-spacing:.14em;color:var(--mut);margin-bottom:6px}
+.invite .btn{margin-top:18px;position:relative;z-index:1}
+.warn{font-size:14.5px;color:var(--rose2);font-weight:700;min-height:1.5em;margin:12px 0 0}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr}}
+
+/* room */
+.room{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.note{background:#fffdf8;border:1.5px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .3s}
+.note:nth-child(1){rotate:-1deg}.note:nth-child(3){rotate:1deg}
+.note:hover{transform:translateY(-5px)}
+.note svg{width:72px;height:72px;margin-bottom:14px}
+.note p{color:var(--mut);margin:8px 0 10px}
+@media(max-width:860px){.room{grid-template-columns:1fr}.note{rotate:0deg!important}}
+
+/* visit */
+.visit{background:var(--ink);color:var(--paper)}
+.visit .kick{color:#f2a3b6}.visit h2 i{color:#c9b8f2}
+.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:stretch;margin-top:8px}
+.hours{width:100%;border-collapse:collapse;margin:22px 0 10px;font-size:17px}
+.hours td{padding:11px 0;border-bottom:1px solid #4a3a66}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:#ffd98a}
+.hours tr.today td:first-child::after{content:"today";margin-left:10px;font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:99px;padding:3px 8px;vertical-align:2px}
+.hours .cl{opacity:.55;font-weight:400!important}
+.visit .tag{color:#cdbfe6;border-color:#cdbfe688}
+.vlist{list-style:none;margin:24px 0;padding:0;display:grid;gap:14px;font-size:18px}
+.vlist li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.vlist svg{width:24px;height:24px;color:#ffd98a;margin-top:3px}
+.vlist a{font-weight:700;text-underline-offset:4px}
+.map{position:relative;border-radius:22px;overflow:hidden;min-height:380px;background:#3a2a55;border:3px solid var(--gold)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map button{position:absolute;inset:0;width:100%;border:0;background:#3a2a55;color:var(--paper);cursor:pointer;display:grid;place-items:center;font:400 24px var(--disp)}
+.map button svg{width:120px;height:120px;margin:0 auto 10px}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}.map{min-height:300px}}
+
+footer{padding:34px max(5vw,20px) 112px;font-size:15px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+.demo{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:13px}
+.demo span{font:700 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:6px;padding:4px 6px}
+@media(min-width:861px){footer{padding-bottom:40px}}
+.bar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:60;display:none;grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:99px;background:var(--ink);box-shadow:0 12px 30px -10px rgba(0,0,0,.6);border:1px solid #4a3a66}
+.bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:99px;color:var(--paper);text-decoration:none;font-weight:700;font-size:15px}
+.bar a svg{width:18px;height:18px}
+.bar a:first-child{background:var(--rose);color:#fff7f2}
+@media(max-width:860px){.bar{display:grid}}
+.rise{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<noscript><style>.rise{opacity:1;transform:none}.js-only{display:none!important}.tiers .more{grid-template-rows:1fr!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 21v-8h3l.500-3.500H14V7.500c0-1 .500-2 2-2h1.500V2.500C17 2.300 16 2 14.800 2 12 2 10.500 3.800 10.500 6.500v3H7.500V13h3v8"/></symbol>
+</svg>
+
+<header class="top" id="hdr">
+ <a class="brand" href="#top" aria-label="The Mad Batter Tea Room and Cafe, home">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2b1d3f"/><path d="M23 17h18l2 26H21z" fill="#fbf4e8"/><path d="M21.800 33h20.400l.500 6H21.300z" fill="#cf3f5f"/><ellipse cx="32" cy="45" rx="21" ry="4.500" fill="#fbf4e8"/><rect x="35" y="24" width="9" height="11" rx="1.500" fill="#c39a3b" transform="rotate(12 39 29)"/></svg>
+  <span><b>The Mad Batter</b><small>Tea Room &amp; Caf&eacute;<span class="bp"> &middot; Blue Point</span></small></span>
+ </a>
+ <nav aria-label="Sections"><a href="#tower">The tea tower</a><a href="#menu">Menu</a><a href="#party">Parties</a><a href="#room">The room</a><a href="#visit">Visit</a></nav>
+ <a class="btn rose small" href="tel:+16313633100" aria-label="Call The Mad Batter at 631-363-3100"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Reserve</span><span class="num">631-363-3100</span></a>
+</header>
+
+<main id="main">
+
+<section class="band" id="top" style="padding-top:0">
+ <div class="wrap hero">
+  <div>
+   <p class="now" id="now" role="status"><span class="dot" aria-hidden="true"></span><span id="nowTx">Afternoon tea, Wednesday to Sunday</span></p>
+   <h1>You're just <i>in time for tea.</i></h1>
+   <p class="lede">Step through the front bar into a storybook tea room on Montauk Highway. Your own pot, your own tiered tower, and around forty teas to choose from.</p>
+   <div class="acts">
+    <a class="btn rose" href="tel:+16313633100"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call to reserve</a>
+    <a class="btn line" href="#tower">See the tea tower <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+   </div>
+  </div>
+  <div class="stage">
+   <div class="suits" aria-hidden="true"><span>&hearts;</span><span>&spades;</span><span>&diams;</span><span>&clubs;</span></div>
+   <svg class="watch" viewBox="0 0 360 440" role="img" aria-labelledby="wT">
+    <title id="wT">A gold pocket watch showing the current time in Blue Point.</title>
+    <defs>
+     <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d488"/><stop offset=".45" stop-color="#c39a3b"/><stop offset="1" stop-color="#8f6d1f"/></linearGradient>
+     <radialGradient id="fc" cx=".4" cy=".35"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f2e6cc"/></radialGradient>
+    </defs>
+    <circle cx="180" cy="34" r="24" fill="none" stroke="url(#gd)" stroke-width="9"/>
+    <rect x="166" y="54" width="28" height="30" rx="6" fill="url(#gd)"/>
+    <rect x="160" y="70" width="40" height="14" rx="5" fill="#9c7826"/>
+    <circle cx="180" cy="240" r="162" fill="url(#gd)"/>
+    <circle cx="180" cy="240" r="148" fill="#9c7826"/>
+    <circle cx="180" cy="240" r="140" fill="url(#fc)"/>
+    <circle cx="180" cy="240" r="132" fill="none" stroke="#2b1d3f" stroke-width="1.500"/>
+    <g id="ticks" stroke="#2b1d3f" stroke-linecap="round"><path d="M180.0 108.0L180.0 118.0" stroke-width="3"/><path d="M193.8 108.7L193.3 113.7" stroke-width="1.2"/><path d="M207.4 110.9L206.4 115.8" stroke-width="1.2"/><path d="M220.8 114.5L219.2 119.2" stroke-width="1.2"/><path d="M233.7 119.4L231.7 124.0" stroke-width="1.2"/><path d="M246.0 125.7L241.0 134.3" stroke-width="3"/><path d="M257.6 133.2L254.6 137.3" stroke-width="1.2"/><path d="M268.3 141.9L265.0 145.6" stroke-width="1.2"/><path d="M278.1 151.7L274.4 155.0" stroke-width="1.2"/><path d="M286.8 162.4L282.7 165.4" stroke-width="1.2"/><path d="M294.3 174.0L285.7 179.0" stroke-width="3"/><path d="M300.6 186.3L296.0 188.3" stroke-width="1.2"/><path d="M305.5 199.2L300.8 200.8" stroke-width="1.2"/><path d="M309.1 212.6L304.2 213.6" stroke-width="1.2"/><path d="M311.3 226.2L306.3 226.7" stroke-width="1.2"/><path d="M312.0 240.0L302.0 240.0" stroke-width="3"/><path d="M311.3 253.8L306.3 253.3" stroke-width="1.2"/><path d="M309.1 267.4L304.2 266.4" stroke-width="1.2"/><path d="M305.5 280.8L300.8 279.2" stroke-width="1.2"/><path d="M300.6 293.7L296.0 291.7" stroke-width="1.2"/><path d="M294.3 306.0L285.7 301.0" stroke-width="3"/><path d="M286.8 317.6L282.7 314.6" stroke-width="1.2"/><path d="M278.1 328.3L274.4 325.0" stroke-width="1.2"/><path d="M268.3 338.1L265.0 334.4" stroke-width="1.2"/><path d="M257.6 346.8L254.6 342.7" stroke-width="1.2"/><path d="M246.0 354.3L241.0 345.7" stroke-width="3"/><path d="M233.7 360.6L231.7 356.0" stroke-width="1.2"/><path d="M220.8 365.5L219.2 360.8" stroke-width="1.2"/><path d="M207.4 369.1L206.4 364.2" stroke-width="1.2"/><path d="M193.8 371.3L193.3 366.3" stroke-width="1.2"/><path d="M180.0 372.0L180.0 362.0" stroke-width="3"/><path d="M166.2 371.3L166.7 366.3" stroke-width="1.2"/><path d="M152.6 369.1L153.6 364.2" stroke-width="1.2"/><path d="M139.2 365.5L140.8 360.8" stroke-width="1.2"/><path d="M126.3 360.6L128.3 356.0" stroke-width="1.2"/><path d="M114.0 354.3L119.0 345.7" stroke-width="3"/><path d="M102.4 346.8L105.4 342.7" stroke-width="1.2"/><path d="M91.7 338.1L95.0 334.4" stroke-width="1.2"/><path d="M81.9 328.3L85.6 325.0" stroke-width="1.2"/><path d="M73.2 317.6L77.3 314.6" stroke-width="1.2"/><path d="M65.7 306.0L74.3 301.0" stroke-width="3"/><path d="M59.4 293.7L64.0 291.7" stroke-width="1.2"/><path d="M54.5 280.8L59.2 279.2" stroke-width="1.2"/><path d="M50.9 267.4L55.8 266.4" stroke-width="1.2"/><path d="M48.7 253.8L53.7 253.3" stroke-width="1.2"/><path d="M48.0 240.0L58.0 240.0" stroke-width="3"/><path d="M48.7 226.2L53.7 226.7" stroke-width="1.2"/><path d="M50.9 212.6L55.8 213.6" stroke-width="1.2"/><path d="M54.5 199.2L59.2 200.8" stroke-width="1.2"/><path d="M59.4 186.3L64.0 188.3" stroke-width="1.2"/><path d="M65.7 174.0L74.3 179.0" stroke-width="3"/><path d="M73.2 162.4L77.3 165.4" stroke-width="1.2"/><path d="M81.9 151.7L85.6 155.0" stroke-width="1.2"/><path d="M91.7 141.9L95.0 145.6" stroke-width="1.2"/><path d="M102.4 133.2L105.4 137.3" stroke-width="1.2"/><path d="M114.0 125.7L119.0 134.3" stroke-width="3"/><path d="M126.3 119.4L128.3 124.0" stroke-width="1.2"/><path d="M139.2 114.5L140.8 119.2" stroke-width="1.2"/><path d="M152.6 110.9L153.6 115.8" stroke-width="1.2"/><path d="M166.2 108.7L166.7 113.7" stroke-width="1.2"/></g>
+    <g font-family="Fell,Georgia,serif" font-size="27" fill="#2b1d3f" text-anchor="middle"><text x="180.0" y="148.0">XII</text><text x="230.5" y="161.5">I</text><text x="267.5" y="198.5">II</text><text x="281.0" y="249.0">III</text><text x="267.5" y="299.5">IIII</text><text x="230.5" y="336.5">V</text><text x="180.0" y="350.0">VI</text><text x="129.5" y="336.5">VII</text><text x="92.5" y="299.5">VIII</text><text x="79.0" y="249.0">IX</text><text x="92.5" y="198.5">X</text><text x="129.5" y="161.5">XI</text></g>
+    <text x="180" y="186" text-anchor="middle" font-family="'Fell SC',Fell,Georgia,serif" font-size="14" letter-spacing="2.500" fill="#63557a">THE MAD BATTER</text>
+    <text x="180" y="304" text-anchor="middle" font-family="Fell,Georgia,serif" font-style="italic" font-size="19" fill="#a92c49">always tea time</text>
+    <path class="hand" id="hh" d="M180 240m-5 14l5-92 5 92z" fill="#2b1d3f"/>
+    <path class="hand" id="mh" d="M180 240m-3.500 18l3.500-134 3.500 134z" fill="#2b1d3f"/>
+    <g class="hand" id="sh"><path d="M180 270V118" stroke="#cf3f5f" stroke-width="2.500" stroke-linecap="round"/><circle cx="180" cy="134" r="5" fill="none" stroke="#cf3f5f" stroke-width="2.500"/></g>
+    <circle cx="180" cy="240" r="8" fill="#c39a3b" stroke="#2b1d3f" stroke-width="2"/>
+    <path d="M70 150a150 150 0 0 1 90-58" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+   </svg>
+   <button class="hat js-only" type="button" id="hat" aria-label="Tip the hat">
+    <svg viewBox="0 0 260 230" aria-hidden="true">
+     <ellipse cx="130" cy="196" rx="124" ry="26" fill="#1c1230"/>
+     <path d="M62 190c-10-52-14-110-6-150 24-16 124-16 148 0 8 40 4 98-6 150-30 14-106 14-136 0z" fill="#2b1d3f"/>
+     <ellipse cx="130" cy="40" rx="75" ry="18" fill="#3d2c58"/>
+     <path d="M58 150c40 14 104 14 144 0l-3 26c-36 13-102 13-138 0z" fill="#cf3f5f"/>
+     <g transform="rotate(-10 196 122)"><rect x="170" y="88" width="56" height="70" rx="5" fill="#fffdf8" stroke="#c39a3b" stroke-width="2"/><text x="198" y="116" text-anchor="middle" font-family="Fell,Georgia,serif" font-style="italic" font-size="13" fill="#63557a">In this style</text><text x="198" y="144" text-anchor="middle" font-family="Fell,Georgia,serif" font-size="27" fill="#2b1d3f">10/6</text></g>
+    </svg>
+   </button>
+  </div>
+ </div>
+</section>
+
+<div class="check" aria-hidden="true"></div>
+
+<section class="band tower" id="tower">
+ <div class="wrap">
+  <div class="rise">
+   <span class="kick">Afternoon tea</span>
+   <h2>Three tiers. <i>Start at the bottom.</i></h2>
+   <p class="lede" style="margin-top:16px">Every guest gets a teapot and a tower of their own. Tap a tier to see what's on it.</p>
+  </div>
+  <div class="tgrid">
+   <svg class="stand rise" id="stand" viewBox="0 0 420 520" role="img" aria-labelledby="sT">
+    <title id="sT">A three-tier tea stand: sweets on top, scones in the middle, finger sandwiches at the bottom.</title>
+    <defs><linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#e9dcc2"/></linearGradient></defs>
+    <ellipse cx="210" cy="494" rx="150" ry="14" fill="#000" opacity=".25"/>
+    <circle cx="210" cy="46" r="20" fill="none" stroke="#c39a3b" stroke-width="8"/>
+    <rect x="204" y="64" width="12" height="414" rx="5" fill="#c39a3b"/>
+    <ellipse cx="210" cy="480" rx="56" ry="11" fill="#9c7826"/>
+    <!-- tier 3: sweets (top) -->
+    <g class="tier t3" data-t="3">
+     <ellipse cx="210" cy="178" rx="92" ry="18" fill="url(#pl)" stroke="#c39a3b" stroke-width="3"/>
+     <g><ellipse cx="160" cy="150" rx="24" ry="11" fill="#b9a5e6"/><rect x="138" y="152" width="44" height="7" rx="3" fill="#fffdf8"/><ellipse cx="160" cy="162" rx="24" ry="11" fill="#a08ad6"/></g>
+     <g><rect x="192" y="126" width="38" height="38" rx="6" fill="#f2a3b6"/><rect x="192" y="126" width="38" height="12" rx="6" fill="#fffdf8"/><circle cx="211" cy="124" r="6" fill="#cf3f5f"/></g>
+     <g><ellipse cx="262" cy="150" rx="24" ry="11" fill="#9ed6c7"/><rect x="240" y="152" width="44" height="7" rx="3" fill="#fffdf8"/><ellipse cx="262" cy="162" rx="24" ry="11" fill="#7fc4b3"/></g>
+     <rect x="110" y="110" width="200" height="90" fill="transparent"/>
+    </g>
+    <!-- tier 2: scones -->
+    <g class="tier t2" data-t="2">
+     <ellipse cx="210" cy="312" rx="132" ry="24" fill="url(#pl)" stroke="#c39a3b" stroke-width="3"/>
+     <g fill="#dba95c"><path d="M112 298c0-24 12-36 32-36s32 12 32 36z"/><path d="M178 300c0-26 14-40 34-40s34 14 34 40z"/><path d="M246 298c0-24 12-36 32-36s32 12 32 36z"/></g>
+     <g fill="#b98434"><path d="M118 284h52v6h-52zM184 284h56v6h-56zM252 284h52v6h-52z" opacity=".55"/></g>
+     <g fill="#6b4a9e"><circle cx="134" cy="274" r="3"/><circle cx="152" cy="270" r="3"/><circle cx="202" cy="272" r="3"/><circle cx="222" cy="268" r="3"/><circle cx="270" cy="274" r="3"/><circle cx="288" cy="270" r="3"/></g>
+     <g><rect x="308" y="278" width="26" height="24" rx="5" fill="#cf3f5f"/><rect x="306" y="272" width="30" height="8" rx="3" fill="#fffdf8"/></g>
+     <g><path d="M78 286h30l-4 16H82z" fill="#fffdf8" stroke="#c39a3b" stroke-width="2"/><ellipse cx="93" cy="286" rx="13" ry="4" fill="#fff7dc"/></g>
+     <rect x="70" y="250" width="280" height="88" fill="transparent"/>
+    </g>
+    <!-- tier 1: sandwiches (bottom) -->
+    <g class="tier t1" data-t="1">
+     <ellipse cx="210" cy="448" rx="176" ry="30" fill="url(#pl)" stroke="#c39a3b" stroke-width="3"/>
+     <g id="sand"><rect x="58" y="404" width="64" height="12" rx="3" fill="#f3e2bd"/><rect x="58" y="416" width="64" height="7" fill="#7fb069"/><rect x="58" y="423" width="64" height="6" fill="#f2a3b6"/><rect x="58" y="429" width="64" height="12" rx="3" fill="#f3e2bd"/></g>
+     <use href="#sand" x="76"/><use href="#sand" x="182"/><use href="#sand" x="258"/>
+     <g><path d="M134 404l34-34 34 34z" fill="#f3e2bd"/><path d="M142 404l26-26 26 26z" fill="#e8c98a"/><path d="M134 404h68v6h-68z" fill="#7fb069"/></g>
+     <use href="#sand" x="38" y="-38" transform="rotate(-6 250 400)"/>
+     <rect x="30" y="366" width="360" height="110" fill="transparent"/>
+    </g>
+   </svg>
+   <div>
+    <div class="tiers" id="tiers">
+     <div class="it"><button type="button" aria-expanded="false" aria-controls="m1" data-t="1"><span class="n">i</span><span><b>Finger sandwiches</b><span class="s">The bottom tier, savory first.</span></span></button>
+      <div class="more" id="m1"><div><ul><li>Turkey, brie and green apple</li><li>Arugula and pear</li><li>Roast beef with horseradish mayo</li><li>The house "regatta" sandwich</li></ul></div></div></div>
+     <div class="it"><button type="button" aria-expanded="false" aria-controls="m2" data-t="2"><span class="n">ii</span><span><b>Scones, cream and jam</b><span class="s">The middle tier, the heart of it.</span></span></button>
+      <div class="more" id="m2"><div><ul><li>Lavender, the house signature</li><li>Blueberry</li><li>Chocolate chip</li><li>Clotted cream and jam on the side</li></ul></div></div></div>
+     <div class="it"><button type="button" aria-expanded="false" aria-controls="m3" data-t="3"><span class="n">iii</span><span><b>Something sweet</b><span class="s">The top tier, saved for last.</span></span></button>
+      <div class="more" id="m3"><div><ul><li>Fruit and a turn of little desserts</li><li>Baked in house and changed often</li></ul></div></div></div>
+    </div>
+    <p class="tnote"><span class="tag">Tower menu and prices: owner to confirm</span> The kitchen changes what it bakes, so the tower is never quite the same twice.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="check" aria-hidden="true"></div>
+
+<section class="band" id="menu">
+ <div class="wrap">
+  <div class="rise">
+   <span class="kick">Beyond the tower</span>
+   <h2>Pick a card, <i>any card.</i></h2>
+   <p class="lede" style="margin-top:16px">Not having the full tea? The caf&eacute; menu has plenty more. Tap a card to turn it over.</p>
+  </div>
+  <div class="deck" id="deck">
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn">A<span>&spades;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><path d="M14 30h36v10a16 16 0 0 1-16 16h-4a16 16 0 0 1-16-16z" fill="#ece4f8" stroke="#2b1d3f" stroke-width="2.500"/><path d="M50 33h5a7 7 0 0 1 0 14h-6" fill="none" stroke="#2b1d3f" stroke-width="2.500"/><path d="M8 62h48" stroke="#2b1d3f" stroke-width="2.500" stroke-linecap="round"/><path d="M26 22c-3-5 3-6 0-11M36 22c-3-5 3-6 0-11" fill="none" stroke="#8a74c4" stroke-width="2.500" stroke-linecap="round"/></svg><b>Around forty teas</b></span><span class="cn r">A<span>&spades;</span></span></span>
+    <span class="b"><small>The tea list</small><b>Around forty teas</b><p>Loose-leaf, rotated often and poured from your own pot. Ask your server what's new this week.</p></span></span></button>
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn red">K<span>&hearts;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><path d="M22 20h30l-3 40a4 4 0 0 1-4 4H29a4 4 0 0 1-4-4z" fill="#fff7dc" stroke="#2b1d3f" stroke-width="2.500"/><path d="M23.500 34h27l-2 26a4 4 0 0 1-4 4H29.500a4 4 0 0 1-4-4z" fill="#f6d86b"/><path d="M46 20l6-12" stroke="#cf3f5f" stroke-width="3" stroke-linecap="round"/><path d="M30 44c0-4 6-4 6 0s6 4 6 0" fill="none" stroke="#8a74c4" stroke-width="2.500" stroke-linecap="round"/></svg><b>Lavender lemonade</b></span><span class="cn r red">K<span>&hearts;</span></span></span>
+    <span class="b"><small>Cold and floral</small><b>Lavender lemonade</b><p>Lemonade with a soft lavender finish. Lavender turns up in the loose tea and the scones too.</p></span></span></button>
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn">Q<span>&clubs;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><path d="M14 34c0-12 10-20 23-20s23 8 23 20z" fill="#e8c98a" stroke="#2b1d3f" stroke-width="2.500"/><path d="M12 40h50" stroke="#7fb069" stroke-width="6" stroke-linecap="round"/><rect x="14" y="44" width="46" height="8" rx="3" fill="#7a4a2a" stroke="#2b1d3f" stroke-width="2"/><path d="M14 56h46v2a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z" fill="#e8c98a" stroke="#2b1d3f" stroke-width="2.500"/></svg><b>The Angus burger</b></span><span class="cn r">Q<span>&clubs;</span></span></span>
+    <span class="b"><small>From the kitchen</small><b>Fresh Angus burger</b><p>For the guest who came for lunch, not lace. Made fresh to order.</p></span></span></button>
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn red">J<span>&diams;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><path d="M8 38h58a29 24 0 0 1-58 0z" fill="#ece4f8" stroke="#2b1d3f" stroke-width="2.500"/><path d="M20 38c0-8 6-14 14-12 2-8 14-8 16 0 8 0 10 8 6 12" fill="#7fb069" stroke="#2b1d3f" stroke-width="2.500" stroke-linejoin="round"/><circle cx="30" cy="32" r="3" fill="#cf3f5f"/><circle cx="44" cy="30" r="3" fill="#cf3f5f"/></svg><b>The Mad Batter salad</b></span><span class="cn r red">J<span>&diams;</span></span></span>
+    <span class="b"><small>From the kitchen</small><b>Mad Batter salad</b><p>Mixed greens with pear, candied walnuts, blue cheese, dried cranberries and the house vinaigrette.</p></span></span></button>
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn">10<span>&spades;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><ellipse cx="37" cy="46" rx="30" ry="14" fill="#fffdf8" stroke="#2b1d3f" stroke-width="2.500"/><path d="M16 44c8-12 30-14 42-2-10 8-30 10-42 2z" fill="#f0c9a0" stroke="#2b1d3f" stroke-width="2.500" stroke-linejoin="round"/><path d="M52 40l10-6v14z" fill="#f0c9a0" stroke="#2b1d3f" stroke-width="2.500" stroke-linejoin="round"/><path d="M26 22c-3-4 3-5 0-9M38 20c-3-4 3-5 0-9" fill="none" stroke="#8a74c4" stroke-width="2.500" stroke-linecap="round"/></svg><b>Pan-seared tilapia</b></span><span class="cn r">10<span>&spades;</span></span></span>
+    <span class="b"><small>From the kitchen</small><b>Pan-seared tilapia</b><p>A proper plate from the pan, for when a finger sandwich won't do.</p></span></span></button>
+   <button class="card rise" type="button" aria-pressed="false"><span class="in">
+    <span class="f"><span class="cn red">9<span>&hearts;</span></span><span class="mid"><svg viewBox="0 0 74 74" aria-hidden="true"><path d="M16 14h42L40 40v20M28 62h24" fill="none" stroke="#2b1d3f" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 22h28L40 38 37 38z" fill="#b9a5e6"/><circle cx="52" cy="14" r="5" fill="#cf3f5f" stroke="#2b1d3f" stroke-width="2"/></svg><b>Down the Rabbit Hole</b></span><span class="cn r red">9<span>&hearts;</span></span></span>
+    <span class="b"><small>From the front bar</small><b>Themed cocktails</b><p>The front bar pours storybook cocktails, "Down the Rabbit Hole" among them.</p></span></span></button>
+  </div>
+  <p class="dealnote"><span class="tag">Caf&eacute; menu and prices: owner to confirm</span> The board at the bar changes daily.</p>
+ </div>
+</section>
+
+<section class="band party" id="party">
+ <div class="wrap pgrid">
+  <div class="rise">
+   <span class="kick">Showers and parties</span>
+   <h2>Bring <i>everyone.</i></h2>
+   <p class="lede" style="margin:16px 0 28px">Bridal showers, baby showers, birthdays, christenings or six friends who need an afternoon. Sketch your party here, then call and we'll take it from there.</p>
+   <form id="pform" autocomplete="off" onsubmit="return false">
+    <fieldset class="pick"><legend>The occasion</legend><div class="chips">
+     <label><input type="radio" name="oc" value="Bridal Shower" checked><span>Bridal shower</span></label>
+     <label><input type="radio" name="oc" value="Baby Shower"><span>Baby shower</span></label>
+     <label><input type="radio" name="oc" value="Birthday Tea"><span>Birthday</span></label>
+     <label><input type="radio" name="oc" value="Christening Tea"><span>Christening</span></label>
+     <label><input type="radio" name="oc" value="Tea Party"><span>Just because</span></label>
+    </div></fieldset>
+    <div class="row">
+     <div><span class="lab" id="gl">Guests</span>
+      <div class="step" role="group" aria-labelledby="gl"><button type="button" id="gm" aria-label="Fewer guests">&minus;</button><output id="gn" aria-live="polite">12</output><button type="button" id="gp" aria-label="More guests">+</button></div></div>
+     <div><label class="lab" for="pd">A date in mind</label><input class="date" type="date" id="pd" name="pd"></div>
+    </div>
+    <p class="warn" id="warn" role="status"></p>
+   </form>
+  </div>
+  <div class="invite rise" id="invite" aria-live="polite">
+   <p class="sm">You are cordially invited to a</p>
+   <p class="oc" id="iOc">Bridal Shower</p>
+   <p class="ln" id="iLn">for a party of twelve</p>
+   <p class="orn" aria-hidden="true">&hearts; &spades; &diams; &clubs;</p>
+   <p class="sm">The Mad Batter Tea Room<br>154 Montauk Hwy, Blue Point</p>
+   <p class="say"><b>When you call, say</b><span id="iSay">"I'd like to book a bridal shower for 12."</span></p>
+   <a class="btn rose" href="tel:+16313633100"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 631-363-3100</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="room">
+ <div class="wrap">
+  <div class="rise">
+   <span class="kick">The room</span>
+   <h2>Curiouser <i>and cosier.</i></h2>
+  </div>
+  <div class="room">
+   <article class="note rise">
+    <svg viewBox="0 0 72 72" aria-hidden="true"><ellipse cx="36" cy="56" rx="30" ry="7" fill="#2b1d3f"/><path d="M20 54c-3-14-4-30-2-40 6-5 30-5 36 0 2 10 1 26-2 40-8 4-24 4-32 0z" fill="#3d2c58"/><path d="M18 42c10 4 26 4 36 0l-1 8c-9 4-25 4-34 0z" fill="#cf3f5f"/><path d="M50 16l8-8M56 22l9-3" stroke="#c39a3b" stroke-width="3" stroke-linecap="round"/></svg>
+    <h3>A wall of hats</h3>
+    <p>Borrow one for the afternoon. Tea tastes better in a hat, and the photos certainly look better.</p>
+    <span class="tag">Owner to confirm</span>
+   </article>
+   <article class="note rise">
+    <svg viewBox="0 0 72 72" aria-hidden="true"><path d="M16 34h34v10a16 16 0 0 1-16 16h-2a16 16 0 0 1-16-16z" fill="#ece4f8" stroke="#2b1d3f" stroke-width="2.500"/><path d="M50 38c8-6 14-4 16 2-6 0-10 6-16 8" fill="none" stroke="#2b1d3f" stroke-width="2.500" stroke-linecap="round"/><path d="M16 40c-6-2-8 4-4 8" fill="none" stroke="#2b1d3f" stroke-width="2.500" stroke-linecap="round"/><path d="M22 34c0-6 22-6 22 0" fill="#8a74c4" stroke="#2b1d3f" stroke-width="2.500"/><circle cx="33" cy="26" r="3.500" fill="#c39a3b" stroke="#2b1d3f" stroke-width="2"/><path d="M26 16c-3-4 3-5 0-9M40 16c-3-4 3-5 0-9" fill="none" stroke="#8a74c4" stroke-width="2.500" stroke-linecap="round"/></svg>
+    <h3>A pot of your own</h3>
+    <p>No sharing, no rushing. Each seat is set with its own teapot and tower, so you can linger over every cup.</p>
+   </article>
+   <article class="note rise">
+    <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="14" y="10" width="44" height="54" rx="6" fill="#fffdf8" stroke="#2b1d3f" stroke-width="2.500"/><path d="M36 26c-5-8-14-2-9 6 3 5 9 8 9 8s6-3 9-8c5-8-4-14-9-6z" fill="#cf3f5f"/><path d="M24 50h24M28 56h16" stroke="#8a74c4" stroke-width="2.500" stroke-linecap="round"/></svg>
+    <h3>Evenings with a twist</h3>
+    <p>Ask about themed nights at the front bar. There is usually something unexpected on the calendar.</p>
+    <span class="tag">Events: owner to confirm</span>
+   </article>
+  </div>
+ </div>
+</section>
+
+<div class="check" aria-hidden="true"></div>
+
+<section class="band visit" id="visit">
+ <div class="wrap">
+  <div class="rise">
+   <span class="kick">Visit</span>
+   <h2>Find the door <i>on Montauk Highway.</i></h2>
+  </div>
+  <div class="vgrid">
+   <div class="rise">
+    <table class="hours" id="hours" aria-label="Opening hours">
+     <tr data-d="3"><td>Wednesday</td><td>12 to 5 PM</td></tr>
+     <tr data-d="4"><td>Thursday</td><td>12 to 5 PM</td></tr>
+     <tr data-d="5"><td>Friday</td><td>12 to 5 PM</td></tr>
+     <tr data-d="6"><td>Saturday</td><td>12 to 5 PM</td></tr>
+     <tr data-d="0"><td>Sunday</td><td>12 to 4 PM</td></tr>
+     <tr data-d="1"><td>Monday</td><td class="cl">Closed</td></tr>
+     <tr data-d="2"><td>Tuesday</td><td class="cl">Closed</td></tr>
+    </table>
+    <span class="tag">Hours as listed online: owner to confirm</span>
+    <ul class="vlist">
+     <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>154 Montauk Hwy, Blue Point, NY 11715</span></li>
+     <li><svg aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+16313633100">631-363-3100</a><br>Please call ahead to reserve your table.</span></li>
+    </ul>
+    <div class="acts">
+     <a class="btn rose" href="tel:+16313633100"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call to reserve</a>
+     <a class="btn line" href="https://www.google.com/maps/dir/?api=1&destination=The+Mad+Batter+Tea+Room%2C+154+Montauk+Hwy%2C+Blue+Point%2C+NY+11715" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+     <a class="btn line" href="https://www.facebook.com/The-Mad-Batter-Tea-Room-Cafe-106667765063639" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
+    </div>
+   </div>
+   <div class="map rise">
+    <button type="button" id="mapbtn" aria-label="Show the map for 154 Montauk Hwy, Blue Point">
+     <span><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 100s26-23 26-45a26 26 0 0 0-52 0c0 22 26 45 26 45z" fill="#cf3f5f"/><circle cx="60" cy="55" r="10" fill="#fbf4e8"/><ellipse cx="60" cy="106" rx="22" ry="5" fill="#000" opacity=".3"/></svg>Tap to open the map</span>
+    </button>
+    <noscript><iframe title="Map of 154 Montauk Hwy, Blue Point" loading="lazy" src="https://www.google.com/maps?q=154+Montauk+Hwy,+Blue+Point,+NY+11715&output=embed"></iframe></noscript>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong>The Mad Batter Tea Room &amp; Caf&eacute;</strong> &middot; 154 Montauk Hwy, Blue Point, NY 11715 &middot; <a href="tel:+16313633100">631-363-3100</a></div>
+  <p class="demo"><span>Demo</span> Website preview by <a href="https://sodaro-sites.github.io/" target="_blank" rel="noopener">Sodaro Sites</a></p>
+ </div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+ <a href="tel:+16313633100"><svg aria-hidden="true"><use href="#i-phone"/></svg>Reserve</a>
+ <a href="https://www.google.com/maps/dir/?api=1&destination=The+Mad+Batter+Tea+Room%2C+154+Montauk+Hwy%2C+Blue+Point%2C+NY+11715" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+ <a href="#visit"><svg aria-hidden="true"><use href="#i-clock"/></svg>Hours</a>
+</nav>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* header line */
+var hdr=$('#hdr');function onS(){hdr.classList.toggle('stuck',window.scrollY>8)}window.addEventListener('scroll',onS,{passive:true});onS();
+
+/* reveal */
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});$$('.rise').forEach(function(el,i){el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)})}else{$$('.rise').forEach(function(el){el.classList.add('in')})}
+
+/* Blue Point time, whatever the visitor's own clock says */
+var HRS={0:[12,16],3:[12,17],4:[12,17],5:[12,17],6:[12,17]},DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function nyNow(){try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',second:'numeric',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});
+ return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),h:(+o.hour)%24,m:+o.minute,s:+o.second}}catch(e){var n=new Date();return{d:n.getDay(),h:n.getHours(),m:n.getMinutes(),s:n.getSeconds()}}}
+function t12(h){return (h%12||12)+(h<12?' AM':' PM')}
+var hh=$('#hh'),mh=$('#mh'),sh=$('#sh'),turns=0,lastS=-1;
+function tick(){var t=nyNow();if(t.s<lastS)turns++;lastS=t.s;
+ hh.style.transform='rotate('+((t.h%12)*30+t.m*.5)+'deg)';
+ mh.style.transform='rotate('+(t.m*6+t.s*.1)+'deg)';
+ sh.style.transform='rotate('+(turns*360+t.s*6)+'deg)'}
+tick();if(calm){sh.style.display='none';setInterval(tick,30000)}else{setInterval(tick,1000)}
+function status(){var t=nyNow(),now=$('#now'),tx=$('#nowTx'),h=HRS[t.d],mins=t.h*60+t.m,msg,cls;
+ if(h&&mins>=h[0]*60&&mins<h[1]*60){cls='open';var left=h[1]*60-mins;msg=left<=45?'Tea is served. Last pots soon, we close at '+t12(h[1]):'Tea is served. Open today until '+t12(h[1])}
+ else{cls='shut';if(h&&mins<h[0]*60){msg='The kettle goes on at noon today'}
+  else{var i=1;while(!HRS[(t.d+i)%7])i++;var nd=(t.d+i)%7;msg='Closed for now. Next seating '+(i===1?'tomorrow':DAYS[nd])+' at noon'}}
+ now.className='now '+cls;tx.textContent=msg;
+ $$('#hours tr').forEach(function(r){r.classList.toggle('today',+r.dataset.d===t.d)})}
+status();setInterval(status,60000);
+
+/* hat tip */
+var hat=$('#hat');hat.addEventListener('click',function(){hat.classList.remove('tip');void hat.offsetWidth;hat.classList.add('tip')});
+
+/* tea tower */
+var stand=$('#stand'),tb=$$('#tiers button');
+function pickTier(n){var open=stand.getAttribute('data-on')===String(n);
+ tb.forEach(function(b){var on=!open&&b.dataset.t===String(n);b.setAttribute('aria-expanded',on?'true':'false');b.parentNode.classList.toggle('on',on)});
+ if(open)stand.removeAttribute('data-on');else stand.setAttribute('data-on',n)}
+tb.forEach(function(b){b.addEventListener('click',function(){pickTier(b.dataset.t)})});
+$$('.tier',stand).forEach(function(g){g.addEventListener('click',function(){pickTier(g.dataset.t)})});
+pickTier(1);
+
+/* cards */
+$$('#deck .card').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true')})});
+
+/* party invitation */
+var form=$('#pform'),gn=$('#gn'),guests=12,inv=$('#invite'),pd=$('#pd'),warn=$('#warn');
+var W=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+function words(n){if(n<=20)return W[n];var tens=['','','twenty','thirty','forty','fifty','sixty'][Math.floor(n/10)],u=n%10;return u?tens+'-'+W[u]:tens}
+try{var td=new Date();pd.min=td.getFullYear()+'-'+('0'+(td.getMonth()+1)).slice(-2)+'-'+('0'+td.getDate()).slice(-2)}catch(e){}
+function invite(bump){var oc=form.elements.oc.value||'Tea Party',when='',day=-1;
+ if(pd.value){var a=pd.value.split('-'),dt=new Date(Date.UTC(+a[0],+a[1]-1,+a[2]));if(!isNaN(dt)){day=dt.getUTCDay();when=dt.toLocaleDateString('en-US',{timeZone:'UTC',weekday:'long',month:'long',day:'numeric'})}}
+ $('#iOc').textContent=oc;
+ $('#iLn').textContent='for a party of '+words(guests)+(when?', on '+when:'');
+ var low=oc.toLowerCase(),art=/^[aeiou]/.test(low)?'an ':'a ';
+ $('#iSay').textContent='"I\'d like to book '+art+low+' for '+guests+(when?' on '+when:'')+'."';
+ warn.textContent=(day===1||day===2)?'The tea room is listed as closed on Mondays and Tuesdays. Ask about private bookings when you call.':'';
+ gn.textContent=guests;
+ if(bump&&!calm){inv.classList.toggle('bump')}}
+$('#gm').addEventListener('click',function(){guests=Math.max(2,guests-1);invite(true)});
+$('#gp').addEventListener('click',function(){guests=Math.min(60,guests+1);invite(true)});
+form.addEventListener('change',function(){invite(true)});
+invite(false);
+
+/* map on tap */
+var mb=$('#mapbtn');mb.addEventListener('click',function(){var f=document.createElement('iframe');f.title='Map of 154 Montauk Hwy, Blue Point';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=154+Montauk+Hwy,+Blue+Point,+NY+11715&output=embed';mb.parentNode.replaceChild(f,mb)});
+})();
+</script>
+</body>
+</html>

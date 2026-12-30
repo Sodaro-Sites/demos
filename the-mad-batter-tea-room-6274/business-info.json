@@ -1,0 +1,31 @@
+{
+  "name": "The Mad Batter Tea Room & Cafe",
+  "category": "Tea room and cafe (afternoon tea, showers and parties)",
+  "schema_type": "Restaurant",
+  "address": "154 Montauk Hwy",
+  "city": "Blue Point",
+  "state": "New York",
+  "zip": "11715",
+  "phone": "631-363-3100",
+  "hours": "Not confirmed by the owner. Listed on TripAdvisor (read Dec 30 2026) as Wed to Sat 12-5 PM, Sun 12-4 PM, closed Mon and Tue. A 2022 article gave longer hours, so these may have changed",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=The%20Mad%20Batter%20Tea%20Room%2C%20154%20Montauk%20Hwy%2C%20Blue%20Point%2C%20NY%2011715",
+  "sources_read": "Bayport-Blue Point Chamber of Commerce member list (footer dated 2026); Greater Long Island article, April 26 2022; TripAdvisor listing with reviews from April 2024 to April 2026. All read Dec 30 2026.",
+  "checklist": [
+    "Hours: the page shows Wed-Sat 12-5 and Sun 12-4, closed Mon-Tue, marked 'Hours as listed online', and works out 'Tea is served / Closed for now' from them in Blue Point time. Confirm the hours first, since the open-now line and the pocket watch depend on them. Hours are left out of the schema.org data",
+    "Reservations: the page asks guests to call ahead. Confirm whether reservations are required, and whether the owner wants an online booking form or link",
+    "Tea tower: sandwiches (turkey, brie and green apple; arugula and pear; roast beef with horseradish mayo; the 'regatta'), scones (lavender, blueberry, chocolate chip) and the note that each guest gets their own pot and tower come from the April 2022 article. Clotted cream and jam, fruit and desserts come from 2024-2026 customer reviews. Confirm what is on the tower now, and add prices",
+    "'Around forty teas': from the 2022 article ('about 40'). Confirm the number and whether to list them",
+    "Cafe menu cards: lavender lemonade, Angus burger, pan-seared tilapia and the Mad Batter salad are from the 2022 article; the 'Down the Rabbit Hole' drink and the bar are from customer reviews. Confirm each is still offered. The short descriptions are general wording",
+    "Parties: bridal showers, baby showers, birthdays and christenings are from the 2022 article. The party planner only writes a sentence for the guest to say on the phone; it sends nothing. Confirm party sizes, minimums and deposits",
+    "'A wall of hats' and themed nights at the bar come from a third-party listing (Atly, undated). Both are tagged 'owner to confirm' on the page. Add the real events calendar",
+    "Theme: the page uses a storybook, Victorian look with a pocket watch, a top hat and playing cards. These are original drawings based on the 1865 book, which is in the public domain. No film artwork or characters are used",
+    "The top hat's '10/6' card and the line 'always tea time' are storybook touches, not prices or hours",
+    "Facebook link (The-Mad-Batter-Tea-Room-Cafe-106667765063639) comes from a 2022 local article and was not opened for this demo. Confirm it is the current page",
+    "Owner's name is not used on the page. Ask whether she wants an 'about the owner' section (the 2022 article describes her as the tea maker, baker and chef)",
+    "Business email is deliberately not shown on the page",
+    "No photos or logo used. Swap in real photos of the room, the towers and the hat wall, which will sell this better than any drawing",
+    "No reviews, ratings or prices are shown on the page",
+    "Map: Google Maps embed loaded on tap, no API key"
+  ],
+  "art_and_code": "Original artwork and code made for this demo. Fonts: IM Fell English, IM Fell English SC and Karla, SIL Open Font License."
+}
