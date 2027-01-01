@@ -1,0 +1,27 @@
+{
+  "name": "Krisch's Restaurant & Ice Cream Parlour",
+  "category": "Restaurant",
+  "schema_type": "Restaurant",
+  "address": "Massapequa, New York 11758-4902",
+  "city": "Massapequa",
+  "state": "New York",
+  "zip": "11758-4902",
+  "phone": "+15167973149",
+  "email": "krischs1920@gmail.com",
+  "socials": [
+    "https://tiktok.com/@krischtoks",
+    "https://facebook.com/Krischs",
+    "https://instagram.com/krischsrestaurant"
+  ],
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Krisch%27s+Restaurant+%26+Ice+Cream+Parlour+Massapequa%2C+New+York+11758-4902",
+  "coordinates": {
+    "lat": 40.6778147,
+    "lon": -73.471241
+  },
+  "checklist": [
+    "Use exactly this name, address and phone on Google, Facebook, Yelp and the website",
+    "Pick the primary category above in Google Business Profile",
+    "Add the hours and service area",
+    "Link the website and add 10+ real photos"
+  ]
+}
